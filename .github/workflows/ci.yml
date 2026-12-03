@@ -70,6 +70,20 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: '4.42.0'
           command: versions upload --preview-alias pr-${{ github.event.pull_request.number }}
+      - name: Comment the Cloudflare error on the PR
+        if: failure() && steps.wrangler.outcome == 'failure'
+        uses: actions/github-script@v7
+        env:
+          ERR: ${{ steps.wrangler.outputs.command-stderr }}
+          OUT: ${{ steps.wrangler.outputs.command-output }}
+        with:
+          script: |
+            const log = `${process.env.OUT || ''}\n${process.env.ERR || ''}`.trim().slice(-3000) || '(no output: check that the CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID secrets exist)';
+            await github.rest.issues.createComment({
+              ...context.repo,
+              issue_number: context.issue.number,
+              body: '⚠️ **Cloudflare preview failed**\n\n```\n' + log + '\n```',
+            });
       - name: Comment preview URL on the PR
         uses: actions/github-script@v7
         env:
