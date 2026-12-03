@@ -1,7 +1,7 @@
 # CLAUDE.md — fadipsaati.com
 
 Personal portfolio of **Fadi Pierre Saati** (designer). This repo is a migration of the
-old Adobe Portfolio site (fadipsaati.com) to a static site (zero-dependency Node build) on Cloudflare Workers.
+old Adobe Portfolio site (fadipsaati.com) to a static site (zero-dependency Node build) on GitHub Pages.
 Content is the same as the old site; design and languages are new.
 
 ## Read these first (source of truth)
@@ -21,23 +21,24 @@ If a decision changes, **update the matching doc in the same PR**. Docs and code
 1. **One branch per feature.** Never commit directly to `master`.
    Branch names: `feature/<short-name>`, `fix/<short-name>`, `chore/<short-name>`, `content/<short-name>`.
 2. Open a **pull request into `master`**. CI runs (gitleaks, build, `pnpm check`: links, images,
-   pages) and posts a **Cloudflare preview URL** on the PR.
+   pages), publishes a **Preview** on GitHub Pages (`…/pr-<n>/`) and comments its link on the PR.
 3. **Manual check before every merge/push to `master`.** Open the preview URL (or run
    `pnpm preview` locally) and verify by hand that the site works. Minimum checklist:
    - Home, Projects, every Project page touched, About, Contact load without errors (check the console).
    - Language switcher works in all 6 languages and the choice is remembered.
    - Light/dark toggle works and persists.
    - Phone width (≈390px) and desktop (≈1440px) both look right.
-   - Contact form sends (or shows a clear error if not configured).
+   - Contact form opens the email app with the message filled in.
    - No broken images or links.
    Do not merge until the person (Fadi) confirms the manual check passed.
-4. Merge with **squash merge**. A push to `master` deploys to production automatically.
+4. Merge with **squash merge**. A push to `master` publishes Production to GitHub Pages automatically.
 
 ## Secrets — VERY IMPORTANT
 
 - **Never put a secret in any commit**: API keys, tokens, passwords, account IDs paired with tokens, private URLs.
-- Secrets live only in: local `.env` / `.dev.vars` (both git-ignored), **GitHub Actions secrets**,
-  and **Cloudflare Worker secrets** (`pnpm wrangler secret put NAME`).
+- The Portfolio has **no secrets today** (GitHub Pages + mailto form). If one is ever needed, it
+  lives only in a local `.env` (git-ignored) and in **GitHub Actions secrets**.
+- **The repository is public**: everything committed is visible to anyone.
 - Use `dotenv`-style files + environment variables for anything secret. Commit only the
   `*.example` files with empty values.
 - `.gitignore` already blocks `.env*`, `.dev.vars*`, keys and credentials. Do not weaken it.
@@ -48,10 +49,9 @@ If a decision changes, **update the matching doc in the same PR**. Docs and code
 ## Commands
 
 ```bash
-pnpm build          # node scripts/build.mjs → dist/ (no packages needed)
+pnpm build          # node scripts/build.mjs → dist/ (no packages, no install)
 pnpm check          # syntax + scripts/check.mjs (links, images, pages) — run after build
-pnpm install        # only needed for wrangler (preview / manual deploy)
-pnpm preview        # build + run the real Worker locally (wrangler dev) — use for the manual check
+pnpm preview        # build + serve dist/ at http://localhost:4321 — use for the manual check
 pnpm build && pnpm check   # what CI runs
 ```
 

@@ -1,5 +1,7 @@
 // Static site build. Zero dependencies: `node scripts/build.mjs` writes ./dist.
 // Content: content/site.json. Styles: src/styles/site.css. Client JS: src/scripts/site.js.
+// Env: SITE_BASE (path the site is served under, e.g. "/fadipsaati.com/pr-2"; default ""),
+//      SITE_ORIGIN (default https://fadipsaati.com), SITE_NOINDEX=1 for Previews.
 // See docs/architecture.md#build.
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -8,7 +10,12 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
-const SITE = 'https://fadipsaati.com';
+const BASE = (process.env.SITE_BASE || '').replace(/\/+$/, '');
+const ORIGIN = (process.env.SITE_ORIGIN || 'https://fadipsaati.com').replace(/\/+$/, '');
+const SITE = ORIGIN + BASE;
+const NOINDEX = process.env.SITE_NOINDEX === '1';
+/** Prefixes a site-absolute path (e.g. "/img/x.webp") with BASE. */
+const a = (path) => `${BASE}${path}`;
 const D = JSON.parse(readFileSync(join(ROOT, 'content/site.json'), 'utf8'));
 const UI = JSON.parse(readFileSync(join(ROOT, 'content/ui.json'), 'utf8'));
 
@@ -25,7 +32,9 @@ const YEAR = new Date().getUTCFullYear();
 const esc = (s) =>
   String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const prefix = (l) => (l === 'en' ? '' : `/${l}`);
-const url = (l, path = '/') => `${prefix(l)}${path}` || '/';
+const url = (l, path = '/') => `${BASE}${prefix(l)}${path}`;
+/** Same as url() but without BASE: for canonical/hreflang, which add SITE (origin + BASE). */
+const route = (l, path = '/') => `${prefix(l)}${path}`;
 
 /** Routes, as paths without the Locale prefix. */
 const R = {
@@ -43,7 +52,7 @@ const hashed = (rel, out) => {
   const name = out.replace(/(\.\w+)$/, `.${h}$1`);
   mkdirSync(join(DIST, '_assets'), { recursive: true });
   writeFileSync(join(DIST, '_assets', name), buf);
-  return `/_assets/${name}`;
+  return a(`/_assets/${name}`);
 };
 
 // ---------- helpers ----------
@@ -95,7 +104,7 @@ function header(l, path) {
   ).join('');
   return `<a class="skip" href="#main">${esc(u.skip)}</a>
 <header class="hdr"><div class="wrap hdr-in">
-<a class="logo" href="${url(l, R.home)}" aria-label="Fadi Pierre Saati — ${esc(t.home)}"><img class="logo-img logo-dark" src="/img/brand/logo-dark.webp" alt="Fadi Pierre Saati — Senior Brand &amp; Digital Designer · Illustrator" width="279" height="44" /><img class="logo-img logo-light" src="/img/brand/logo-light.webp" alt="" width="279" height="44" /></a>
+<a class="logo" href="${url(l, R.home)}" aria-label="Fadi Pierre Saati — ${esc(t.home)}"><img class="logo-img logo-dark" src="${a('/img/brand/logo-dark.webp')}" alt="Fadi Pierre Saati — Senior Brand &amp; Digital Designer · Illustrator" width="279" height="44" /><img class="logo-img logo-light" src="${a('/img/brand/logo-light.webp')}" alt="" width="279" height="44" /></a>
 <nav class="nav" aria-label="${esc(u.mainNav)}">${navLinks(l)}</nav>
 <div class="tools2">
   <div class="langsel">
@@ -120,7 +129,7 @@ function footer(l) {
   const t = D.i18n[l];
   return `<footer class="band dark ftr"><div class="wrap">
 <div class="ftr-main">
-  <a class="symbol-btn" href="${url(l, R.home)}" aria-label="${esc(t.homeLbl)}"><img src="/img/brand/symbol.webp" alt="" width="96" height="98" /></a>
+  <a class="symbol-btn" href="${url(l, R.home)}" aria-label="${esc(t.homeLbl)}"><img src="${a('/img/brand/symbol.webp')}" alt="" width="96" height="98" /></a>
   <div class="ftr-cols">
     <nav class="ftr-col" aria-label="Footer">${navLinks(l)}</nav>
     <div class="ftr-col"><a class="navlink" href="mailto:${EMAIL}">${EMAIL}</a><a class="navlink" href="${PHONE_HREF}">${PHONE}</a><a class="navlink" href="${LINKEDIN}" rel="noopener">LinkedIn ↗</a></div>
@@ -144,7 +153,7 @@ function crumbs(l, items) {
 }
 
 function card(l, p, sub, cls = 'card reveal') {
-  return `<a class="${cls}" href="${url(l, R.project(p.slug))}" data-tags="${esc(JSON.stringify(p.tags))}"><span class="ph card-img"><img class="fill" src="${p.cover}" alt="${esc(p.title)}" loading="lazy" decoding="async" /></span><span class="card-meta"><span class="card-title">${esc(p.title)}</span>${sub ? `<span class="card-sub">${esc(sub)}</span>` : ''}</span></a>`;
+  return `<a class="${cls}" href="${url(l, R.project(p.slug))}" data-tags="${esc(JSON.stringify(p.tags))}"><span class="ph card-img"><img class="fill" src="${a(p.cover)}" alt="${esc(p.title)}" loading="lazy" decoding="async" /></span><span class="card-meta"><span class="card-title">${esc(p.title)}</span>${sub ? `<span class="card-sub">${esc(sub)}</span>` : ''}</span></a>`;
 }
 
 const stats = (l) => {
@@ -163,19 +172,24 @@ const stats = (l) => {
 /** Runs before first paint so the remembered theme never flashes. Its hash goes into the CSP. */
 const THEME_SCRIPT =
   "try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}";
-const THEME_HASH = createHash('sha256').update(THEME_SCRIPT).digest('base64');
+/**
+ * English home only: sends the Visitor to their language. A choice made with the switcher
+ * (cookie `lang`) wins; otherwise the browser language, if it is one of ours.
+ */
+const LANG_SCRIPT = `try{var L=${JSON.stringify(LOCALES)},m=document.cookie.match(/(?:^|; )lang=([a-z]{2})/),c=m&&m[1],n=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()}).filter(function(x){return L.indexOf(x)>=0})[0],t=c&&L.indexOf(c)>=0?c:n;if(t&&t!=='en')location.replace(${JSON.stringify(BASE)}+'/'+t+'/')}catch(e){}`;
+const sha = (s) => `'sha256-${createHash('sha256').update(s).digest('base64')}'`;
+/** Delivered as a <meta> tag: GitHub Pages cannot set response headers. */
 const CSP = [
   "default-src 'self'",
-  `script-src 'self' 'sha256-${THEME_HASH}' https://static.cloudflareinsights.com`,
+  `script-src 'self' ${sha(THEME_SCRIPT)} ${sha(LANG_SCRIPT)}`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data:",
   "font-src 'self'",
-  "connect-src 'self' https://cloudflareinsights.com",
+  "connect-src 'self'",
   // Embedded prototypes and videos inside Project pages.
   'frame-src https://embed.figma.com https://www.figma.com https://player.vimeo.com',
-  "form-action 'self'",
+  "form-action 'self' mailto:",
   "base-uri 'self'",
-  "frame-ancestors 'self'",
   "object-src 'none'",
 ].join('; ');
 let CSS_URL = '';
@@ -183,10 +197,10 @@ let JS_URL = '';
 
 function shell(l, path, { title, description, body, image }) {
   const alternates = LOCALES.map(
-    (code) => `<link rel="alternate" hreflang="${HTML_LANG[code]}" href="${SITE}${url(code, path)}" />`,
+    (code) => `<link rel="alternate" hreflang="${HTML_LANG[code]}" href="${SITE}${route(code, path)}" />`,
   ).join('\n');
-  const canonical = `${SITE}${url(l, path)}`;
-  const ogImage = `${SITE}${image || '/img/about/portrait-01.webp'}`;
+  const canonical = `${SITE}${route(l, path)}`;
+  const ogImage = `${SITE}${image || D.portrait}`;
   return `<!doctype html>
 <html lang="${HTML_LANG[l]}">
 <head>
@@ -204,10 +218,11 @@ ${alternates}
 <meta property="og:image" content="${ogImage}" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#121110" />
-<link rel="icon" type="image/png" href="/favicon.png" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<link rel="preload" href="/fonts/metropolis-400.woff" as="font" type="font/woff" crossorigin />
-<script>${THEME_SCRIPT}</script>
+<meta http-equiv="Content-Security-Policy" content="${CSP}" />${NOINDEX ? '\n<meta name="robots" content="noindex" />' : ''}
+<link rel="icon" type="image/png" href="${a('/favicon.png')}" />
+<link rel="apple-touch-icon" href="${a('/apple-touch-icon.png')}" />
+<link rel="preload" href="${a('/fonts/metropolis-400.woff')}" as="font" type="font/woff" crossorigin />
+<script>${THEME_SCRIPT}</script>${l === 'en' && path === R.home ? `\n<script>${LANG_SCRIPT}</script>` : ''}
 <link rel="stylesheet" href="${CSS_URL}" />
 <script src="${JS_URL}" defer></script>
 </head>
@@ -232,7 +247,7 @@ function homePage(l) {
   const slideHtml = slides
     .map(
       (p, i) => `<div class="slide${i === 0 ? ' is-active' : ''}" role="group" aria-roledescription="${esc(u.slide)}" aria-label="${i + 1} / ${N}"${i === 0 ? '' : ' aria-hidden="true"'}>
-    <div class="slide-img"><img class="fill" src="${p.cover}" alt="${esc(p.title)}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="object-position: ${p.focus}" /></div>
+    <div class="slide-img"><img class="fill" src="${a(p.cover)}" alt="${esc(p.title)}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="object-position: ${p.focus}" /></div>
     <div class="slide-cap"><span class="slide-title">${esc(p.title)}</span><span class="slide-kind">${esc(kindLabel(l, p))}</span>
       <a class="slide-cta" href="${url(l, R.project(p.slug))}"${i === 0 ? '' : ' tabindex="-1"'}>${esc(t.view)} <span aria-hidden="true">→</span></a></div>
   </div>`,
@@ -259,7 +274,7 @@ ${slideHtml}
 </section>
 <section class="band light"><div class="wrap sec">
 <div class="about-row home-about">
-  <div class="ph portrait"><img class="fill" src="${D.portrait}" alt="Fadi Pierre Saati" loading="lazy" decoding="async" /></div>
+  <div class="ph portrait"><img class="fill" src="${a(D.portrait)}" alt="Fadi Pierre Saati" loading="lazy" decoding="async" /></div>
   <div class="about-right">
     <div class="stats">${stats(l)}</div>
     <p class="about-p">${esc(D.about[l][0])}</p>
@@ -301,12 +316,12 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.work }])}
 function blockHtml(l, b, p) {
   switch (b.kind) {
     case 'img':
-      return `<figure class="shot flow-img"><img class="nat" src="${b.src}" alt="${esc(b.alt || p.title)}" loading="lazy" decoding="async" /></figure>`;
+      return `<figure class="shot flow-img"><img class="nat" src="${a(b.src)}" alt="${esc(b.alt || p.title)}" loading="lazy" decoding="async" /></figure>`;
     case 'grid':
       return `<div class="flow-grid">${b.items
         .map(
           (g) =>
-            `<figure class="shot"><img class="nat" src="${g.src}" alt="${esc(g.alt || p.title)}" loading="lazy" decoding="async" /></figure>`,
+            `<figure class="shot"><img class="nat" src="${a(g.src)}" alt="${esc(g.alt || p.title)}" loading="lazy" decoding="async" /></figure>`,
         )
         .join('')}</div>`;
     case 'text':
@@ -362,7 +377,7 @@ function aboutPage(l) {
 ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
 <div class="head-row"><h1 class="h1 reveal">${esc(t.about)}</h1><p class="small head-side">${esc(t.intro)}</p></div>
 <div class="about-row">
-  <div class="ph portrait"><img class="fill" src="${D.portrait}" alt="Fadi Pierre Saati" decoding="async" /></div>
+  <div class="ph portrait"><img class="fill" src="${a(D.portrait)}" alt="Fadi Pierre Saati" decoding="async" /></div>
   <div class="stats about-stats">${stats(l)}</div>
 </div>
 <div class="about-copy">${D.about[l].map((x) => `<p class="lead-p">${esc(x)}</p>`).join('')}</div>
@@ -377,13 +392,12 @@ function contactPage(l) {
 ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.contact }])}
 <div class="head-row"><h1 class="h1 reveal">${esc(t.contact)}</h1><p class="small head-side">${esc(t.ctaLede)}</p></div>
 <div class="contact-row">
-  <form class="form" action="/api/contact" method="post" data-thanks="${esc(t.thanks)}" data-err-config="${esc(u.formNotConfigured)}" data-err-invalid="${esc(u.formInvalid)}" data-err-send="${esc(u.formFailed)}" data-sending="${esc(u.sending)}">
+  <form class="form" data-to="${EMAIL}" data-subject="${esc(u.mailSubject)}" data-from-label="${esc(t.name)}" data-opened="${esc(u.mailOpened)}">
     <label class="field"><span>${esc(t.name)} *</span><input name="name" type="text" required autocomplete="name" maxlength="200" /></label>
     <label class="field"><span>${esc(t.email)} *</span><input name="email" type="email" required autocomplete="email" maxlength="320" /></label>
     <label class="field"><span>${esc(t.message)} *</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
-    <label class="hp" aria-hidden="true">Company<input name="company" type="text" tabindex="-1" autocomplete="off" /></label>
     <button class="btn" type="submit">${esc(t.send)} <span aria-hidden="true">→</span></button>
-    <p class="form-msg" role="status" aria-live="polite"></p>
+    <p class="form-msg" role="status" aria-live="polite">${esc(u.mailHint)}</p>
   </form>
   <dl class="facts contact-facts">
     <div><dt>${esc(t.emailLbl)}</dt><dd><a href="mailto:${EMAIL}">${EMAIL}</a></dd></div>
@@ -402,6 +416,30 @@ function notFoundPage(l) {
 <a class="btn" href="${url(l, R.home)}">${esc(t.home)} <span aria-hidden="true">→</span></a>
 </div></section>`;
   return shell(l, '/', { title: `404 — Fadi Pierre Saati`, description: u.notFound, body });
+}
+
+// ---------- old URLs ----------
+/** Old Adobe Portfolio URLs (root slugs and the old "Work" page) → new URLs. docs/domain.md#urls */
+const REDIRECTS = [
+  ['/work', R.projects],
+  ...projects.flatMap((p) => [
+    [`/${p.slug}`, R.project(p.slug)],
+    [`/work/${p.slug}`, R.project(p.slug)],
+  ]),
+];
+function redirectStub(to) {
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Redirecting… — Fadi Pierre Saati</title>
+<meta name="robots" content="noindex" />
+<link rel="canonical" href="${ORIGIN}${to}" />
+<meta http-equiv="refresh" content="0; url=${to}" />
+</head>
+<body><p><a href="${to}">${ORIGIN.replace('https://', '')}${to}</a></p></body>
+</html>
+`;
 }
 
 // ---------- write ----------
@@ -429,14 +467,22 @@ function build() {
   }
   write('404.html', notFoundPage('en'));
   const urls = LOCALES.flatMap((l) =>
-    [R.home, R.projects, ...projects.map((p) => R.project(p.slug)), R.about, R.contact].map((p) => `${SITE}${url(l, p)}`),
+    [R.home, R.projects, ...projects.map((p) => R.project(p.slug)), R.about, R.contact].map((p) => `${SITE}${route(l, p)}`),
   );
   write(
     'sitemap.xml',
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${u}</loc></url>`).join('\n')}\n</urlset>\n`,
   );
-  writeFileSync(join(DIST, '_headers'), readFileSync(join(DIST, '_headers'), 'utf8').replace('/*\n', `/*\n  Content-Security-Policy: ${CSP}\n`));
-  write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+  write('robots.txt', NOINDEX ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+  // GitHub Pages: serve folders starting with "_" (our /_assets) as-is.
+  write('.nojekyll', '');
+  // Old URLs → new ones. GitHub Pages has no server redirects, so each old URL gets a tiny page.
+  let stubs = 0;
+  for (const [from, to] of REDIRECTS) {
+    write(`${from.replace(/^\//, '')}/index.html`, redirectStub(a(to)));
+    stubs++;
+  }
+  console.log(`${stubs} redirect pages for old URLs`);
   console.log(`Built ${pages} pages in ${LOCALES.length} languages → dist/`);
 }
 

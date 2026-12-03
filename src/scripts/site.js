@@ -1,4 +1,4 @@
-// fadipsaati.com client script: theme, language menu, hero slider, tag filter, contact form.
+// fadipsaati.com client script: theme, language menu, hero slider, tag filter, contact form (mailto).
 // Plain JS, no dependencies. Every feature checks that its markup exists first.
 (() => {
   const $ = (sel, root = document) => root.querySelector(sel);
@@ -20,7 +20,7 @@
     });
   }
 
-  // ----- Language menu (choice remembered in the `lang` cookie, read by the Worker on "/") -----
+  // ----- Language menu (choice remembered in the `lang` cookie, read by the language script on "/") -----
   const langBtn = $('.lang-btn');
   const langMenu = $('#lang-menu');
   const scrim = $('.lang-scrim');
@@ -112,38 +112,19 @@
     );
   }
 
-  // ----- Contact form -----
+  // ----- Contact form: GitHub Pages has no server, so it opens the Visitor's email app -----
   const form = $('form.form');
   if (form) {
-    const msg = $('.form-msg', form);
-    const submit = $('button[type="submit"]', form);
-    const show = (text, err) => {
-      msg.textContent = text;
-      msg.classList.toggle('err', !!err);
-    };
-    form.addEventListener('submit', async (e) => {
+    form.addEventListener('submit', (e) => {
       e.preventDefault();
       if (!form.reportValidity()) return;
-      submit.disabled = true;
-      show(form.dataset.sending, false);
-      try {
-        const res = await fetch(form.action, { method: 'POST', body: new FormData(form) });
-        const data = await res.json().catch(() => ({}));
-        if (res.ok && data.ok) {
-          form.reset();
-          form.innerHTML = '';
-          const p = document.createElement('p');
-          p.className = 'h3 thanks';
-          p.textContent = form.dataset.thanks;
-          form.replaceWith(p);
-          return;
-        }
-        const key = data.error === 'not_configured' ? 'errConfig' : data.error === 'invalid' ? 'errInvalid' : 'errSend';
-        show(form.dataset[key], true);
-      } catch (err) {
-        show(form.dataset.errSend, true);
-      }
-      submit.disabled = false;
+      const f = new FormData(form);
+      const name = String(f.get('name') || '').trim();
+      const email = String(f.get('email') || '').trim();
+      const body = `${String(f.get('message') || '').trim()}\n\n— ${name} <${email}>`;
+      const subject = `${form.dataset.subject} — ${name}`;
+      window.location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      $('.form-msg', form).textContent = form.dataset.opened;
     });
   }
 })();

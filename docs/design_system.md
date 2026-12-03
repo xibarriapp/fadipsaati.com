@@ -56,3 +56,8 @@
 
 Dark by default. The toggle choice is saved in `localStorage` and applied by a tiny inline
 script before first paint (no flash). Its hash is allowed in the Content-Security-Policy.
+
+## Contact form
+
+Name, Email, Message and Send. Send opens the Visitor's email app with the message ready
+(a hint under the button says so); the address is also listed beside the form.

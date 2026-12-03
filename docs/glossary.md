@@ -20,7 +20,7 @@ and conversation. If you need a new term, add it here first.
 | **Locale** | One of the 6 languages: `en` (default), `es` (Castellano), `ca`, `fr`, `pt` (Brazilian Portuguese, `pt-BR`), `it`. | `LOCALES`, `Locale` | language code, lang (ok as cookie name) |
 | **Theme** | Light or dark appearance. Dark by default; the Visitor's toggle choice is remembered. | `theme` | mode, skin |
 | **Contact** | The page with the contact form, email, phone and LinkedIn. | `pages/contact` | get in touch, hire me |
-| **Preview** | A Cloudflare preview deployment of a PR, used for the manual check. | — | staging, test site |
-| **Production** | The live site at fadipsaati.com, deployed from `master`. | — | live, prod (ok informally) |
+| **Preview** | A copy of the Portfolio built from a PR, published at `…/pr-<n>/` on GitHub Pages, used for the manual check. | `gh-pages/pr-<n>/` | staging, test site |
+| **Production** | The live site, published from `master` to the `gh-pages` root (fadipsaati.com after the domain switch). | `gh-pages` root | live, prod (ok informally) |
 | **Design direction** | One of the candidate visual options explored before approval. Approved: 01 Eclipsis. | — | theme, template |
 | **Brand guidelines** | The extra boards (lockup, colours, clear space, palette, typography, app icon) added to the Exwalt Project at the Author's request. | `brand-0N.webp` | style guide |

@@ -9,11 +9,10 @@
     "slide": "slide",
     "carousel": "carousel",
     "filter": "Filter by tag",
-    "sending": "Sending…",
-    "formInvalid": "Please fill in your name, a valid email address and a message.",
-    "formNotConfigured": "The form isn’t available right now. Please write to me at fadi.saati.94@gmail.com.",
-    "formFailed": "Something went wrong and your message wasn’t sent. Please try again or write to me at fadi.saati.94@gmail.com.",
-    "notFound": "This page doesn’t exist, or it has moved."
+    "notFound": "This page doesn’t exist, or it has moved.",
+    "mailHint": "Opens your email app with the message ready to send.",
+    "mailOpened": "Your email app should now be open with your message. If nothing happened, write to fadi.saati.94@gmail.com.",
+    "mailSubject": "Portfolio contact"
   },
   "es": {
     "skip": "Saltar al contenido",
@@ -25,11 +24,10 @@
     "slide": "diapositiva",
     "carousel": "carrusel",
     "filter": "Filtrar por etiqueta",
-    "sending": "Enviando…",
-    "formInvalid": "Escribe tu nombre, un correo electrónico válido y un mensaje.",
-    "formNotConfigured": "El formulario no está disponible ahora mismo. Escríbeme a fadi.saati.94@gmail.com.",
-    "formFailed": "Algo ha fallado y tu mensaje no se ha enviado. Vuelve a intentarlo o escríbeme a fadi.saati.94@gmail.com.",
-    "notFound": "Esta página no existe o se ha movido."
+    "notFound": "Esta página no existe o se ha movido.",
+    "mailHint": "Se abre tu app de correo con el mensaje listo para enviar.",
+    "mailOpened": "Tu app de correo debería haberse abierto con el mensaje. Si no ha pasado nada, escríbeme a fadi.saati.94@gmail.com.",
+    "mailSubject": "Contacto desde el portfolio"
   },
   "ca": {
     "skip": "Salta al contingut",
@@ -41,11 +39,10 @@
     "slide": "diapositiva",
     "carousel": "carrusel",
     "filter": "Filtra per etiqueta",
-    "sending": "S’està enviant…",
-    "formInvalid": "Escriu el teu nom, una adreça electrònica vàlida i un missatge.",
-    "formNotConfigured": "El formulari no està disponible ara mateix. Escriu-me a fadi.saati.94@gmail.com.",
-    "formFailed": "Alguna cosa ha fallat i el missatge no s’ha enviat. Torna-ho a provar o escriu-me a fadi.saati.94@gmail.com.",
-    "notFound": "Aquesta pàgina no existeix o s’ha mogut."
+    "notFound": "Aquesta pàgina no existeix o s’ha mogut.",
+    "mailHint": "S’obre la teva app de correu amb el missatge a punt per enviar.",
+    "mailOpened": "La teva app de correu s’hauria d’haver obert amb el missatge. Si no ha passat res, escriu-me a fadi.saati.94@gmail.com.",
+    "mailSubject": "Contacte des del portfoli"
   },
   "fr": {
     "skip": "Aller au contenu",
@@ -57,11 +54,10 @@
     "slide": "diapositive",
     "carousel": "carrousel",
     "filter": "Filtrer par étiquette",
-    "sending": "Envoi en cours…",
-    "formInvalid": "Indiquez votre nom, une adresse e-mail valide et un message.",
-    "formNotConfigured": "Le formulaire n’est pas disponible pour le moment. Écrivez-moi à fadi.saati.94@gmail.com.",
-    "formFailed": "Une erreur est survenue et votre message n’a pas été envoyé. Réessayez ou écrivez-moi à fadi.saati.94@gmail.com.",
-    "notFound": "Cette page n’existe pas ou a été déplacée."
+    "notFound": "Cette page n’existe pas ou a été déplacée.",
+    "mailHint": "Ouvre votre messagerie avec le message prêt à envoyer.",
+    "mailOpened": "Votre messagerie devrait s’être ouverte avec votre message. Si rien ne s’est passé, écrivez-moi à fadi.saati.94@gmail.com.",
+    "mailSubject": "Contact depuis le portfolio"
   },
   "pt": {
     "skip": "Pular para o conteúdo",
@@ -73,11 +69,10 @@
     "slide": "slide",
     "carousel": "carrossel",
     "filter": "Filtrar por tag",
-    "sending": "Enviando…",
-    "formInvalid": "Preencha seu nome, um e-mail válido e uma mensagem.",
-    "formNotConfigured": "O formulário não está disponível no momento. Escreva para fadi.saati.94@gmail.com.",
-    "formFailed": "Algo deu errado e sua mensagem não foi enviada. Tente de novo ou escreva para fadi.saati.94@gmail.com.",
-    "notFound": "Esta página não existe ou foi movida."
+    "notFound": "Esta página não existe ou foi movida.",
+    "mailHint": "Abre seu app de e-mail com a mensagem pronta para enviar.",
+    "mailOpened": "Seu app de e-mail deve ter aberto com a mensagem. Se nada aconteceu, escreva para fadi.saati.94@gmail.com.",
+    "mailSubject": "Contato pelo portfólio"
   },
   "it": {
     "skip": "Vai al contenuto",
@@ -89,10 +84,9 @@
     "slide": "diapositiva",
     "carousel": "carosello",
     "filter": "Filtra per tag",
-    "sending": "Invio in corso…",
-    "formInvalid": "Inserisci il tuo nome, un indirizzo email valido e un messaggio.",
-    "formNotConfigured": "Il modulo non è disponibile al momento. Scrivimi a fadi.saati.94@gmail.com.",
-    "formFailed": "Qualcosa è andato storto e il messaggio non è stato inviato. Riprova o scrivimi a fadi.saati.94@gmail.com.",
-    "notFound": "Questa pagina non esiste o è stata spostata."
+    "notFound": "Questa pagina non esiste o è stata spostata.",
+    "mailHint": "Apre la tua app di posta con il messaggio pronto da inviare.",
+    "mailOpened": "La tua app di posta dovrebbe essersi aperta con il messaggio. Se non è successo nulla, scrivimi a fadi.saati.94@gmail.com.",
+    "mailSubject": "Contatto dal portfolio"
   }
 }

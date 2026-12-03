@@ -1,4 +1,4 @@
-# Every push to master deploys to production on Cloudflare Workers.
+# Every push to master publishes Production to the gh-pages branch (GitHub Pages serves it).
 name: Deploy
 
 on:
@@ -7,32 +7,44 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: deploy-production
+  group: gh-pages
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment: production
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - name: Secret scan (gitleaks)
         run: docker run --rm -v "$PWD:/repo" ghcr.io/gitleaks/gitleaks:latest git /repo --redact --verbose
-      - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-      - run: pnpm build
-      - run: pnpm check
-      - name: Deploy to Cloudflare Workers
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          wranglerVersion: '4.42.0'
-          command: deploy
+      - name: Work out the Production address
+        id: where
+        run: |
+          # public/CNAME present = custom domain at the root. Otherwise https://<owner>.github.io/<repo>/.
+          if [ -f public/CNAME ]; then
+            echo "origin=https://$(tr -d '[:space:]' < public/CNAME)" >> "$GITHUB_OUTPUT"; echo "base=" >> "$GITHUB_OUTPUT"
+          else
+            echo "origin=https://${GITHUB_REPOSITORY_OWNER}.github.io" >> "$GITHUB_OUTPUT"; echo "base=/${GITHUB_REPOSITORY#*/}" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build
+        run: node scripts/build.mjs
+        env:
+          SITE_BASE: ${{ steps.where.outputs.base }}
+          SITE_ORIGIN: ${{ steps.where.outputs.origin }}
+          # Not indexed until the custom domain is live.
+          SITE_NOINDEX: ${{ steps.where.outputs.base == '' && '0' || '1' }}
+      - name: Check
+        run: npm run check
+        env:
+          SITE_BASE: ${{ steps.where.outputs.base }}
+      - name: Publish Production
+        run: |
+          scripts/publish-gh-pages.sh "" "deploy: ${GITHUB_SHA::7}"

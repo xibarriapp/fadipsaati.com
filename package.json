@@ -8,12 +8,7 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node --check scripts/build.mjs && node --check scripts/check.mjs && node --check src/scripts/site.js && node scripts/check.mjs",
-    "dev": "node scripts/build.mjs && wrangler dev",
-    "preview": "node scripts/build.mjs && wrangler dev",
-    "deploy:manual": "node scripts/build.mjs && wrangler deploy"
-  },
-  "devDependencies": {
-    "wrangler": "^4.42.0"
+    "check": "node --check scripts/build.mjs && node --check scripts/check.mjs && node --check scripts/serve.mjs && node --check src/scripts/site.js && node scripts/check.mjs",
+    "preview": "node scripts/build.mjs && node scripts/serve.mjs"
   }
 }

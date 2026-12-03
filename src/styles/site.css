@@ -1,10 +1,10 @@
 /* fadipsaati.com — approved design direction 01 (Eclipsis). See docs/design_system.md */
-@font-face{font-family:'Metropolis';src:url(/fonts/metropolis-300.woff) format('woff');font-weight:300;font-style:normal;font-display:swap}
-@font-face{font-family:'Metropolis';src:url(/fonts/metropolis-400.woff) format('woff');font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:'Metropolis';src:url(/fonts/metropolis-500.woff) format('woff');font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:'Metropolis';src:url(/fonts/metropolis-600.woff) format('woff');font-weight:600;font-style:normal;font-display:swap}
-@font-face{font-family:'Metropolis';src:url(/fonts/metropolis-700.woff) format('woff');font-weight:700;font-style:normal;font-display:swap}
-@font-face{font-family:'Metropolis';src:url(/fonts/metropolis-400-italic.woff) format('woff');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Metropolis';src:url(../fonts/metropolis-300.woff) format('woff');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Metropolis';src:url(../fonts/metropolis-400.woff) format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Metropolis';src:url(../fonts/metropolis-500.woff) format('woff');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Metropolis';src:url(../fonts/metropolis-600.woff) format('woff');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Metropolis';src:url(../fonts/metropolis-700.woff) format('woff');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Metropolis';src:url(../fonts/metropolis-400-italic.woff) format('woff');font-weight:400;font-style:italic;font-display:swap}
 :root{color-scheme:dark;--body:'Metropolis',system-ui,sans-serif;--display:'Metropolis',system-ui,sans-serif;--label:'Metropolis',system-ui,sans-serif;--dw:400;--track:-0.02em;--h1:96px;--r:12px;--rb:99px;--bg:#121110;--fg:#F2E7DA;--muted:#A89F94;--line:#2A2623;--surface:#1C1A18;--alt:#F2E7DA;--altfg:#121110;--altmuted:#5E554C;--accent:#FF9000;--accentfg:#121110;--arrow:#F95100}
 :root[data-theme=light]{color-scheme:light;--bg:#F2E7DA;--fg:#121110;--muted:#5E554C;--line:#D9CCBC;--surface:#EADFD1;--alt:#121110;--altfg:#F2E7DA;--altmuted:#A89F94;--accent:#B33B00;--accentfg:#F2E7DA;--arrow:#B33B00}
 

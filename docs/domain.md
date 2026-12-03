@@ -33,16 +33,16 @@ labels were merged or removed at the Author's request.) Tag names are not transl
 ## URLs
 
 - Projects page: `/projects/`. Project pages: `/projects/<slug>/`. **Slugs are kept from the old site.**
-- Old root-level URLs (`/makfero`, …) and `/work`, `/work/*` redirect with **301** to
-  `/projects/…` (`public/_redirects`).
-- Canonical host: `fadipsaati.com` (no `www`; the Worker sends `www` → 301 to apex).
+- Old root-level URLs (`/makfero`, …) and `/work`, `/work/<slug>` redirect to `/projects/…`
+  through small redirect pages (GitHub Pages has no server redirects).
+- Canonical host: `fadipsaati.com` (no `www`; GitHub Pages sends `www` to the apex).
 
 ## Languages
 
 - Locales: **English (default), Castellano, Català, Français, Português (Brasil), Italiano**
   (`en`, `es`, `ca`, `fr`, `pt`, `it`). The switcher lists them in that order, with native names.
 - English at the root (`/projects/makfero/`); others prefixed (`/fr/projects/makfero/`). Slugs are NOT translated.
-- On `/`, the Worker redirects to the Visitor's browser language (`Accept-Language`) if supported.
+- On `/`, a tiny script sends the Visitor to their browser language if it is one of ours.
   A choice made with the language switcher is stored in a functional cookie `lang` and wins over the browser.
 - Translations are written by Claude and reviewed by the Author before publishing.
 - **Text inside images is never translated.**
@@ -50,11 +50,10 @@ labels were merged or removed at the Author's request.) Tag names are not transl
 ## Contact
 
 - Same as the old site: a **contact form** (Name, Email, Message) plus email, phone and LinkedIn.
-- The form posts to the Worker (`/api/contact`), which sends an email via Resend to the Author.
-- Until `RESEND_API_KEY` is set, the form shows a clear "not available, write to …" message
-  with the Author's email (decided at launch, 2026-12-03).
+- GitHub Pages has no server, so **Send opens the Visitor's email app** with the Author's address,
+  a subject and the message already filled in. The email address is also shown as text.
 
 ## Analytics & privacy
 
-- Cloudflare Web Analytics (cookieless). No cookie banner needed.
+- No analytics for now (GitHub Pages has none built in). No cookie banner needed.
 - Only cookie: `lang` (functional, language preference). Theme preference in `localStorage`.

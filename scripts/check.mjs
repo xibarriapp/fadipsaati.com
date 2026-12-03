@@ -6,6 +6,7 @@ import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const DIST = join(fileURLToPath(new URL('..', import.meta.url)), 'dist');
+const BASE = (process.env.SITE_BASE || '').replace(/\/+$/, '');
 const problems = [];
 const files = [];
 (function walk(dir) {
@@ -16,9 +17,10 @@ const files = [];
   }
 })(DIST);
 
-/** Resolves a site path the way Cloudflare static assets does (dir → index.html). */
+/** Resolves a site path the way GitHub Pages does (dir → index.html). */
 function exists(path) {
-  const clean = decodeURI(path.split('#')[0].split('?')[0]);
+  if (BASE && !path.startsWith(`${BASE}/`)) return false;
+  const clean = decodeURI(path.slice(BASE.length).split('#')[0].split('?')[0]);
   if (clean === '' || clean === '/') return existsSync(join(DIST, 'index.html'));
   const p = join(DIST, clean);
   if (clean.endsWith('/')) return existsSync(join(p, 'index.html'));
@@ -31,6 +33,12 @@ for (const file of files) {
   const html = readFileSync(file, 'utf8');
   if (!/<html lang="[a-z-]+/i.test(html)) problems.push(`${rel}: missing <html lang>`);
   if (!/<title>[^<]+<\/title>/.test(html)) problems.push(`${rel}: missing <title>`);
+  const refresh = html.match(/http-equiv="refresh" content="0; url=([^"]+)"/);
+  if (refresh) {
+    links++;
+    if (!exists(refresh[1])) problems.push(`${rel}: redirect to missing "${refresh[1]}"`);
+    continue;
+  }
   for (const bad of ['undefined', '[object Object]', '{{', 'NaN']) {
     const text = html.replace(/<script[\s\S]*?<\/script>/g, '');
     if (text.includes(bad)) problems.push(`${rel}: contains "${bad}"`);
