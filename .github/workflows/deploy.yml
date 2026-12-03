@@ -46,5 +46,7 @@ jobs:
         env:
           SITE_BASE: ${{ steps.where.outputs.base }}
       - name: Publish Production
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           scripts/publish-gh-pages.sh "" "deploy: ${GITHUB_SHA::7}"

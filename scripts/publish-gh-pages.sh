@@ -7,9 +7,14 @@ set -euo pipefail
 TARGET="${1:-}"
 MSG="${2:-publish}"
 WORK="$(mktemp -d)"
-REMOTE="$(git config --get remote.origin.url)"
+# In CI, authenticate with the built-in GITHUB_TOKEN (never printed). Locally, use origin as is.
+if [ -n "${GITHUB_TOKEN:-}" ] && [ -n "${GITHUB_REPOSITORY:-}" ]; then
+  REMOTE="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+else
+  REMOTE="$(git config --get remote.origin.url)"
+fi
 
-if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1; then
+if git ls-remote --exit-code --heads "$REMOTE" gh-pages >/dev/null 2>&1; then
   git clone --quiet --depth 1 --branch gh-pages "$REMOTE" "$WORK"
 else
   git init --quiet "$WORK"

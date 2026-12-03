@@ -63,6 +63,8 @@ jobs:
       - name: Publish Preview
         # Fork PRs cannot push; they still get build + checks.
         if: github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           scripts/publish-gh-pages.sh "pr-${{ github.event.pull_request.number }}" "preview: PR #${{ github.event.pull_request.number }} @ ${GITHUB_SHA::7}"
       - name: Comment the Preview link
