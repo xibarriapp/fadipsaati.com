@@ -1,0 +1,31 @@
+# Removes a PR's Preview folder from gh-pages when the PR is closed or merged.
+name: Remove Preview
+
+on:
+  pull_request:
+    types: [closed]
+
+concurrency:
+  group: gh-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  cleanup:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Delete pr-<n>/ from gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          R="https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git ls-remote --exit-code --heads "$R" gh-pages >/dev/null 2>&1 || exit 0
+          D="$(mktemp -d)"; git clone --quiet --depth 1 --branch gh-pages "$R" "$D"
+          cd "$D"; [ -d "pr-${{ github.event.pull_request.number }}" ] || exit 0
+          git rm -rq "pr-${{ github.event.pull_request.number }}"
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "preview: remove PR #${{ github.event.pull_request.number }}"; git push -q origin gh-pages

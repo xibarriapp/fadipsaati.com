@@ -1,0 +1,14 @@
+{
+  "name": "fadipsaati.com",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.18.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check scripts/build.mjs && node --check scripts/check.mjs && node --check scripts/serve.mjs && node --check src/scripts/site.js && node scripts/check.mjs",
+    "preview": "node scripts/build.mjs && node scripts/serve.mjs"
+  }
+}

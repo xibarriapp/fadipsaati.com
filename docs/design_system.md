@@ -1,0 +1,63 @@
+# Design system
+
+> Status: **approved** — Design direction **01 Eclipsis** (2026-12-03), after many rounds of
+> Author feedback on the design canvas. Source of truth in code: `src/styles/site.css`.
+
+## Principles
+
+- **Reference:** the Framer template *Eclipsis*: editorial, large light-weight headlines,
+  generous spacing, image-led Project grid.
+- **Brand:** colours and logo come from the Author's own identity (orange/rust on warm
+  near-black and cream).
+- **Images are the hero.** Project pages show every image, full width, one after another,
+  in the old site's order. Text never sits on the Author's images (except the hero slider caption,
+  over a dark gradient).
+- **Accessibility:** WCAG AA contrast in both Themes, visible focus, keyboard-operable menu,
+  slider and filters, 44 px touch targets, `prefers-reduced-motion` respected.
+
+## Tokens
+
+| Token | Dark (default) | Light |
+|---|---|---|
+| `--bg` | `#121110` | `#F2E7DA` |
+| `--fg` | `#F2E7DA` | `#121110` |
+| `--muted` | `#A89F94` | `#5E554C` |
+| `--line` | `#2A2623` | `#D9CCBC` |
+| `--surface` | `#1C1A18` | `#EADFD1` |
+| `--alt` / `--altfg` (inverted bands) | `#F2E7DA` / `#121110` | `#121110` / `#F2E7DA` |
+| `--accent` (buttons, highlights) | `#FF9000` | `#B33B00` |
+| `--arrow` (breadcrumbs = the arrow in the logo) | `#F95100` | `#B33B00` |
+
+- **Font:** Metropolis (300–700 + italic), self-hosted in `public/fonts/` (SIL OFL).
+- **Type scale:** H1 `clamp(48px, 6.7vw, 96px)`, H2 `clamp(40px, 4.45vw, 64px)`,
+  H3 `clamp(36px, 3.6vw, 52px)`, body 15–20 px, small 14 px. Tracking −0.02em on headings.
+- **Radius:** 12 px for images, cards, buttons and the CTA box (`--r`). Pills (language, tags) 99 px.
+- **Layout:** content max 1440 px, 80 px side padding (20 px under 900 px). Breakpoint 900 px.
+
+## Components
+
+- **Header:** sticky, blurred background. Logo (light/dark versions) left, nav centred
+  (Projects with count, About, Contact), right: language dropdown (globe + code, native names,
+  check mark) and a round theme button (sun/moon).
+- **Home:** title "Senior Designer & Illustrator" + subtitle; full-bleed **hero slider** of the first
+  5 Projects (clip-path wipe, no zoom; progress bars, arrows, counter; autoplay 6 s, pauses on hover/focus);
+  About band (portrait, 4 stats, intro); Selected work (first 4 Projects, 2-column, 3:4 covers).
+- **Project card:** cover 3:4 + title + subtitle. Hover: soft accent **glow** around the image and an
+  accent **underline** on the title. No image zoom.
+- **Breadcrumbs** on every page except Home, in the `--arrow` colour.
+- **Project page:** title, subtitle, optional Summary (4 fields), then every Block in order.
+  Text Blocks: max 760 px; **Subheadings** small uppercase accent with a divider above.
+  Embeds: 16:9 iframe with rounded border. Then "More projects" (next 3).
+- **Projects page:** tag filter pills + 2-column grid.
+- **CTA box** before the footer: "Let's work together" + Contact button.
+- **Footer:** the Author's **symbol** left (rotates 45° on hover), nav and contact columns, © line.
+
+## Theme
+
+Dark by default. The toggle choice is saved in `localStorage` and applied by a tiny inline
+script before first paint (no flash). Its hash is allowed in the Content-Security-Policy.
+
+## Contact form
+
+Name, Email, Message and Send. Send opens the Visitor's email app with the message ready
+(a hint under the button says so); the address is also listed beside the form.

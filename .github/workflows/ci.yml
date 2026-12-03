@@ -1,0 +1,82 @@
+# Every PR into master: secret scan, build + checks, then a Preview on GitHub Pages
+# at https://<pages-host>/<base>/pr-<n>/ and a comment with the link on the PR.
+name: CI
+
+on:
+  pull_request:
+    branches: [master]
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write # push the Preview to the gh-pages branch
+  pull-requests: write # comment the Preview link
+
+jobs:
+  secrets:
+    name: Secret scan (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: gitleaks
+        run: |
+          docker run --rm -v "$PWD:/repo" ghcr.io/gitleaks/gitleaks:latest \
+            git /repo --redact --verbose --log-opts="origin/${{ github.base_ref }}..HEAD"
+
+  preview:
+    name: Build, check and Preview
+    runs-on: ubuntu-latest
+    needs: secrets
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Work out the Preview address
+        id: where
+        run: |
+          # With a custom domain (CNAME on gh-pages) the site is at the domain root;
+          # before that it is at https://<owner>.github.io/<repo>/.
+          if git ls-remote --exit-code --heads origin gh-pages >/dev/null 2>&1 && \
+             git fetch --quiet --depth 1 origin gh-pages && git cat-file -e origin/gh-pages:CNAME 2>/dev/null; then
+            ORIGIN="https://$(git show origin/gh-pages:CNAME | tr -d '[:space:]')"; ROOT=""
+          else
+            ORIGIN="https://${GITHUB_REPOSITORY_OWNER}.github.io"; ROOT="/${GITHUB_REPOSITORY#*/}"
+          fi
+          echo "origin=$ORIGIN" >> "$GITHUB_OUTPUT"
+          echo "base=$ROOT/pr-${{ github.event.pull_request.number }}" >> "$GITHUB_OUTPUT"
+      # The build needs no packages: plain Node.
+      - name: Build
+        run: node scripts/build.mjs
+        env:
+          SITE_BASE: ${{ steps.where.outputs.base }}
+          SITE_ORIGIN: ${{ steps.where.outputs.origin }}
+          SITE_NOINDEX: '1'
+      - name: Check
+        run: npm run check
+        env:
+          SITE_BASE: ${{ steps.where.outputs.base }}
+      - name: Publish Preview
+        # Fork PRs cannot push; they still get build + checks.
+        if: github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          scripts/publish-gh-pages.sh "pr-${{ github.event.pull_request.number }}" "preview: PR #${{ github.event.pull_request.number }} @ ${GITHUB_SHA::7}"
+      - name: Comment the Preview link
+        if: github.event.pull_request.head.repo.full_name == github.repository
+        uses: actions/github-script@v7
+        env:
+          URL: ${{ steps.where.outputs.origin }}${{ steps.where.outputs.base }}/
+        with:
+          script: |
+            const marker = '<!-- preview-link -->';
+            const body = `${marker}\n🔍 **Preview:** ${process.env.URL}\n\nUpdated for ${context.sha.slice(0, 7)}. GitHub Pages can take 1–2 minutes to show it. Test it manually before merging (CLAUDE.md → Manual check).`;
+            const { data: comments } = await github.rest.issues.listComments({ ...context.repo, issue_number: context.issue.number });
+            const old = comments.find((c) => c.body && c.body.includes(marker));
+            if (old) await github.rest.issues.updateComment({ ...context.repo, comment_id: old.id, body });
+            else await github.rest.issues.createComment({ ...context.repo, issue_number: context.issue.number, body });

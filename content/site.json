@@ -1,0 +1,2085 @@
+{
+ "projects": [
+  {
+   "slug": "xibarri-uxui-case-study",
+   "title": "Xibarri",
+   "sub": "UX/UI Case Study",
+   "kind": "case",
+   "hue": 20,
+   "imgs": 50,
+   "tags": [
+    "UX/UI Design",
+    "Illustration",
+    "Graphic Design"
+   ],
+   "summary": {
+    "role": "Founder and sole designer; brand identity, illustration, research, user flows, wireframes and UI design.",
+    "context": "Self-initiated. It started from my own and my surroundings' experiences of missing Catalan festivals.",
+    "status": "MVP in progress",
+    "success": "Events saved or attended through the app, organisers publishing their own events, and returning users during festival season."
+   },
+   "intro": "Xibarri is a mobile application that centralizes the festivals, traditions, and cultural events of Catalonia on a single platform, facilitating access for both residents and tourists.",
+   "story": "Having recently moved to Barcelona, barely 6 months in, I was walking down Rocafort st. at around 9PM to take the metro. I started hearing tribal percussion sounds, along with fireworks emitted from people dressed as demons…\n\nA year later, I met my catalan friend who has been many years in the world of “correfocs”, and invited me to see the shows. That moment opened a whole new world for me. From this experience, and my love of Catalan cultural festivals, the app concept was born.",
+   "embed": "Interactive prototype (link)",
+   "cover": "/img/xibarri-uxui-case-study/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-01.webp",
+     "alt": "Xibarri — image 1"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-02.webp",
+     "alt": "Xibarri — image 2"
+    },
+    {
+     "kind": "text",
+     "text": "Xibarri is a mobile application that centralizes the festivals, traditions, and cultural events of Catalonia on a single platform, facilitating access for both residents and tourists.\nThe app seeks to preserve and promote the rich catalan culture, offering a practical and modern tool to discover and participate in the authentic celebrations of the territory."
+    },
+    {
+     "kind": "text",
+     "text": "Original Story:\nHaving recently moved to Barcelona, barely 6 months in, I was walking down Rocafort st. at around 9PM to take the metro.\nI started hearing tribal percussion sounds, along with fireworks emitted from people dressed as demons. At that time, I had no idea what was going on. From my first impression, I thought it was a satanic ritual, with me terrified of possibly becoming their sacrifice victim.\nA year later, I met my catalan friend who has been many years in the world of “correfocs”, and invited me to see the shows, assuring me it was nothing satanic, but only a famous Catalan tradition that dates back to the 7th century.\nThat moment opened a whole new world for me, with so many diverse traditional festivities of Catalonia, that I currently deeply enjoy and practice.\nBut I was faced with a problem; I had difficulties to find out about these festivities, because many of them were not advertised on the streets with posters, social media... but when finally I knew about them by word of mouth, the dates had already passed. From this experience, and my love of Catalan cultural festivals, the app concept was born."
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-03.webp",
+     "alt": "Xibarri — image 3"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-04.webp",
+     "alt": "Xibarri — image 4"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-05.webp",
+     "alt": "Xibarri — image 5"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-06.webp",
+     "alt": "Xibarri — image 6"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-07.webp",
+     "alt": "Xibarri — image 7"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-08.webp",
+     "alt": "Xibarri — image 8"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-09.webp",
+     "alt": "Xibarri — image 9"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-10.webp",
+     "alt": "Xibarri — image 10"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-11.webp",
+     "alt": "Xibarri — image 11"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-12.webp",
+     "alt": "Xibarri — image 12"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-13.webp",
+     "alt": "Xibarri — image 13"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-14.webp",
+     "alt": "Xibarri — image 14"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-15.webp",
+     "alt": "Xibarri — image 15"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-16.webp",
+     "alt": "Xibarri — image 16"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-17.webp",
+     "alt": "Xibarri — image 17"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-18.webp",
+     "alt": "Xibarri — image 18"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-19.webp",
+     "alt": "Xibarri — image 19"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-20.webp",
+     "alt": "Xibarri — image 20"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-21.webp",
+     "alt": "Xibarri — image 21"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-22.webp",
+     "alt": "Xibarri — image 22"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-23.webp",
+     "alt": "Xibarri — image 23"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-24.webp",
+     "alt": "Xibarri — image 24"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-25.webp",
+     "alt": "Xibarri — image 25"
+    },
+    {
+     "kind": "text",
+     "text": "PROTOTYPE"
+    },
+    {
+     "kind": "link",
+     "text": "claude.ai/artifact/LEAnDLmv2pA7i8GcTtESD6",
+     "href": "https://claude.ai/artifact/LEAnDLmv2pA7i8GcTtESD6"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-26.webp",
+     "alt": "Xibarri — image 26"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-27.webp",
+     "alt": "Xibarri — image 27"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-28.webp",
+     "alt": "Xibarri — image 28"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-29.webp",
+     "alt": "Xibarri — image 29"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-30.webp",
+     "alt": "Xibarri — image 30"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-31.webp",
+     "alt": "Xibarri — image 31"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-32.webp",
+     "alt": "Xibarri — image 32"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-33.webp",
+     "alt": "Xibarri — image 33"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-34.webp",
+     "alt": "Xibarri — image 34"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-35.webp",
+     "alt": "Xibarri — image 35"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-36.webp",
+     "alt": "Xibarri — image 36"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-37.webp",
+     "alt": "Xibarri — image 37"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-38.webp",
+     "alt": "Xibarri — image 38"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-39.webp",
+     "alt": "Xibarri — image 39"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-40.webp",
+     "alt": "Xibarri — image 40"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-41.webp",
+     "alt": "Xibarri — image 41"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-42.webp",
+     "alt": "Xibarri — image 42"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-43.webp",
+     "alt": "Xibarri — image 43"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-44.webp",
+     "alt": "Xibarri — image 44"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-45.webp",
+     "alt": "Xibarri — image 45"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-46.webp",
+     "alt": "Xibarri — image 46"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-47.webp",
+     "alt": "Xibarri — image 47"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-48.webp",
+     "alt": "Xibarri — image 48"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-49.webp",
+     "alt": "Xibarri — image 49"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xibarri-uxui-case-study/gallery-50.webp",
+     "alt": "Xibarri — image 50"
+    },
+    {
+     "kind": "link",
+     "text": "www.instagram.com/xibarrii",
+     "href": "https://www.instagram.com/xibarrii/"
+    }
+   ],
+   "imgTotal": 50,
+   "imgShown": 50
+  },
+  {
+   "slug": "oqtima-portal-uxui-design",
+   "title": "OQtima App",
+   "sub": "Brand Refresh + UX/UI Case Study",
+   "kind": "case",
+   "hue": 220,
+   "imgs": 19,
+   "tags": [
+    "UX/UI Design",
+    "Branding"
+   ],
+   "summary": {
+    "role": "Self-initiated proposal. I did the research, user flow, persona, brand refresh and UI design on my own.",
+    "context": "In-house at OQtima, 2026. The broker had a desktop-only portal, with a picture of someone holding a phone on the main hero banner.",
+    "status": "Proposal, not built. Presented to the marketing team, who welcomed the idea.",
+    "success": "Share of logins and trades from mobile, and fewer users switching to desktop to deposit or withdraw."
+   },
+   "intro": "OQtima reimagines trading as a calm, intuitive everyday experience — one seamless mobile platform designed around the way traders actually work.",
+   "story": "For a trading platform, trust and credibility are everything; a more solid and coherent identity tells potential clients, partners, and investors that OQtima is serious, stable, and thrives to stand out from the rest.",
+   "embed": "Figma prototype (embed)",
+   "cover": "/img/oqtima-portal-uxui-design/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-01.webp",
+     "alt": "OQtima App — image 1"
+    },
+    {
+     "kind": "text",
+     "text": "OQtima reimagines trading as a calm, intuitive everyday experience. From market data and order execution to portfolio tracking, risk management and performance insights, everything comes together in one seamless mobile platform designed around the way traders actually work.\nPurpose\nFor a trading platform, trust and credibility are everything; A more solid and coherent identity tells potential clients, partners, and investors that OQtima is serious, stable, and thrives to stand out from the rest.\nCompetitive Differentiation\nA distinct visual identity and a memorable slogan can take the brand to a different level\nCustomer Acquisition Cost\nThe stronger the brand identity, the more conversion rate of client acquisition\nRetention & Loyalty\nTraders who feel aligned with a brand’s identity stay longer\nTiming\nOQtima is launching competitions, promotions, collaborating with new campaigns, and currently we are looking to build a community around the brand for social media. So it would make all the sense to refresh the brand and align it with the top competitors."
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-02.webp",
+     "alt": "OQtima App — image 2"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-03.webp",
+     "alt": "OQtima App — image 3"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-04.webp",
+     "alt": "OQtima App — image 4"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-05.webp",
+     "alt": "OQtima App — image 5"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-06.webp",
+     "alt": "OQtima App — image 6"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-07.webp",
+     "alt": "OQtima App — image 7"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-08.webp",
+     "alt": "OQtima App — image 8"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-09.webp",
+     "alt": "OQtima App — image 9"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-10.webp",
+     "alt": "OQtima App — image 10"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-11.webp",
+     "alt": "OQtima App — image 11"
+    },
+    {
+     "kind": "embed",
+     "href": "https://embed.figma.com/proto/TDSQn7yg3YeCf9ASACQL0f/OQtima-Website-Extras?page-id=1268%3A22637&node-id=130450-47712&viewport=422%2C361%2C0.44&scaling=scale-down&content-scaling=fixed&starting-point-node-id=3345%3A42074&show-proto-sidebar=1&embed-host=share",
+     "text": "Open the interactive prototype"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-12.webp",
+     "alt": "OQtima App — image 12"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-13.webp",
+     "alt": "OQtima App — image 13"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-14.webp",
+     "alt": "OQtima App — image 14"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-15.webp",
+     "alt": "OQtima App — image 15"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-16.webp",
+     "alt": "OQtima App — image 16"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-17.webp",
+     "alt": "OQtima App — image 17"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-18.webp",
+     "alt": "OQtima App — image 18"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oqtima-portal-uxui-design/gallery-19.webp",
+     "alt": "OQtima App — image 19"
+    }
+   ],
+   "imgTotal": 19,
+   "imgShown": 19
+  },
+  {
+   "slug": "tradeneto",
+   "title": "TradeNeto",
+   "sub": "Branding + Web Design",
+   "kind": "project",
+   "hue": 150,
+   "imgs": 23,
+   "tags": [
+    "UX/UI Design",
+    "Branding"
+   ],
+   "summary": {
+    "role": "Lead designer. I owned the brand identity, information architecture, user flows and UI, including the 9-question matching flow and the broker comparison tool.",
+    "context": "A platform that helps traders compare forex brokers, prop firms and crypto exchanges.",
+    "status": "Live at www.tradeneto.com",
+    "success": "Quiz completions, clicks through to broker reviews, and returning visitors."
+   },
+   "cover": "/img/tradeneto/cover-00.webp",
+   "focus": "50% 22%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-03.webp",
+     "alt": "TradeNeto — image 1"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-02.webp",
+     "alt": "TradeNeto — image 2"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-03.webp",
+     "alt": "TradeNeto — image 3"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-04.webp",
+     "alt": "TradeNeto — image 4"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-05.webp",
+     "alt": "TradeNeto — image 5"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-06.webp",
+     "alt": "TradeNeto — image 6"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-07.webp",
+     "alt": "TradeNeto — image 7"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-08.webp",
+     "alt": "TradeNeto — image 8"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-09.webp",
+     "alt": "TradeNeto — image 9"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-10.webp",
+     "alt": "TradeNeto — image 10"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-11.webp",
+     "alt": "TradeNeto — image 11"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-12.webp",
+     "alt": "TradeNeto — image 12"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-13.webp",
+     "alt": "TradeNeto — image 13"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-14.webp",
+     "alt": "TradeNeto — image 14"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-15.webp",
+     "alt": "TradeNeto — image 15"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-16.webp",
+     "alt": "TradeNeto — image 16"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-17.webp",
+     "alt": "TradeNeto — image 17"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-18.webp",
+     "alt": "TradeNeto — image 18"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-19.webp",
+     "alt": "TradeNeto — image 19"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-20.webp",
+     "alt": "TradeNeto — image 20"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-21.webp",
+     "alt": "TradeNeto — image 21"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-22.webp",
+     "alt": "TradeNeto — image 22"
+    },
+    {
+     "kind": "img",
+     "src": "/img/tradeneto/gallery-23.webp",
+     "alt": "TradeNeto — image 23"
+    },
+    {
+     "kind": "link",
+     "text": "www.tradeneto.com",
+     "href": "https://www.tradeneto.com"
+    }
+   ],
+   "imgTotal": 23,
+   "imgShown": 23
+  },
+  {
+   "slug": "makfero",
+   "title": "Makfero",
+   "sub": "E-commerce Web Design",
+   "kind": "project",
+   "hue": 40,
+   "imgs": 1,
+   "tags": [
+    "UX/UI Design",
+    "Branding"
+   ],
+   "summary": {
+    "role": "Brand identity, design system, user flows and UI for the full e-commerce site.",
+    "context": "Freelance designer for Makfero Joaillier, a family jewellery maker in Brussels.",
+    "status": "Live at makfero.com.",
+    "success": "Online orders and enquiries, time spent on product pages, and visits to the “Notre histoire” page."
+   },
+   "cover": "/img/makfero/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/makfero/gallery-01.webp",
+     "alt": "Makfero — image 1"
+    },
+    {
+     "kind": "link",
+     "text": "www.makfero.com",
+     "href": "https://www.makfero.com"
+    }
+   ],
+   "imgTotal": 1,
+   "imgShown": 1
+  },
+  {
+   "slug": "oquro-mascot-design",
+   "title": "OQuro",
+   "sub": "Mascot Design",
+   "kind": "project",
+   "hue": 200,
+   "imgs": 15,
+   "tags": [
+    "Illustration"
+   ],
+   "summary": {
+    "role": "Direct the mascot design that is accustomed to the cultural adaptation of the japanese audience.",
+    "context": "In-house at OQtima, 2026. We needed a more adaptable brand representation in the japanese market.",
+    "status": "Shipped",
+    "success": "Share of logins and trades, campaign participations, more IBs and clients, positive feedback on cultural adaptation."
+   },
+   "cover": "/img/oquro-mascot-design/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-01.webp",
+     "alt": "OQuro — image 1"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-02.webp",
+     "alt": "OQuro — image 2"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-03.webp",
+     "alt": "OQuro — image 3"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-04.webp",
+     "alt": "OQuro — image 4"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-05.webp",
+     "alt": "OQuro — image 5"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-06.webp",
+     "alt": "OQuro — image 6"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-07.webp",
+     "alt": "OQuro — image 7"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-08.webp",
+     "alt": "OQuro — image 8"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-09.webp",
+     "alt": "OQuro — image 9"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-10.webp",
+     "alt": "OQuro — image 10"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-11.webp",
+     "alt": "OQuro — image 11"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-12.webp",
+     "alt": "OQuro — image 12"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-13.webp",
+     "alt": "OQuro — image 13"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-14.webp",
+     "alt": "OQuro — image 14"
+    },
+    {
+     "kind": "img",
+     "src": "/img/oquro-mascot-design/gallery-15.webp",
+     "alt": "OQuro — image 15"
+    }
+   ],
+   "imgTotal": 15,
+   "imgShown": 15
+  },
+  {
+   "slug": "exwalt-branding",
+   "title": "Exwalt",
+   "sub": "Branding",
+   "kind": "project",
+   "hue": 260,
+   "imgs": 9,
+   "tags": [
+    "Graphic Design",
+    "Branding"
+   ],
+   "intro": "My role was to create the Exwalt brand that aspired to emulate and compete with the likes of Apple and Microsoft. The result is a minimalist geometric shape that expresses boldness, technology, and limitless horizons.",
+   "cover": "/img/exwalt-branding/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "text",
+     "text": "Exwalt crafts sleek, innovative software solutions that transform your experience. From powerful data analytics to immersive digital environments, each product is designed with precision and simplicity, unlocking new possibilities effortlessly.\nMy role was to create the Exwalt brand that aspired to emulate and compete with the likes of Apple and Microsoft. The result is a minimalist geometric shape that expresses boldness, technology, and limitless horizons."
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/gallery-01.webp",
+     "alt": "Exwalt — image 1"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/gallery-02.webp",
+     "alt": "Exwalt — image 2"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/gallery-03.webp",
+     "alt": "Exwalt — image 3"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/gallery-04.webp",
+     "alt": "Exwalt — image 4"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/gallery-05.webp",
+     "alt": "Exwalt — image 5"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/gallery-06.webp",
+     "alt": "Exwalt — image 6"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/gallery-07.webp",
+     "alt": "Exwalt — image 7"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/gallery-08.webp",
+     "alt": "Exwalt — image 8"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/gallery-09.webp",
+     "alt": "Exwalt — image 9"
+    },
+    {
+     "kind": "text",
+     "text": "Brand guidelines"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/brand-01.webp",
+     "alt": "Exwalt — Primary lockup"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/brand-02.webp",
+     "alt": "Exwalt — Logo on brand colours"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/brand-03.webp",
+     "alt": "Exwalt — Clear space and minimum size"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/brand-04.webp",
+     "alt": "Exwalt — Colour palette"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/brand-05.webp",
+     "alt": "Exwalt — Typography"
+    },
+    {
+     "kind": "img",
+     "src": "/img/exwalt-branding/brand-06.webp",
+     "alt": "Exwalt — App icon and favicon"
+    },
+    {
+     "kind": "link",
+     "text": "exwalt.com",
+     "href": "https://exwalt.com/"
+    }
+   ],
+   "imgTotal": 15,
+   "imgShown": 15
+  },
+  {
+   "slug": "la-union-femenina-manises-football-club-rebranding",
+   "title": "La Unión Femenina Manises F.C.",
+   "sub": "Rebranding",
+   "kind": "project",
+   "hue": 0,
+   "imgs": 24,
+   "tags": [
+    "Graphic Design",
+    "Branding"
+   ],
+   "intro": "Rebranding of the Manises female division football club. Based on the union of 2 previous clubs, and symbolizing the famous valencian Torrejón de los Serranos.",
+   "cover": "/img/la-union-femenina-manises-football-club-rebranding/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-01.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 1"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-02.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 2"
+    },
+    {
+     "kind": "text",
+     "text": "Rebranding of the Manises female division footbal club. Based on the union of 2 previous clubs, and simbolizing the famous valencian Torrejón de los Serranos"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-03.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 3"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-04.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 4"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-05.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 5"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-06.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 6"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-07.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 7"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-08.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 8"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-09.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 9"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-10.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 10"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-11.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 11"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-12.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 12"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-13.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 13"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-14.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 14"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-15.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 15"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-16.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 16"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-17.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 17"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-18.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 18"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-19.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 19"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-20.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 20"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-21.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 21"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-22.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 22"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-23.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 23"
+    },
+    {
+     "kind": "text",
+     "text": "Plantillas para redes sociales"
+    },
+    {
+     "kind": "img",
+     "src": "/img/la-union-femenina-manises-football-club-rebranding/gallery-24.webp",
+     "alt": "La Unión Femenina Manises F.C. — image 24"
+    },
+    {
+     "kind": "link",
+     "text": "instagram.com/ufmanises",
+     "href": "https://instagram.com/ufmanises/"
+    }
+   ],
+   "imgTotal": 24,
+   "imgShown": 24
+  },
+  {
+   "slug": "topspin-2k25-illustration",
+   "title": "TopSpin 2K25",
+   "sub": "Illustration",
+   "kind": "project",
+   "hue": 120,
+   "imgs": 15,
+   "tags": [
+    "Illustration"
+   ],
+   "intro": "My role involved illustrating the athletes for the covers, including some of the GOATs like Serena Williams and Roger Federer, as well as new tennis stars like Swiatek, Tiafoe, and Alcaraz.",
+   "cover": "/img/topspin-2k25-illustration/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/topspin-2k25-illustration/gallery-01.webp",
+     "alt": "TopSpin 2K25 — image 1"
+    },
+    {
+     "kind": "text",
+     "text": "The long-awaited TopSpin 2K is officially back 🎾 And the very special visual identity created by DxD for 2K brings the love of tennis in every detail, including a fun color palette and modern gradients, some of the most legendary athletes in history illustrated in realistic style, and a series of 3Ds exclusively designed to represent the main elements of the game and each of the most important Grand Slam® venues in the world.\nMy role involved illustrating the athletes for the covers, including some of the GOATs like Serena Williams and Roger Federer, as well as new tennis stars like Swiatek, Tiafoe, and Alcaraz."
+    },
+    {
+     "kind": "embed",
+     "href": "https://player.vimeo.com/video/945848919",
+     "text": "Watch the video"
+    },
+    {
+     "kind": "grid",
+     "items": [
+      {
+       "src": "/img/topspin-2k25-illustration/gallery-02.webp",
+       "alt": "TopSpin 2K25 — image 2"
+      },
+      {
+       "src": "/img/topspin-2k25-illustration/gallery-03.webp",
+       "alt": "TopSpin 2K25 — image 3"
+      },
+      {
+       "src": "/img/topspin-2k25-illustration/gallery-04.webp",
+       "alt": "TopSpin 2K25 — image 4"
+      },
+      {
+       "src": "/img/topspin-2k25-illustration/gallery-05.webp",
+       "alt": "TopSpin 2K25 — image 5"
+      },
+      {
+       "src": "/img/topspin-2k25-illustration/gallery-06.webp",
+       "alt": "TopSpin 2K25 — image 6"
+      },
+      {
+       "src": "/img/topspin-2k25-illustration/gallery-07.webp",
+       "alt": "TopSpin 2K25 — image 7"
+      },
+      {
+       "src": "/img/topspin-2k25-illustration/gallery-08.webp",
+       "alt": "TopSpin 2K25 — image 8"
+      }
+     ]
+    },
+    {
+     "kind": "img",
+     "src": "/img/topspin-2k25-illustration/gallery-09.webp",
+     "alt": "TopSpin 2K25 — image 9"
+    },
+    {
+     "kind": "img",
+     "src": "/img/topspin-2k25-illustration/gallery-10.webp",
+     "alt": "TopSpin 2K25 — image 10"
+    },
+    {
+     "kind": "grid",
+     "items": [
+      {
+       "src": "/img/topspin-2k25-illustration/gallery-11.webp",
+       "alt": "TopSpin 2K25 — image 11"
+      },
+      {
+       "src": "/img/topspin-2k25-illustration/gallery-12.webp",
+       "alt": "TopSpin 2K25 — image 12"
+      }
+     ]
+    },
+    {
+     "kind": "img",
+     "src": "/img/topspin-2k25-illustration/gallery-13.webp",
+     "alt": "TopSpin 2K25 — image 13"
+    },
+    {
+     "kind": "img",
+     "src": "/img/topspin-2k25-illustration/gallery-14.webp",
+     "alt": "TopSpin 2K25 — image 14"
+    },
+    {
+     "kind": "img",
+     "src": "/img/topspin-2k25-illustration/gallery-15.webp",
+     "alt": "TopSpin 2K25 — image 15"
+    },
+    {
+     "kind": "text",
+     "text": "Client: 2K.\nAgency: Design by Disruption in partnership with TBWA\\Chiat\\Day Los Angeles.\nArt Studio: Rosa Eduardo Studio.\n3D Studio: Fuze Image Maker.\nLead Digital Painter: Eduardo Rosa. Digital Painter: Fadi Pierre Saati. Illustration Management: Lucia Angélica.\nChief Design Officer: Bruno Regalo. Associate Digital Design Director: Thiago Matsunaga. Design Supervisor: Gabriel Menezes. Associate Design Production Director: Alessandra Horn. Craft Production Assistant: Giselle Vargas. Brand Director Design: Monica Gelbecke. Motion: Patrick Neves."
+    }
+   ],
+   "imgTotal": 15,
+   "imgShown": 15
+  },
+  {
+   "slug": "mb-protect-print",
+   "title": "MB Protect",
+   "sub": "Print",
+   "kind": "project",
+   "hue": 30,
+   "imgs": 5,
+   "tags": [
+    "Graphic Design"
+   ],
+   "summary": {
+    "role": "Campaign designer for MB Protect.",
+    "context": "In-house at Unicorn Creations. The client wanted to promote his product in the most dangerous neighbourhoods in Belgium.",
+    "status": "Shipped",
+    "success": "The client lets us know that there was an increase in conversion and product purchase in the specified areas."
+   },
+   "cover": "/img/mb-protect-print/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/mb-protect-print/gallery-01.webp",
+     "alt": "MB Protect — image 1"
+    },
+    {
+     "kind": "img",
+     "src": "/img/mb-protect-print/gallery-02.webp",
+     "alt": "MB Protect — image 2"
+    },
+    {
+     "kind": "img",
+     "src": "/img/mb-protect-print/gallery-03.webp",
+     "alt": "MB Protect — image 3"
+    },
+    {
+     "kind": "img",
+     "src": "/img/mb-protect-print/gallery-04.webp",
+     "alt": "MB Protect — image 4"
+    },
+    {
+     "kind": "img",
+     "src": "/img/mb-protect-print/gallery-05.webp",
+     "alt": "MB Protect — image 5"
+    },
+    {
+     "kind": "link",
+     "text": "mbprotect.be",
+     "href": "https://mbprotect.be/"
+    }
+   ],
+   "imgTotal": 5,
+   "imgShown": 5
+  },
+  {
+   "slug": "xxxiii-diada-castellers-de-sants-poster-design",
+   "title": "XXXIII Diada Castellers de Sants",
+   "sub": "Poster Design",
+   "kind": "project",
+   "hue": 350,
+   "imgs": 3,
+   "tags": [
+    "Graphic Design",
+    "Illustration"
+   ],
+   "cover": "/img/xxxiii-diada-castellers-de-sants-poster-design/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/xxxiii-diada-castellers-de-sants-poster-design/gallery-01.webp",
+     "alt": "XXXIII Diada Castellers de Sants — image 1"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xxxiii-diada-castellers-de-sants-poster-design/gallery-02.webp",
+     "alt": "XXXIII Diada Castellers de Sants — image 2"
+    },
+    {
+     "kind": "img",
+     "src": "/img/xxxiii-diada-castellers-de-sants-poster-design/gallery-03.webp",
+     "alt": "XXXIII Diada Castellers de Sants — image 3"
+    }
+   ],
+   "imgTotal": 3,
+   "imgShown": 3
+  },
+  {
+   "slug": "personal-branding-fadi-pierre-saati",
+   "title": "Fadi Pierre Saati",
+   "sub": "Personal Branding",
+   "kind": "project",
+   "hue": 280,
+   "imgs": 10,
+   "tags": [
+    "Graphic Design",
+    "Branding"
+   ],
+   "cover": "/img/personal-branding-fadi-pierre-saati/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/personal-branding-fadi-pierre-saati/gallery-01.webp",
+     "alt": "Fadi Pierre Saati — image 1"
+    },
+    {
+     "kind": "img",
+     "src": "/img/personal-branding-fadi-pierre-saati/gallery-02.webp",
+     "alt": "Fadi Pierre Saati — image 2"
+    },
+    {
+     "kind": "img",
+     "src": "/img/personal-branding-fadi-pierre-saati/gallery-03.webp",
+     "alt": "Fadi Pierre Saati — image 3"
+    },
+    {
+     "kind": "img",
+     "src": "/img/personal-branding-fadi-pierre-saati/gallery-04.webp",
+     "alt": "Fadi Pierre Saati — image 4"
+    },
+    {
+     "kind": "img",
+     "src": "/img/personal-branding-fadi-pierre-saati/gallery-05.webp",
+     "alt": "Fadi Pierre Saati — image 5"
+    },
+    {
+     "kind": "img",
+     "src": "/img/personal-branding-fadi-pierre-saati/gallery-06.webp",
+     "alt": "Fadi Pierre Saati — image 6"
+    },
+    {
+     "kind": "img",
+     "src": "/img/personal-branding-fadi-pierre-saati/gallery-07.webp",
+     "alt": "Fadi Pierre Saati — image 7"
+    },
+    {
+     "kind": "img",
+     "src": "/img/personal-branding-fadi-pierre-saati/gallery-08.webp",
+     "alt": "Fadi Pierre Saati — image 8"
+    },
+    {
+     "kind": "img",
+     "src": "/img/personal-branding-fadi-pierre-saati/gallery-09.webp",
+     "alt": "Fadi Pierre Saati — image 9"
+    },
+    {
+     "kind": "img",
+     "src": "/img/personal-branding-fadi-pierre-saati/gallery-10.webp",
+     "alt": "Fadi Pierre Saati — image 10"
+    }
+   ],
+   "imgTotal": 10,
+   "imgShown": 10
+  },
+  {
+   "slug": "beemob-summer-campaign",
+   "title": "BeeMob",
+   "sub": "Summer Campaign",
+   "kind": "project",
+   "hue": 190,
+   "imgs": 3,
+   "tags": [
+    "Graphic Design"
+   ],
+   "intro": "BeeMob launched 3 new bus lines along the mediterranean french coast, and asked for a campaign showing passengers as relaxed as they would be on the beach, by the pool, or simply enjoying the coast.",
+   "cover": "/img/beemob-summer-campaign/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "text",
+     "text": "BeeMob launched 3 new bus lines to facilitate movement around the mediterranean french coast. So they asked for a campaign that would show that the passenger would be as relaxed as they would be in the beach, pool, or simply enjoying themselves on the coast."
+    },
+    {
+     "kind": "img",
+     "src": "/img/beemob-summer-campaign/gallery-01.webp",
+     "alt": "BeeMob — image 1"
+    },
+    {
+     "kind": "img",
+     "src": "/img/beemob-summer-campaign/gallery-02.webp",
+     "alt": "BeeMob — image 2"
+    },
+    {
+     "kind": "img",
+     "src": "/img/beemob-summer-campaign/gallery-03.webp",
+     "alt": "BeeMob — image 3"
+    }
+   ],
+   "imgTotal": 3,
+   "imgShown": 3
+  },
+  {
+   "slug": "choco-charlie-cover-art",
+   "title": "Choco Charlie",
+   "sub": "Cover Art",
+   "kind": "project",
+   "hue": 25,
+   "imgs": 9,
+   "tags": [
+    "Illustration"
+   ],
+   "cover": "/img/choco-charlie-cover-art/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/choco-charlie-cover-art/gallery-01.webp",
+     "alt": "Choco Charlie — image 1"
+    },
+    {
+     "kind": "img",
+     "src": "/img/choco-charlie-cover-art/gallery-02.webp",
+     "alt": "Choco Charlie — image 2"
+    },
+    {
+     "kind": "img",
+     "src": "/img/choco-charlie-cover-art/gallery-03.webp",
+     "alt": "Choco Charlie — image 3"
+    },
+    {
+     "kind": "img",
+     "src": "/img/choco-charlie-cover-art/gallery-04.webp",
+     "alt": "Choco Charlie — image 4"
+    },
+    {
+     "kind": "img",
+     "src": "/img/choco-charlie-cover-art/gallery-05.webp",
+     "alt": "Choco Charlie — image 5"
+    },
+    {
+     "kind": "img",
+     "src": "/img/choco-charlie-cover-art/gallery-06.webp",
+     "alt": "Choco Charlie — image 6"
+    },
+    {
+     "kind": "img",
+     "src": "/img/choco-charlie-cover-art/gallery-07.webp",
+     "alt": "Choco Charlie — image 7"
+    },
+    {
+     "kind": "img",
+     "src": "/img/choco-charlie-cover-art/gallery-08.webp",
+     "alt": "Choco Charlie — image 8"
+    },
+    {
+     "kind": "img",
+     "src": "/img/choco-charlie-cover-art/gallery-09.webp",
+     "alt": "Choco Charlie — image 9"
+    }
+   ],
+   "imgTotal": 9,
+   "imgShown": 9
+  },
+  {
+   "slug": "pepsico-ulearn-ugrow-presentation-design",
+   "title": "©PepsiCo — ULearn UGrow",
+   "sub": "Presentation Design",
+   "kind": "project",
+   "hue": 210,
+   "imgs": 12,
+   "tags": [
+    "Graphic Design",
+    "Illustration"
+   ],
+   "intro": "A branding presentation project for ©PepsiCo: a training program that enables team members to learn the essentials of coaching and grow personally and professionally. My task was the branding, the presentation design and the illustrations.",
+   "cover": "/img/pepsico-ulearn-ugrow-presentation-design/cover-00.webp",
+   "focus": "50% 40%",
+   "blocks": [
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-01.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 1"
+    },
+    {
+     "kind": "text",
+     "text": "U LEARN U GROW is a branding presentation project done for © PepsiCo that involves a training program which enables the members of the © PepsiCo team to learn the essentials of coaching, training, as well as steady personal and professional growth as an individual and a team. My task was to do the branding, as well as the presentation design and illustrations."
+    },
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-02.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 2"
+    },
+    {
+     "kind": "text",
+     "text": "Logo Sketches"
+    },
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-03.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 3"
+    },
+    {
+     "kind": "text",
+     "text": "Pattern"
+    },
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-04.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 4"
+    },
+    {
+     "kind": "text",
+     "text": "Doodles"
+    },
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-05.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 5"
+    },
+    {
+     "kind": "text",
+     "text": "Title layout"
+    },
+    {
+     "kind": "text",
+     "text": "Presentation samples"
+    },
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-06.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 6"
+    },
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-07.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 7"
+    },
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-08.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 8"
+    },
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-09.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 9"
+    },
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-10.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 10"
+    },
+    {
+     "kind": "img",
+     "src": "/img/pepsico-ulearn-ugrow-presentation-design/gallery-11.webp",
+     "alt": "©PepsiCo — ULearn UGrow — image 11"
+    }
+   ],
+   "imgTotal": 11,
+   "imgShown": 11
+  }
+ ],
+ "i18n": {
+  "en": {
+   "work": "Projects",
+   "about": "About",
+   "contact": "Contact",
+   "hi": "Hi, I’m Fadi Pierre Saati!",
+   "intro": "Senior multidisciplinary graphic designer, UX/UI designer and concept artist.",
+   "scroll": "Scroll down to see my work",
+   "selected": "Selected work",
+   "all": "All projects",
+   "view": "View project",
+   "role": "Role",
+   "context": "Context",
+   "status": "Status",
+   "success": "Success measure",
+   "next": "Next project",
+   "name": "Name",
+   "email": "Email address",
+   "message": "Message",
+   "send": "Send",
+   "thanks": "Thank you! I’ll get back to you soon.",
+   "cta": "Let’s work together",
+   "rights": "All rights reserved.",
+   "caseStudy": "Case study",
+   "allTag": "All",
+   "back": "Back to projects",
+   "clients": "Current and previous clients",
+   "dark": "Dark",
+   "light": "Light",
+   "overview": "Overview",
+   "story": "Story",
+   "process": "Process",
+   "prototype": "Prototype",
+   "projects": "projects",
+   "whatIDo": "What I do best",
+   "moreProjects": "More projects",
+   "yearsExp": "Years of experience",
+   "projectsShown": "Projects in this portfolio",
+   "brands": "Brands I’ve worked with",
+   "type": "Type",
+   "tagsLbl": "Tags",
+   "workLede": "A selection of branding, UX/UI, illustration and art direction projects.",
+   "ctaLede": "Whether you need a brand, a product interface or an illustration, write to me and let’s talk.",
+   "outcome": "The result",
+   "helloTitle": "Hello. I am a multidisciplinary designer with over 8 years of experience",
+   "heroTitle": "Senior Designer & Illustrator",
+   "heroSub": "Graphic · UX/UI · Illustration",
+   "emailLbl": "Email",
+   "phoneLbl": "Phone",
+   "moreImgs": "+ {n} more images",
+   "prevSlideLbl": "Previous slide",
+   "nextSlideLbl": "Next slide",
+   "homeLbl": "Back to home",
+   "langsSpoken": "Languages I speak",
+   "home": "Home"
+  },
+  "fr": {
+   "work": "Projets",
+   "about": "À propos",
+   "contact": "Contact",
+   "hi": "Bonjour, je suis Fadi Pierre Saati !",
+   "intro": "Designer graphique senior multidisciplinaire, designer UX/UI et concept artist.",
+   "scroll": "Faites défiler pour voir mon travail",
+   "selected": "Travaux sélectionnés",
+   "all": "Tous les projets",
+   "view": "Voir le projet",
+   "role": "Rôle",
+   "context": "Contexte",
+   "status": "Statut",
+   "success": "Mesure du succès",
+   "next": "Projet suivant",
+   "name": "Nom",
+   "email": "Adresse e-mail",
+   "message": "Message",
+   "send": "Envoyer",
+   "thanks": "Merci ! Je vous réponds très vite.",
+   "cta": "Travaillons ensemble",
+   "rights": "Tous droits réservés.",
+   "caseStudy": "Étude de cas",
+   "allTag": "Tous",
+   "back": "Retour aux projets",
+   "clients": "Clients actuels et passés",
+   "dark": "Sombre",
+   "light": "Clair",
+   "overview": "Aperçu",
+   "story": "Histoire",
+   "process": "Processus",
+   "prototype": "Prototype",
+   "projects": "projets",
+   "whatIDo": "Ce que je fais de mieux",
+   "moreProjects": "Plus de projets",
+   "yearsExp": "Années d’expérience",
+   "projectsShown": "Projets dans ce portfolio",
+   "brands": "Marques avec lesquelles j’ai travaillé",
+   "type": "Type",
+   "tagsLbl": "Tags",
+   "workLede": "Une sélection de projets de branding, UX/UI, illustration et direction artistique.",
+   "ctaLede": "Que ce soit pour une marque, une interface ou une illustration, écrivez-moi et parlons-en.",
+   "outcome": "Le résultat",
+   "helloTitle": "Bonjour. Je suis un designer multidisciplinaire avec plus de 8 ans d’expérience",
+   "heroTitle": "Designer senior & Illustrateur",
+   "heroSub": "Graphisme · UX/UI · Illustration",
+   "emailLbl": "E-mail",
+   "phoneLbl": "Téléphone",
+   "moreImgs": "+ {n} images de plus",
+   "prevSlideLbl": "Diapositive précédente",
+   "nextSlideLbl": "Diapositive suivante",
+   "homeLbl": "Retour à l’accueil",
+   "langsSpoken": "Langues que je parle",
+   "home": "Accueil"
+  },
+  "es": {
+   "work": "Proyectos",
+   "about": "Sobre mí",
+   "contact": "Contacto",
+   "hi": "¡Hola, soy Fadi Pierre Saati!",
+   "intro": "Diseñador gráfico sénior multidisciplinar, diseñador UX/UI y concept artist.",
+   "scroll": "Desliza para ver mi trabajo",
+   "selected": "Trabajos destacados",
+   "all": "Todos los proyectos",
+   "view": "Ver proyecto",
+   "role": "Rol",
+   "context": "Contexto",
+   "status": "Estado",
+   "success": "Cómo se mide el éxito",
+   "next": "Siguiente proyecto",
+   "name": "Nombre",
+   "email": "Correo electrónico",
+   "message": "Mensaje",
+   "send": "Enviar",
+   "thanks": "¡Gracias! Te responderé pronto.",
+   "cta": "Trabajemos juntos",
+   "rights": "Todos los derechos reservados.",
+   "caseStudy": "Caso de estudio",
+   "allTag": "Todos",
+   "back": "Volver a proyectos",
+   "clients": "Clientes actuales y anteriores",
+   "dark": "Oscuro",
+   "light": "Claro",
+   "overview": "Resumen",
+   "story": "Historia",
+   "process": "Proceso",
+   "prototype": "Prototipo",
+   "projects": "proyectos",
+   "whatIDo": "Lo que mejor hago",
+   "moreProjects": "Más proyectos",
+   "yearsExp": "Años de experiencia",
+   "projectsShown": "Proyectos en este portfolio",
+   "brands": "Marcas con las que he trabajado",
+   "type": "Tipo",
+   "tagsLbl": "Etiquetas",
+   "workLede": "Una selección de proyectos de branding, UX/UI, ilustración y dirección de arte.",
+   "ctaLede": "Tanto si necesitas una marca, una interfaz o una ilustración, escríbeme y hablamos.",
+   "outcome": "El resultado",
+   "helloTitle": "Hola. Soy un diseñador multidisciplinar con más de 8 años de experiencia",
+   "heroTitle": "Diseñador sénior e Ilustrador",
+   "heroSub": "Gráfico · UX/UI · Ilustración",
+   "emailLbl": "Correo electrónico",
+   "phoneLbl": "Teléfono",
+   "moreImgs": "+ {n} imágenes más",
+   "prevSlideLbl": "Diapositiva anterior",
+   "nextSlideLbl": "Diapositiva siguiente",
+   "homeLbl": "Volver al inicio",
+   "langsSpoken": "Idiomas que hablo",
+   "home": "Inicio"
+  },
+  "ca": {
+   "work": "Projectes",
+   "about": "Sobre mi",
+   "contact": "Contacte",
+   "hi": "Hola, sóc en Fadi Pierre Saati!",
+   "intro": "Dissenyador gràfic sènior multidisciplinari, dissenyador UX/UI i concept artist.",
+   "scroll": "Fes scroll per veure la meva feina",
+   "selected": "Treballs destacats",
+   "all": "Tots els projectes",
+   "view": "Veure el projecte",
+   "role": "Rol",
+   "context": "Context",
+   "status": "Estat",
+   "success": "Com es mesura l’èxit",
+   "next": "Següent projecte",
+   "name": "Nom",
+   "email": "Correu electrònic",
+   "message": "Missatge",
+   "send": "Envia",
+   "thanks": "Gràcies! Et respondré aviat.",
+   "cta": "Treballem junts",
+   "rights": "Tots els drets reservats.",
+   "caseStudy": "Cas d’estudi",
+   "allTag": "Tots",
+   "back": "Tornar als projectes",
+   "clients": "Clients actuals i anteriors",
+   "dark": "Fosc",
+   "light": "Clar",
+   "overview": "Resum",
+   "story": "Història",
+   "process": "Procés",
+   "prototype": "Prototip",
+   "projects": "projectes",
+   "whatIDo": "El que millor faig",
+   "moreProjects": "Més projectes",
+   "yearsExp": "Anys d’experiència",
+   "projectsShown": "Projectes en aquest portfoli",
+   "brands": "Marques amb què he treballat",
+   "type": "Tipus",
+   "tagsLbl": "Etiquetes",
+   "workLede": "Una selecció de projectes de branding, UX/UI, il·lustració i direcció d’art.",
+   "ctaLede": "Tant si necessites una marca, una interfície o una il·lustració, escriu-me i en parlem.",
+   "outcome": "El resultat",
+   "helloTitle": "Hola. Sóc un dissenyador multidisciplinari amb més de 8 anys d’experiència",
+   "heroTitle": "Dissenyador sènior i Il·lustrador",
+   "heroSub": "Gràfic · UX/UI · Il·lustració",
+   "emailLbl": "Correu electrònic",
+   "phoneLbl": "Telèfon",
+   "moreImgs": "+ {n} imatges més",
+   "prevSlideLbl": "Diapositiva anterior",
+   "nextSlideLbl": "Diapositiva següent",
+   "homeLbl": "Tornar a l’inici",
+   "langsSpoken": "Idiomes que parlo",
+   "home": "Inici"
+  },
+  "pt": {
+   "work": "Projetos",
+   "about": "Sobre",
+   "contact": "Contato",
+   "hi": "Olá, eu sou Fadi Pierre Saati!",
+   "intro": "Designer gráfico sênior multidisciplinar, designer UX/UI e concept artist.",
+   "scroll": "Role para ver meu trabalho",
+   "selected": "Trabalhos selecionados",
+   "all": "Todos os projetos",
+   "view": "Ver projeto",
+   "role": "Função",
+   "context": "Contexto",
+   "status": "Estado",
+   "success": "Como se mede o sucesso",
+   "next": "Próximo projeto",
+   "name": "Nome",
+   "email": "Endereço de e-mail",
+   "message": "Mensagem",
+   "send": "Enviar",
+   "thanks": "Obrigado! Vou te responder em breve.",
+   "cta": "Vamos trabalhar juntos",
+   "rights": "Todos os direitos reservados.",
+   "caseStudy": "Estudo de caso",
+   "allTag": "Todos",
+   "back": "Voltar aos projetos",
+   "clients": "Clientes atuais e anteriores",
+   "dark": "Escuro",
+   "light": "Claro",
+   "overview": "Resumo",
+   "story": "História",
+   "process": "Processo",
+   "prototype": "Protótipo",
+   "projects": "projetos",
+   "whatIDo": "O que faço melhor",
+   "moreProjects": "Mais projetos",
+   "yearsExp": "Anos de experiência",
+   "projectsShown": "Projetos neste portfólio",
+   "brands": "Marcas com as quais trabalhei",
+   "type": "Tipo",
+   "tagsLbl": "Etiquetas",
+   "workLede": "Uma seleção de projetos de branding, UX/UI, ilustração e direção de arte.",
+   "ctaLede": "Seja uma marca, uma interface ou uma ilustração, me escreva e vamos conversar.",
+   "outcome": "O resultado",
+   "helloTitle": "Olá. Sou um designer multidisciplinar com mais de 8 anos de experiência",
+   "heroTitle": "Designer sênior e Ilustrador",
+   "heroSub": "Design gráfico · UX/UI · Ilustração",
+   "emailLbl": "E-mail",
+   "phoneLbl": "Telefone",
+   "moreImgs": "+ {n} imagens",
+   "prevSlideLbl": "Slide anterior",
+   "nextSlideLbl": "Próximo slide",
+   "homeLbl": "Voltar ao início",
+   "langsSpoken": "Idiomas que falo",
+   "home": "Início"
+  },
+  "it": {
+   "work": "Progetti",
+   "about": "Chi sono",
+   "contact": "Contatti",
+   "hi": "Ciao, sono Fadi Pierre Saati!",
+   "intro": "Graphic designer senior multidisciplinare, designer UX/UI e concept artist.",
+   "scroll": "Scorri per vedere i miei lavori",
+   "selected": "Lavori selezionati",
+   "all": "Tutti i progetti",
+   "view": "Vedi progetto",
+   "role": "Ruolo",
+   "context": "Contesto",
+   "status": "Stato",
+   "success": "Come si misura il successo",
+   "next": "Progetto successivo",
+   "name": "Nome",
+   "email": "Indirizzo email",
+   "message": "Messaggio",
+   "send": "Invia",
+   "thanks": "Grazie! Ti risponderò presto.",
+   "cta": "Lavoriamo insieme",
+   "rights": "Tutti i diritti riservati.",
+   "caseStudy": "Caso studio",
+   "allTag": "Tutti",
+   "back": "Torna ai progetti",
+   "clients": "Clienti attuali e passati",
+   "dark": "Scuro",
+   "light": "Chiaro",
+   "overview": "Panoramica",
+   "story": "Storia",
+   "process": "Processo",
+   "prototype": "Prototipo",
+   "projects": "progetti",
+   "whatIDo": "Cosa faccio meglio",
+   "moreProjects": "Altri progetti",
+   "yearsExp": "Anni di esperienza",
+   "projectsShown": "Progetti in questo portfolio",
+   "brands": "Brand con cui ho lavorato",
+   "type": "Tipo",
+   "tagsLbl": "Tag",
+   "workLede": "Una selezione di progetti di branding, UX/UI, illustrazione e direzione artistica.",
+   "ctaLede": "Che tu abbia bisogno di un brand, di un’interfaccia o di un’illustrazione, scrivimi e parliamone.",
+   "outcome": "Il risultato",
+   "helloTitle": "Ciao. Sono un designer multidisciplinare con oltre 8 anni di esperienza",
+   "heroTitle": "Designer senior & Illustratore",
+   "heroSub": "Grafica · UX/UI · Illustrazione",
+   "emailLbl": "Email",
+   "phoneLbl": "Telefono",
+   "moreImgs": "+ altre {n} immagini",
+   "prevSlideLbl": "Slide precedente",
+   "nextSlideLbl": "Slide successiva",
+   "homeLbl": "Torna alla home",
+   "langsSpoken": "Lingue che parlo",
+   "home": "Home"
+  }
+ },
+ "about": {
+  "en": [
+   "I am a Senior Multidisciplinary and Multilingual Graphic Designer, UX/UI designer, and concept artist with over 8 years of experience, specializing in creating innovative visual solutions, with expertise in branding, UX/UI design, and art direction.",
+   "My approach combines art with functionality, ensuring results that impact both visually and strategically."
+  ],
+  "es": [
+   "Soy diseñador gráfico sénior multidisciplinar y multilingüe, diseñador UX/UI y concept artist con más de 8 años de experiencia, especializado en crear soluciones visuales innovadoras, con experiencia en branding, diseño UX/UI y dirección de arte.",
+   "Mi enfoque combina el arte con la funcionalidad, asegurando resultados que impactan tanto a nivel visual como estratégico."
+  ],
+  "ca": [
+   "Sóc dissenyador gràfic sènior multidisciplinari i multilingüe, dissenyador UX/UI i concept artist amb més de 8 anys d’experiència, especialitzat a crear solucions visuals innovadores, amb experiència en branding, disseny UX/UI i direcció d’art.",
+   "El meu enfocament combina l’art amb la funcionalitat i garanteix resultats que impacten tant visualment com estratègicament."
+  ],
+  "fr": [
+   "Je suis designer graphique senior multidisciplinaire et multilingue, designer UX/UI et concept artist avec plus de 8 ans d’expérience, spécialisé dans la création de solutions visuelles innovantes, avec une expertise en branding, design UX/UI et direction artistique.",
+   "Mon approche associe l’art à la fonctionnalité, pour des résultats qui ont un impact à la fois visuel et stratégique."
+  ],
+  "pt": [
+   "Sou designer gráfico sênior multidisciplinar e multilíngue, designer UX/UI e concept artist com mais de 8 anos de experiência, especializado em criar soluções visuais inovadoras, com expertise em branding, design UX/UI e direção de arte.",
+   "Minha abordagem combina arte e funcionalidade, garantindo resultados com impacto tanto visual quanto estratégico."
+  ],
+  "it": [
+   "Sono un graphic designer senior multidisciplinare e multilingue, designer UX/UI e concept artist con oltre 8 anni di esperienza, specializzato nella creazione di soluzioni visive innovative, con competenze in branding, design UX/UI e direzione artistica.",
+   "Il mio approccio unisce arte e funzionalità, garantendo risultati che hanno un impatto sia visivo sia strategico."
+  ]
+ },
+ "tr": {
+  "en": {
+   "Plantillas para redes sociales": "Social media templates"
+  },
+  "es": {
+   "UX/UI Case Study": "Caso de estudio UX/UI",
+   "Founder and sole designer; brand identity, illustration, research, user flows, wireframes and UI design.": "Fundador y único diseñador; identidad de marca, ilustración, investigación, flujos de usuario, wireframes y diseño de UI.",
+   "Self-initiated. It started from my own and my surroundings' experiences of missing Catalan festivals.": "Proyecto propio. Nació de mi experiencia y la de mi entorno perdiéndonos fiestas catalanas.",
+   "MVP in progress": "MVP en desarrollo",
+   "Events saved or attended through the app, organisers publishing their own events, and returning users during festival season.": "Eventos guardados o a los que se asiste a través de la app, organizadores que publican sus propios eventos y usuarios que vuelven durante la temporada de fiestas.",
+   "Xibarri is a mobile application that centralizes the festivals, traditions, and cultural events of Catalonia on a single platform, facilitating access for both residents and tourists.\nThe app seeks to preserve and promote the rich catalan culture, offering a practical and modern tool to discover and participate in the authentic celebrations of the territory.": "Xibarri es una aplicación móvil que reúne en una sola plataforma las fiestas, tradiciones y eventos culturales de Cataluña, facilitando el acceso tanto a residentes como a turistas.\nLa app busca preservar y promover la rica cultura catalana, ofreciendo una herramienta práctica y moderna para descubrir y participar en las celebraciones auténticas del territorio.",
+   "Original Story:\nHaving recently moved to Barcelona, barely 6 months in, I was walking down Rocafort st. at around 9PM to take the metro.\nI started hearing tribal percussion sounds, along with fireworks emitted from people dressed as demons. At that time, I had no idea what was going on. From my first impression, I thought it was a satanic ritual, with me terrified of possibly becoming their sacrifice victim.\nA year later, I met my catalan friend who has been many years in the world of “correfocs”, and invited me to see the shows, assuring me it was nothing satanic, but only a famous Catalan tradition that dates back to the 7th century.\nThat moment opened a whole new world for me, with so many diverse traditional festivities of Catalonia, that I currently deeply enjoy and practice.\nBut I was faced with a problem; I had difficulties to find out about these festivities, because many of them were not advertised on the streets with posters, social media... but when finally I knew about them by word of mouth, the dates had already passed. From this experience, and my love of Catalan cultural festivals, the app concept was born.": "Historia original:\nRecién llegado a Barcelona, apenas 6 meses después, bajaba por la calle Rocafort sobre las 9 de la noche para coger el metro.\nEmpecé a oír percusión tribal y petardos lanzados por gente disfrazada de demonios. En aquel momento no tenía ni idea de lo que pasaba. Mi primera impresión fue que era un ritual satánico, y me aterraba acabar siendo su víctima.\nUn año después conocí a un amigo catalán que lleva muchos años en el mundo de los “correfocs”. Me invitó a ver los espectáculos y me aseguró que no tenía nada de satánico: era una famosa tradición catalana que se remonta al siglo VII.\nAquel momento me abrió un mundo nuevo, lleno de fiestas tradicionales catalanas muy diversas, que hoy disfruto y practico intensamente.\nPero me encontré con un problema: me costaba enterarme de estas fiestas, porque muchas no se anunciaban con carteles por la calle ni en redes sociales... y cuando por fin me enteraba de boca en boca, las fechas ya habían pasado. De esta experiencia, y de mi amor por las fiestas culturales catalanas, nació el concepto de la app.",
+   "PROTOTYPE": "PROTOTIPO",
+   "Brand Refresh + UX/UI Case Study": "Rediseño de marca + caso de estudio UX/UI",
+   "Self-initiated proposal. I did the research, user flow, persona, brand refresh and UI design on my own.": "Propuesta por iniciativa propia. Hice yo solo la investigación, el flujo de usuario, el persona, el rediseño de marca y el diseño de UI.",
+   "In-house at OQtima, 2026. The broker had a desktop-only portal, with a picture of someone holding a phone on the main hero banner.": "En plantilla en OQtima, 2026. El bróker tenía un portal solo para escritorio, con la foto de alguien sujetando un móvil en el banner principal.",
+   "Proposal, not built. Presented to the marketing team, who welcomed the idea.": "Propuesta, no desarrollada. Presentada al equipo de marketing, que recibió bien la idea.",
+   "Share of logins and trades from mobile, and fewer users switching to desktop to deposit or withdraw.": "Proporción de accesos y operaciones desde el móvil, y menos usuarios que pasan al escritorio para depositar o retirar.",
+   "OQtima reimagines trading as a calm, intuitive everyday experience. From market data and order execution to portfolio tracking, risk management and performance insights, everything comes together in one seamless mobile platform designed around the way traders actually work.\nPurpose\nFor a trading platform, trust and credibility are everything; A more solid and coherent identity tells potential clients, partners, and investors that OQtima is serious, stable, and thrives to stand out from the rest.\nCompetitive Differentiation\nA distinct visual identity and a memorable slogan can take the brand to a different level\nCustomer Acquisition Cost\nThe stronger the brand identity, the more conversion rate of client acquisition\nRetention & Loyalty\nTraders who feel aligned with a brand’s identity stay longer\nTiming\nOQtima is launching competitions, promotions, collaborating with new campaigns, and currently we are looking to build a community around the brand for social media. So it would make all the sense to refresh the brand and align it with the top competitors.": "OQtima reinventa el trading como una experiencia diaria tranquila e intuitiva. De los datos de mercado y la ejecución de órdenes al seguimiento de la cartera, la gestión del riesgo y el análisis del rendimiento, todo se une en una plataforma móvil fluida, diseñada según la forma real de trabajar de los traders.\nPropósito\nEn una plataforma de trading, la confianza y la credibilidad lo son todo; una identidad más sólida y coherente transmite a clientes, socios e inversores potenciales que OQtima es seria, estable y aspira a destacar sobre el resto.\nDiferenciación competitiva\nUna identidad visual propia y un eslogan memorable pueden llevar la marca a otro nivel\nCoste de adquisición de clientes\nCuanto más fuerte es la identidad de marca, mayor es la tasa de conversión en la captación de clientes\nRetención y fidelidad\nLos traders que se identifican con una marca permanecen más tiempo\nMomento\nOQtima está lanzando competiciones y promociones, colaborando en nuevas campañas, y ahora mismo busca crear una comunidad en torno a la marca en redes sociales. Por eso tiene todo el sentido renovar la marca y alinearla con los principales competidores.",
+   "Open the interactive prototype": "Abrir el prototipo interactivo",
+   "Branding + Web Design": "Branding + diseño web",
+   "Lead designer. I owned the brand identity, information architecture, user flows and UI, including the 9-question matching flow and the broker comparison tool.": "Diseñador principal. Me encargué de la identidad de marca, la arquitectura de la información, los flujos de usuario y la UI, incluido el flujo de 9 preguntas para encontrar bróker y el comparador de brókers.",
+   "A platform that helps traders compare forex brokers, prop firms and crypto exchanges.": "Una plataforma que ayuda a los traders a comparar brókers de forex, prop firms y exchanges de criptomonedas.",
+   "Live at www.tradeneto.com": "Disponible en www.tradeneto.com",
+   "Quiz completions, clicks through to broker reviews, and returning visitors.": "Cuestionarios completados, clics hacia las reseñas de brókers y visitantes que vuelven.",
+   "E-commerce Web Design": "Diseño web de e-commerce",
+   "Brand identity, design system, user flows and UI for the full e-commerce site.": "Identidad de marca, sistema de diseño, flujos de usuario y UI de toda la tienda online.",
+   "Freelance designer for Makfero Joaillier, a family jewellery maker in Brussels.": "Diseñador freelance para Makfero Joaillier, joyería familiar de Bruselas.",
+   "Live at makfero.com.": "Disponible en makfero.com.",
+   "Online orders and enquiries, time spent on product pages, and visits to the “Notre histoire” page.": "Pedidos y consultas online, tiempo en las páginas de producto y visitas a la página “Notre histoire”.",
+   "Mascot Design": "Diseño de mascota",
+   "Direct the mascot design that is accustomed to the cultural adaptation of the japanese audience.": "Dirigir el diseño de una mascota adaptada culturalmente al público japonés.",
+   "In-house at OQtima, 2026. We needed a more adaptable brand representation in the japanese market.": "En plantilla en OQtima, 2026. Necesitábamos una representación de marca más adaptable al mercado japonés.",
+   "Shipped": "Publicado",
+   "Share of logins and trades, campaign participations, more IBs and clients, positive feedback on cultural adaptation.": "Proporción de accesos y operaciones, participación en campañas, más IB y clientes, y valoraciones positivas sobre la adaptación cultural.",
+   "Branding": "Branding",
+   "Exwalt crafts sleek, innovative software solutions that transform your experience. From powerful data analytics to immersive digital environments, each product is designed with precision and simplicity, unlocking new possibilities effortlessly.\nMy role was to create the Exwalt brand that aspired to emulate and compete with the likes of Apple and Microsoft. The result is a minimalist geometric shape that expresses boldness, technology, and limitless horizons.": "Exwalt crea soluciones de software elegantes e innovadoras que transforman tu experiencia. Del análisis de datos avanzado a los entornos digitales inmersivos, cada producto está diseñado con precisión y sencillez, abriendo nuevas posibilidades sin esfuerzo.\nMi función fue crear la marca Exwalt, que aspiraba a emular y competir con empresas como Apple y Microsoft. El resultado es una forma geométrica minimalista que expresa audacia, tecnología y horizontes sin límites.",
+   "Rebranding": "Rediseño de marca",
+   "Rebranding of the Manises female division footbal club. Based on the union of 2 previous clubs, and simbolizing the famous valencian Torrejón de los Serranos": "Rediseño de marca de la sección femenina del club de fútbol de Manises. Basado en la unión de 2 clubes anteriores y simbolizando el famoso Torrejón de los Serranos valenciano.",
+   "Plantillas para redes sociales": "Plantillas para redes sociales",
+   "Illustration": "Ilustración",
+   "The long-awaited TopSpin 2K is officially back 🎾 And the very special visual identity created by DxD for 2K brings the love of tennis in every detail, including a fun color palette and modern gradients, some of the most legendary athletes in history illustrated in realistic style, and a series of 3Ds exclusively designed to represent the main elements of the game and each of the most important Grand Slam® venues in the world.\nMy role involved illustrating the athletes for the covers, including some of the GOATs like Serena Williams and Roger Federer, as well as new tennis stars like Swiatek, Tiafoe, and Alcaraz.": "Vuelve el esperado TopSpin 2K 🎾 La identidad visual creada por DxD para 2K transmite el amor por el tenis en cada detalle: una paleta de colores divertida y degradados modernos, algunos de los atletas más legendarios de la historia ilustrados con estilo realista y una serie de 3D diseñados en exclusiva para representar los elementos principales del juego y cada una de las sedes de Grand Slam® más importantes del mundo.\nMi función fue ilustrar a los atletas de las portadas, entre ellos algunos de los mejores de la historia como Serena Williams y Roger Federer, y nuevas estrellas como Swiatek, Tiafoe y Alcaraz.",
+   "Watch the video": "Ver el vídeo",
+   "Print": "Impresión",
+   "Campaign designer for MB Protect.": "Diseñador de la campaña de MB Protect.",
+   "In-house at Unicorn Creations. The client wanted to promote his product in the most dangerous neighbourhoods in Belgium.": "En plantilla en Unicorn Creations. El cliente quería promocionar su producto en los barrios más peligrosos de Bélgica.",
+   "The client lets us know that there was an increase in conversion and product purchase in the specified areas.": "El cliente nos comunica un aumento de la conversión y de las compras del producto en las zonas indicadas.",
+   "Poster Design": "Diseño de cartel",
+   "Personal Branding": "Marca personal",
+   "Summer Campaign": "Campaña de verano",
+   "BeeMob launched 3 new bus lines to facilitate movement around the mediterranean french coast. So they asked for a campaign that would show that the passenger would be as relaxed as they would be in the beach, pool, or simply enjoying themselves on the coast.": "BeeMob lanzó 3 nuevas líneas de autobús para facilitar los desplazamientos por la costa mediterránea francesa. Pidieron una campaña que mostrara que el pasajero iría tan relajado como en la playa, en la piscina o simplemente disfrutando de la costa.",
+   "Cover Art": "Arte de portada",
+   "Presentation Design": "Diseño de presentación",
+   "U LEARN U GROW is a branding presentation project done for © PepsiCo that involves a training program which enables the members of the © PepsiCo team to learn the essentials of coaching, training, as well as steady personal and professional growth as an individual and a team. My task was to do the branding, as well as the presentation design and illustrations.": "U LEARN U GROW es un proyecto de branding y presentación para © PepsiCo: un programa de formación que permite a los miembros del equipo de © PepsiCo aprender lo esencial del coaching y la formación, y crecer de forma constante a nivel personal y profesional, como individuos y como equipo. Mi tarea fue el branding, el diseño de la presentación y las ilustraciones.",
+   "Logo Sketches": "Bocetos del logo",
+   "Pattern": "Patrón",
+   "Doodles": "Garabatos",
+   "Title layout": "Composición del título",
+   "Presentation samples": "Ejemplos de la presentación",
+   "Brand guidelines": "Manual de marca"
+  },
+  "ca": {
+   "UX/UI Case Study": "Cas d’estudi UX/UI",
+   "Founder and sole designer; brand identity, illustration, research, user flows, wireframes and UI design.": "Fundador i únic dissenyador; identitat de marca, il·lustració, recerca, fluxos d’usuari, wireframes i disseny d’UI.",
+   "Self-initiated. It started from my own and my surroundings' experiences of missing Catalan festivals.": "Projecte propi. Va néixer de la meva experiència i la del meu entorn perdent-nos festes catalanes.",
+   "MVP in progress": "MVP en desenvolupament",
+   "Events saved or attended through the app, organisers publishing their own events, and returning users during festival season.": "Esdeveniments desats o als quals s’assisteix a través de l’app, organitzadors que publiquen els seus propis esdeveniments i usuaris que tornen durant la temporada de festes.",
+   "Xibarri is a mobile application that centralizes the festivals, traditions, and cultural events of Catalonia on a single platform, facilitating access for both residents and tourists.\nThe app seeks to preserve and promote the rich catalan culture, offering a practical and modern tool to discover and participate in the authentic celebrations of the territory.": "Xibarri és una aplicació mòbil que reuneix en una sola plataforma les festes, tradicions i esdeveniments culturals de Catalunya, i en facilita l’accés tant a residents com a turistes.\nL’app vol preservar i promoure la rica cultura catalana, oferint una eina pràctica i moderna per descobrir i participar en les celebracions autèntiques del territori.",
+   "Original Story:\nHaving recently moved to Barcelona, barely 6 months in, I was walking down Rocafort st. at around 9PM to take the metro.\nI started hearing tribal percussion sounds, along with fireworks emitted from people dressed as demons. At that time, I had no idea what was going on. From my first impression, I thought it was a satanic ritual, with me terrified of possibly becoming their sacrifice victim.\nA year later, I met my catalan friend who has been many years in the world of “correfocs”, and invited me to see the shows, assuring me it was nothing satanic, but only a famous Catalan tradition that dates back to the 7th century.\nThat moment opened a whole new world for me, with so many diverse traditional festivities of Catalonia, that I currently deeply enjoy and practice.\nBut I was faced with a problem; I had difficulties to find out about these festivities, because many of them were not advertised on the streets with posters, social media... but when finally I knew about them by word of mouth, the dates had already passed. From this experience, and my love of Catalan cultural festivals, the app concept was born.": "Història original:\nAcabat d’arribar a Barcelona, amb prou feines 6 mesos després, baixava pel carrer Rocafort cap a les 9 del vespre per agafar el metro.\nVaig començar a sentir percussió tribal i petards llançats per gent disfressada de dimonis. En aquell moment no tenia ni idea del que passava. La meva primera impressió va ser que era un ritual satànic, i em feia pànic acabar sent-ne la víctima.\nUn any després vaig conèixer un amic català que fa molts anys que és al món dels “correfocs”. Em va convidar a veure els espectacles i em va assegurar que no tenien res de satànic: era una famosa tradició catalana que es remunta al segle VII.\nAquell moment em va obrir un món nou, ple de festes tradicionals catalanes molt diverses, que avui gaudeixo i practico intensament.\nPerò em vaig trobar amb un problema: em costava assabentar-me d’aquestes festes, perquè moltes no s’anunciaven amb cartells al carrer ni a les xarxes socials... i quan finalment me n’assabentava pel boca-orella, les dates ja havien passat. D’aquesta experiència, i del meu amor per les festes culturals catalanes, va néixer el concepte de l’app.",
+   "PROTOTYPE": "PROTOTIP",
+   "Brand Refresh + UX/UI Case Study": "Redisseny de marca + cas d’estudi UX/UI",
+   "Self-initiated proposal. I did the research, user flow, persona, brand refresh and UI design on my own.": "Proposta per iniciativa pròpia. Vaig fer tot sol la recerca, el flux d’usuari, el persona, el redisseny de marca i el disseny d’UI.",
+   "In-house at OQtima, 2026. The broker had a desktop-only portal, with a picture of someone holding a phone on the main hero banner.": "En plantilla a OQtima, 2026. El bròker tenia un portal només per a escriptori, amb la foto d’algú aguantant un mòbil al bàner principal.",
+   "Proposal, not built. Presented to the marketing team, who welcomed the idea.": "Proposta, no desenvolupada. Presentada a l’equip de màrqueting, que va rebre bé la idea.",
+   "Share of logins and trades from mobile, and fewer users switching to desktop to deposit or withdraw.": "Proporció d’accessos i operacions des del mòbil, i menys usuaris que passen a l’escriptori per dipositar o retirar.",
+   "OQtima reimagines trading as a calm, intuitive everyday experience. From market data and order execution to portfolio tracking, risk management and performance insights, everything comes together in one seamless mobile platform designed around the way traders actually work.\nPurpose\nFor a trading platform, trust and credibility are everything; A more solid and coherent identity tells potential clients, partners, and investors that OQtima is serious, stable, and thrives to stand out from the rest.\nCompetitive Differentiation\nA distinct visual identity and a memorable slogan can take the brand to a different level\nCustomer Acquisition Cost\nThe stronger the brand identity, the more conversion rate of client acquisition\nRetention & Loyalty\nTraders who feel aligned with a brand’s identity stay longer\nTiming\nOQtima is launching competitions, promotions, collaborating with new campaigns, and currently we are looking to build a community around the brand for social media. So it would make all the sense to refresh the brand and align it with the top competitors.": "OQtima reinventa el trading com una experiència diària tranquil·la i intuïtiva. De les dades de mercat i l’execució d’ordres al seguiment de la cartera, la gestió del risc i l’anàlisi del rendiment, tot s’uneix en una plataforma mòbil fluida, dissenyada segons la manera real de treballar dels traders.\nPropòsit\nEn una plataforma de trading, la confiança i la credibilitat ho són tot; una identitat més sòlida i coherent transmet a clients, socis i inversors potencials que OQtima és seriosa, estable i aspira a destacar sobre la resta.\nDiferenciació competitiva\nUna identitat visual pròpia i un eslògan memorable poden portar la marca a un altre nivell\nCost d’adquisició de clients\nCom més forta és la identitat de marca, més alta és la taxa de conversió en la captació de clients\nRetenció i fidelitat\nEls traders que s’identifiquen amb una marca s’hi queden més temps\nMoment\nOQtima està llançant competicions i promocions, col·laborant en noves campanyes, i ara mateix vol crear una comunitat al voltant de la marca a les xarxes socials. Per això té tot el sentit renovar la marca i alinear-la amb els principals competidors.",
+   "Open the interactive prototype": "Obrir el prototip interactiu",
+   "Branding + Web Design": "Branding + disseny web",
+   "Lead designer. I owned the brand identity, information architecture, user flows and UI, including the 9-question matching flow and the broker comparison tool.": "Dissenyador principal. Em vaig encarregar de la identitat de marca, l’arquitectura de la informació, els fluxos d’usuari i la UI, inclòs el flux de 9 preguntes per trobar bròker i el comparador de bròkers.",
+   "A platform that helps traders compare forex brokers, prop firms and crypto exchanges.": "Una plataforma que ajuda els traders a comparar bròkers de forex, prop firms i exchanges de criptomonedes.",
+   "Live at www.tradeneto.com": "Disponible a www.tradeneto.com",
+   "Quiz completions, clicks through to broker reviews, and returning visitors.": "Qüestionaris completats, clics cap a les ressenyes de bròkers i visitants que tornen.",
+   "E-commerce Web Design": "Disseny web d’e-commerce",
+   "Brand identity, design system, user flows and UI for the full e-commerce site.": "Identitat de marca, sistema de disseny, fluxos d’usuari i UI de tota la botiga en línia.",
+   "Freelance designer for Makfero Joaillier, a family jewellery maker in Brussels.": "Dissenyador freelance per a Makfero Joaillier, una joieria familiar de Brussel·les.",
+   "Live at makfero.com.": "Disponible a makfero.com.",
+   "Online orders and enquiries, time spent on product pages, and visits to the “Notre histoire” page.": "Comandes i consultes en línia, temps a les pàgines de producte i visites a la pàgina “Notre histoire”.",
+   "Mascot Design": "Disseny de mascota",
+   "Direct the mascot design that is accustomed to the cultural adaptation of the japanese audience.": "Dirigir el disseny d’una mascota adaptada culturalment al públic japonès.",
+   "In-house at OQtima, 2026. We needed a more adaptable brand representation in the japanese market.": "En plantilla a OQtima, 2026. Necessitàvem una representació de marca més adaptable al mercat japonès.",
+   "Shipped": "Publicat",
+   "Share of logins and trades, campaign participations, more IBs and clients, positive feedback on cultural adaptation.": "Proporció d’accessos i operacions, participació en campanyes, més IB i clients, i valoracions positives sobre l’adaptació cultural.",
+   "Branding": "Branding",
+   "Exwalt crafts sleek, innovative software solutions that transform your experience. From powerful data analytics to immersive digital environments, each product is designed with precision and simplicity, unlocking new possibilities effortlessly.\nMy role was to create the Exwalt brand that aspired to emulate and compete with the likes of Apple and Microsoft. The result is a minimalist geometric shape that expresses boldness, technology, and limitless horizons.": "Exwalt crea solucions de programari elegants i innovadores que transformen la teva experiència. De l’anàlisi de dades avançada als entorns digitals immersius, cada producte està dissenyat amb precisió i senzillesa, obrint noves possibilitats sense esforç.\nLa meva feina va ser crear la marca Exwalt, que aspirava a emular i competir amb empreses com Apple i Microsoft. El resultat és una forma geomètrica minimalista que expressa audàcia, tecnologia i horitzons sense límits.",
+   "Rebranding": "Redisseny de marca",
+   "Rebranding of the Manises female division footbal club. Based on the union of 2 previous clubs, and simbolizing the famous valencian Torrejón de los Serranos": "Redisseny de marca de la secció femenina del club de futbol de Manises. Basat en la unió de 2 clubs anteriors i simbolitzant el famós Torrejón de los Serranos valencià.",
+   "Plantillas para redes sociales": "Plantilles per a xarxes socials",
+   "Illustration": "Il·lustració",
+   "The long-awaited TopSpin 2K is officially back 🎾 And the very special visual identity created by DxD for 2K brings the love of tennis in every detail, including a fun color palette and modern gradients, some of the most legendary athletes in history illustrated in realistic style, and a series of 3Ds exclusively designed to represent the main elements of the game and each of the most important Grand Slam® venues in the world.\nMy role involved illustrating the athletes for the covers, including some of the GOATs like Serena Williams and Roger Federer, as well as new tennis stars like Swiatek, Tiafoe, and Alcaraz.": "Torna el tan esperat TopSpin 2K 🎾 La identitat visual creada per DxD per a 2K transmet l’amor pel tennis en cada detall: una paleta de colors divertida i degradats moderns, alguns dels atletes més llegendaris de la història il·lustrats amb estil realista i una sèrie de 3D dissenyats en exclusiva per representar els elements principals del joc i cadascuna de les seus de Grand Slam® més importants del món.\nLa meva feina va ser il·lustrar els atletes de les portades, entre ells alguns dels millors de la història com Serena Williams i Roger Federer, i noves estrelles com Swiatek, Tiafoe i Alcaraz.",
+   "Watch the video": "Veure el vídeo",
+   "Print": "Impressió",
+   "Campaign designer for MB Protect.": "Dissenyador de la campanya de MB Protect.",
+   "In-house at Unicorn Creations. The client wanted to promote his product in the most dangerous neighbourhoods in Belgium.": "En plantilla a Unicorn Creations. El client volia promocionar el seu producte als barris més perillosos de Bèlgica.",
+   "The client lets us know that there was an increase in conversion and product purchase in the specified areas.": "El client ens comunica un augment de la conversió i de les compres del producte a les zones indicades.",
+   "Poster Design": "Disseny de cartell",
+   "Personal Branding": "Marca personal",
+   "Summer Campaign": "Campanya d’estiu",
+   "BeeMob launched 3 new bus lines to facilitate movement around the mediterranean french coast. So they asked for a campaign that would show that the passenger would be as relaxed as they would be in the beach, pool, or simply enjoying themselves on the coast.": "BeeMob va llançar 3 noves línies d’autobús per facilitar els desplaçaments per la costa mediterrània francesa. Van demanar una campanya que mostrés que el passatger aniria tan relaxat com a la platja, a la piscina o simplement gaudint de la costa.",
+   "Cover Art": "Art de portada",
+   "Presentation Design": "Disseny de presentació",
+   "U LEARN U GROW is a branding presentation project done for © PepsiCo that involves a training program which enables the members of the © PepsiCo team to learn the essentials of coaching, training, as well as steady personal and professional growth as an individual and a team. My task was to do the branding, as well as the presentation design and illustrations.": "U LEARN U GROW és un projecte de branding i presentació per a © PepsiCo: un programa de formació que permet als membres de l’equip de © PepsiCo aprendre l’essencial del coaching i la formació, i créixer de manera constant a nivell personal i professional, com a individus i com a equip. La meva feina va ser el branding, el disseny de la presentació i les il·lustracions.",
+   "Logo Sketches": "Esbossos del logo",
+   "Pattern": "Patró",
+   "Doodles": "Gargots",
+   "Title layout": "Composició del títol",
+   "Presentation samples": "Exemples de la presentació",
+   "Brand guidelines": "Manual de marca"
+  },
+  "fr": {
+   "UX/UI Case Study": "Étude de cas UX/UI",
+   "Founder and sole designer; brand identity, illustration, research, user flows, wireframes and UI design.": "Fondateur et seul designer ; identité de marque, illustration, recherche, parcours utilisateurs, wireframes et design d’interface.",
+   "Self-initiated. It started from my own and my surroundings' experiences of missing Catalan festivals.": "Projet personnel. Il est né de mon expérience et de celle de mon entourage : nous ratons les fêtes catalanes.",
+   "MVP in progress": "MVP en cours",
+   "Events saved or attended through the app, organisers publishing their own events, and returning users during festival season.": "Événements enregistrés ou suivis via l’app, organisateurs qui publient leurs propres événements et utilisateurs qui reviennent pendant la saison des fêtes.",
+   "Xibarri is a mobile application that centralizes the festivals, traditions, and cultural events of Catalonia on a single platform, facilitating access for both residents and tourists.\nThe app seeks to preserve and promote the rich catalan culture, offering a practical and modern tool to discover and participate in the authentic celebrations of the territory.": "Xibarri est une application mobile qui réunit sur une seule plateforme les fêtes, traditions et événements culturels de Catalogne, et en facilite l’accès aux habitants comme aux touristes.\nL’app vise à préserver et promouvoir la riche culture catalane, avec un outil pratique et moderne pour découvrir les célébrations authentiques du territoire et y participer.",
+   "Original Story:\nHaving recently moved to Barcelona, barely 6 months in, I was walking down Rocafort st. at around 9PM to take the metro.\nI started hearing tribal percussion sounds, along with fireworks emitted from people dressed as demons. At that time, I had no idea what was going on. From my first impression, I thought it was a satanic ritual, with me terrified of possibly becoming their sacrifice victim.\nA year later, I met my catalan friend who has been many years in the world of “correfocs”, and invited me to see the shows, assuring me it was nothing satanic, but only a famous Catalan tradition that dates back to the 7th century.\nThat moment opened a whole new world for me, with so many diverse traditional festivities of Catalonia, that I currently deeply enjoy and practice.\nBut I was faced with a problem; I had difficulties to find out about these festivities, because many of them were not advertised on the streets with posters, social media... but when finally I knew about them by word of mouth, the dates had already passed. From this experience, and my love of Catalan cultural festivals, the app concept was born.": "L’histoire :\nArrivé à Barcelone depuis à peine 6 mois, je descendais la rue Rocafort vers 21 h pour prendre le métro.\nJ’ai commencé à entendre des percussions tribales et des feux d’artifice lancés par des gens déguisés en démons. Je n’avais aucune idée de ce qui se passait. Ma première impression : un rituel satanique, et j’étais terrifié à l’idée d’en devenir la victime.\nUn an plus tard, j’ai rencontré un ami catalan qui fait partie depuis des années du monde des « correfocs ». Il m’a invité à voir les spectacles et m’a assuré que ce n’était pas satanique du tout, mais une célèbre tradition catalane qui remonte au VIIe siècle.\nCe moment m’a ouvert un tout nouveau monde, avec une grande diversité de fêtes traditionnelles catalanes que j’apprécie et pratique aujourd’hui avec passion.\nMais je me suis heurté à un problème : j’avais du mal à connaître ces fêtes, car beaucoup n’étaient annoncées ni par des affiches dans la rue ni sur les réseaux sociaux... et quand j’en entendais enfin parler par le bouche-à-oreille, les dates étaient déjà passées. De cette expérience, et de mon amour des fêtes culturelles catalanes, est né le concept de l’app.",
+   "PROTOTYPE": "PROTOTYPE",
+   "Brand Refresh + UX/UI Case Study": "Refonte de marque + étude de cas UX/UI",
+   "Self-initiated proposal. I did the research, user flow, persona, brand refresh and UI design on my own.": "Proposition personnelle. J’ai réalisé seul la recherche, le parcours utilisateur, le persona, la refonte de marque et le design d’interface.",
+   "In-house at OQtima, 2026. The broker had a desktop-only portal, with a picture of someone holding a phone on the main hero banner.": "En interne chez OQtima, 2026. Le broker avait un portail uniquement sur ordinateur, avec la photo d’une personne tenant un téléphone dans la bannière principale.",
+   "Proposal, not built. Presented to the marketing team, who welcomed the idea.": "Proposition, non développée. Présentée à l’équipe marketing, qui a bien accueilli l’idée.",
+   "Share of logins and trades from mobile, and fewer users switching to desktop to deposit or withdraw.": "Part des connexions et des transactions sur mobile, et moins d’utilisateurs qui passent sur ordinateur pour déposer ou retirer.",
+   "OQtima reimagines trading as a calm, intuitive everyday experience. From market data and order execution to portfolio tracking, risk management and performance insights, everything comes together in one seamless mobile platform designed around the way traders actually work.\nPurpose\nFor a trading platform, trust and credibility are everything; A more solid and coherent identity tells potential clients, partners, and investors that OQtima is serious, stable, and thrives to stand out from the rest.\nCompetitive Differentiation\nA distinct visual identity and a memorable slogan can take the brand to a different level\nCustomer Acquisition Cost\nThe stronger the brand identity, the more conversion rate of client acquisition\nRetention & Loyalty\nTraders who feel aligned with a brand’s identity stay longer\nTiming\nOQtima is launching competitions, promotions, collaborating with new campaigns, and currently we are looking to build a community around the brand for social media. So it would make all the sense to refresh the brand and align it with the top competitors.": "OQtima réinvente le trading comme une expérience quotidienne calme et intuitive. Des données de marché et de l’exécution des ordres au suivi du portefeuille, à la gestion des risques et à l’analyse des performances, tout se réunit dans une plateforme mobile fluide, conçue selon la façon dont les traders travaillent vraiment.\nObjectif\nPour une plateforme de trading, la confiance et la crédibilité sont essentielles ; une identité plus solide et cohérente montre aux clients, partenaires et investisseurs potentiels qu’OQtima est sérieuse, stable et veut se démarquer.\nDifférenciation concurrentielle\nUne identité visuelle distinctive et un slogan mémorable peuvent faire passer la marque à un autre niveau\nCoût d’acquisition client\nPlus l’identité de marque est forte, plus le taux de conversion des nouveaux clients est élevé\nRétention et fidélité\nLes traders qui se reconnaissent dans une marque restent plus longtemps\nCalendrier\nOQtima lance des compétitions et des promotions, collabore à de nouvelles campagnes et cherche à construire une communauté autour de la marque sur les réseaux sociaux. Il est donc tout à fait logique de rafraîchir la marque et de l’aligner sur les principaux concurrents.",
+   "Open the interactive prototype": "Ouvrir le prototype interactif",
+   "Branding + Web Design": "Branding + design web",
+   "Lead designer. I owned the brand identity, information architecture, user flows and UI, including the 9-question matching flow and the broker comparison tool.": "Designer principal. J’étais responsable de l’identité de marque, de l’architecture de l’information, des parcours utilisateurs et de l’interface, dont le parcours de 9 questions pour trouver un broker et le comparateur de brokers.",
+   "A platform that helps traders compare forex brokers, prop firms and crypto exchanges.": "Une plateforme qui aide les traders à comparer brokers forex, prop firms et plateformes d’échange de cryptomonnaies.",
+   "Live at www.tradeneto.com": "En ligne sur www.tradeneto.com",
+   "Quiz completions, clicks through to broker reviews, and returning visitors.": "Questionnaires complétés, clics vers les avis sur les brokers et visiteurs qui reviennent.",
+   "E-commerce Web Design": "Design web e-commerce",
+   "Brand identity, design system, user flows and UI for the full e-commerce site.": "Identité de marque, design system, parcours utilisateurs et interface de l’ensemble de la boutique en ligne.",
+   "Freelance designer for Makfero Joaillier, a family jewellery maker in Brussels.": "Designer freelance pour Makfero Joaillier, joaillier familial à Bruxelles.",
+   "Live at makfero.com.": "En ligne sur makfero.com.",
+   "Online orders and enquiries, time spent on product pages, and visits to the “Notre histoire” page.": "Commandes et demandes en ligne, temps passé sur les pages produit et visites de la page « Notre histoire ».",
+   "Mascot Design": "Design de mascotte",
+   "Direct the mascot design that is accustomed to the cultural adaptation of the japanese audience.": "Diriger la création d’une mascotte adaptée culturellement au public japonais.",
+   "In-house at OQtima, 2026. We needed a more adaptable brand representation in the japanese market.": "En interne chez OQtima, 2026. Nous avions besoin d’une représentation de marque plus adaptée au marché japonais.",
+   "Shipped": "Livré",
+   "Share of logins and trades, campaign participations, more IBs and clients, positive feedback on cultural adaptation.": "Part des connexions et des transactions, participation aux campagnes, plus d’IB et de clients, et retours positifs sur l’adaptation culturelle.",
+   "Branding": "Branding",
+   "Exwalt crafts sleek, innovative software solutions that transform your experience. From powerful data analytics to immersive digital environments, each product is designed with precision and simplicity, unlocking new possibilities effortlessly.\nMy role was to create the Exwalt brand that aspired to emulate and compete with the likes of Apple and Microsoft. The result is a minimalist geometric shape that expresses boldness, technology, and limitless horizons.": "Exwalt conçoit des solutions logicielles élégantes et innovantes qui transforment votre expérience. De l’analyse de données avancée aux environnements numériques immersifs, chaque produit est pensé avec précision et simplicité, pour ouvrir de nouvelles possibilités sans effort.\nMon rôle était de créer la marque Exwalt, qui souhaitait égaler et concurrencer des entreprises comme Apple et Microsoft. Le résultat est une forme géométrique minimaliste qui exprime l’audace, la technologie et des horizons sans limites.",
+   "Rebranding": "Refonte de marque",
+   "Rebranding of the Manises female division footbal club. Based on the union of 2 previous clubs, and simbolizing the famous valencian Torrejón de los Serranos": "Refonte de marque de la section féminine du club de football de Manises. Basée sur l’union de 2 anciens clubs, elle symbolise le célèbre Torrejón de los Serranos de Valence.",
+   "Plantillas para redes sociales": "Modèles pour les réseaux sociaux",
+   "Illustration": "Illustration",
+   "The long-awaited TopSpin 2K is officially back 🎾 And the very special visual identity created by DxD for 2K brings the love of tennis in every detail, including a fun color palette and modern gradients, some of the most legendary athletes in history illustrated in realistic style, and a series of 3Ds exclusively designed to represent the main elements of the game and each of the most important Grand Slam® venues in the world.\nMy role involved illustrating the athletes for the covers, including some of the GOATs like Serena Williams and Roger Federer, as well as new tennis stars like Swiatek, Tiafoe, and Alcaraz.": "Le très attendu TopSpin 2K est de retour 🎾 L’identité visuelle créée par DxD pour 2K transmet l’amour du tennis dans chaque détail : une palette de couleurs ludique et des dégradés modernes, certains des athlètes les plus légendaires de l’histoire illustrés dans un style réaliste, et une série de 3D conçus en exclusivité pour représenter les éléments clés du jeu et chacun des plus grands sites du Grand Chelem® au monde.\nMon rôle a été d’illustrer les athlètes des couvertures, dont des légendes comme Serena Williams et Roger Federer, ainsi que de nouvelles stars comme Swiatek, Tiafoe et Alcaraz.",
+   "Watch the video": "Voir la vidéo",
+   "Print": "Print",
+   "Campaign designer for MB Protect.": "Designer de la campagne MB Protect.",
+   "In-house at Unicorn Creations. The client wanted to promote his product in the most dangerous neighbourhoods in Belgium.": "En interne chez Unicorn Creations. Le client voulait promouvoir son produit dans les quartiers les plus dangereux de Belgique.",
+   "The client lets us know that there was an increase in conversion and product purchase in the specified areas.": "Le client nous fait part d’une hausse de la conversion et des achats du produit dans les zones ciblées.",
+   "Poster Design": "Design d’affiche",
+   "Personal Branding": "Identité personnelle",
+   "Summer Campaign": "Campagne d’été",
+   "BeeMob launched 3 new bus lines to facilitate movement around the mediterranean french coast. So they asked for a campaign that would show that the passenger would be as relaxed as they would be in the beach, pool, or simply enjoying themselves on the coast.": "BeeMob a lancé 3 nouvelles lignes de bus pour faciliter les déplacements sur la côte méditerranéenne française. Ils ont demandé une campagne montrant que le passager serait aussi détendu qu’à la plage, à la piscine ou simplement en profitant de la côte.",
+   "Cover Art": "Illustration de couverture",
+   "Presentation Design": "Design de présentation",
+   "U LEARN U GROW is a branding presentation project done for © PepsiCo that involves a training program which enables the members of the © PepsiCo team to learn the essentials of coaching, training, as well as steady personal and professional growth as an individual and a team. My task was to do the branding, as well as the presentation design and illustrations.": "U LEARN U GROW est un projet de branding et de présentation pour © PepsiCo : un programme de formation qui permet aux membres de l’équipe © PepsiCo d’apprendre l’essentiel du coaching et de la formation, et de progresser durablement sur le plan personnel et professionnel, individuellement et en équipe. J’ai réalisé le branding, le design de la présentation et les illustrations.",
+   "Logo Sketches": "Croquis du logo",
+   "Pattern": "Motif",
+   "Doodles": "Gribouillis",
+   "Title layout": "Mise en page du titre",
+   "Presentation samples": "Exemples de la présentation",
+   "Brand guidelines": "Charte graphique"
+  },
+  "pt": {
+   "UX/UI Case Study": "Estudo de caso UX/UI",
+   "Founder and sole designer; brand identity, illustration, research, user flows, wireframes and UI design.": "Fundador e único designer; identidade de marca, ilustração, pesquisa, fluxos de usuário, wireframes e design de UI.",
+   "Self-initiated. It started from my own and my surroundings' experiences of missing Catalan festivals.": "Projeto próprio. Nasceu da minha experiência e da das pessoas ao meu redor, que sempre perdiam as festas catalãs.",
+   "MVP in progress": "MVP em desenvolvimento",
+   "Events saved or attended through the app, organisers publishing their own events, and returning users during festival season.": "Eventos salvos ou frequentados pelo app, organizadores publicando os próprios eventos e usuários que voltam durante a temporada de festas.",
+   "Xibarri is a mobile application that centralizes the festivals, traditions, and cultural events of Catalonia on a single platform, facilitating access for both residents and tourists.\nThe app seeks to preserve and promote the rich catalan culture, offering a practical and modern tool to discover and participate in the authentic celebrations of the territory.": "Xibarri é um aplicativo que reúne em uma única plataforma as festas, tradições e eventos culturais da Catalunha, facilitando o acesso de moradores e turistas.\nO app busca preservar e promover a rica cultura catalã, oferecendo uma ferramenta prática e moderna para descobrir e participar das celebrações autênticas da região.",
+   "Original Story:\nHaving recently moved to Barcelona, barely 6 months in, I was walking down Rocafort st. at around 9PM to take the metro.\nI started hearing tribal percussion sounds, along with fireworks emitted from people dressed as demons. At that time, I had no idea what was going on. From my first impression, I thought it was a satanic ritual, with me terrified of possibly becoming their sacrifice victim.\nA year later, I met my catalan friend who has been many years in the world of “correfocs”, and invited me to see the shows, assuring me it was nothing satanic, but only a famous Catalan tradition that dates back to the 7th century.\nThat moment opened a whole new world for me, with so many diverse traditional festivities of Catalonia, that I currently deeply enjoy and practice.\nBut I was faced with a problem; I had difficulties to find out about these festivities, because many of them were not advertised on the streets with posters, social media... but when finally I knew about them by word of mouth, the dates had already passed. From this experience, and my love of Catalan cultural festivals, the app concept was born.": "A história:\nTinha acabado de me mudar para Barcelona, nem 6 meses antes, e descia a rua Rocafort por volta das 21h para pegar o metrô.\nComecei a ouvir percussão tribal e fogos de artifício soltos por pessoas fantasiadas de demônios. Naquele momento eu não fazia ideia do que estava acontecendo. Minha primeira impressão foi de um ritual satânico, e fiquei apavorado de virar a vítima.\nUm ano depois, conheci um amigo catalão que participa há muitos anos do mundo dos “correfocs”. Ele me convidou para ver os espetáculos e garantiu que não havia nada de satânico: era uma famosa tradição catalã que remonta ao século VII.\nAquele momento abriu um mundo novo para mim, com festas tradicionais catalãs muito diversas, que hoje curto e pratico intensamente.\nMas eu tinha um problema: era difícil saber dessas festas, porque muitas não eram divulgadas em cartazes nas ruas nem nas redes sociais... e quando eu finalmente ficava sabendo no boca a boca, as datas já tinham passado. Dessa experiência, e do meu amor pelas festas culturais catalãs, nasceu o conceito do app.",
+   "PROTOTYPE": "PROTÓTIPO",
+   "Brand Refresh + UX/UI Case Study": "Rebranding + estudo de caso UX/UI",
+   "Self-initiated proposal. I did the research, user flow, persona, brand refresh and UI design on my own.": "Proposta por iniciativa própria. Fiz sozinho a pesquisa, o fluxo de usuário, a persona, o rebranding e o design de UI.",
+   "In-house at OQtima, 2026. The broker had a desktop-only portal, with a picture of someone holding a phone on the main hero banner.": "In-house na OQtima, 2026. A corretora tinha um portal só para desktop, com a foto de alguém segurando um celular no banner principal.",
+   "Proposal, not built. Presented to the marketing team, who welcomed the idea.": "Proposta, não desenvolvida. Apresentada ao time de marketing, que recebeu bem a ideia.",
+   "Share of logins and trades from mobile, and fewer users switching to desktop to deposit or withdraw.": "Participação de logins e operações pelo celular, e menos usuários indo para o desktop para depositar ou sacar.",
+   "OQtima reimagines trading as a calm, intuitive everyday experience. From market data and order execution to portfolio tracking, risk management and performance insights, everything comes together in one seamless mobile platform designed around the way traders actually work.\nPurpose\nFor a trading platform, trust and credibility are everything; A more solid and coherent identity tells potential clients, partners, and investors that OQtima is serious, stable, and thrives to stand out from the rest.\nCompetitive Differentiation\nA distinct visual identity and a memorable slogan can take the brand to a different level\nCustomer Acquisition Cost\nThe stronger the brand identity, the more conversion rate of client acquisition\nRetention & Loyalty\nTraders who feel aligned with a brand’s identity stay longer\nTiming\nOQtima is launching competitions, promotions, collaborating with new campaigns, and currently we are looking to build a community around the brand for social media. So it would make all the sense to refresh the brand and align it with the top competitors.": "OQtima reinventa o trading como uma experiência diária tranquila e intuitiva. Dos dados de mercado e da execução de ordens ao acompanhamento da carteira, à gestão de risco e à análise de desempenho, tudo se junta em uma plataforma mobile fluida, pensada para o jeito real como os traders trabalham.\nPropósito\nEm uma plataforma de trading, confiança e credibilidade são tudo; uma identidade mais sólida e coerente mostra a clientes, parceiros e investidores em potencial que a OQtima é séria, estável e quer se destacar.\nDiferenciação competitiva\nUma identidade visual marcante e um slogan memorável podem levar a marca a outro nível\nCusto de aquisição de clientes\nQuanto mais forte a identidade da marca, maior a taxa de conversão na aquisição de clientes\nRetenção e fidelidade\nTraders que se identificam com uma marca ficam mais tempo\nMomento\nA OQtima está lançando competições e promoções, colaborando em novas campanhas e quer construir uma comunidade em torno da marca nas redes sociais. Por isso faz todo o sentido renovar a marca e alinhá-la aos principais concorrentes.",
+   "Open the interactive prototype": "Abrir o protótipo interativo",
+   "Branding + Web Design": "Branding + web design",
+   "Lead designer. I owned the brand identity, information architecture, user flows and UI, including the 9-question matching flow and the broker comparison tool.": "Designer principal. Fui responsável pela identidade de marca, arquitetura da informação, fluxos de usuário e UI, incluindo o fluxo de 9 perguntas para encontrar a corretora ideal e o comparador de corretoras.",
+   "A platform that helps traders compare forex brokers, prop firms and crypto exchanges.": "Uma plataforma que ajuda traders a comparar corretoras de forex, prop firms e exchanges de criptomoedas.",
+   "Live at www.tradeneto.com": "No ar em www.tradeneto.com",
+   "Quiz completions, clicks through to broker reviews, and returning visitors.": "Questionários concluídos, cliques para as avaliações de corretoras e visitantes que voltam.",
+   "E-commerce Web Design": "Web design de e-commerce",
+   "Brand identity, design system, user flows and UI for the full e-commerce site.": "Identidade de marca, design system, fluxos de usuário e UI de toda a loja online.",
+   "Freelance designer for Makfero Joaillier, a family jewellery maker in Brussels.": "Designer freelancer para a Makfero Joaillier, joalheria familiar de Bruxelas.",
+   "Live at makfero.com.": "No ar em makfero.com.",
+   "Online orders and enquiries, time spent on product pages, and visits to the “Notre histoire” page.": "Pedidos e consultas online, tempo nas páginas de produto e visitas à página “Notre histoire”.",
+   "Mascot Design": "Design de mascote",
+   "Direct the mascot design that is accustomed to the cultural adaptation of the japanese audience.": "Dirigir o design de um mascote adaptado culturalmente ao público japonês.",
+   "In-house at OQtima, 2026. We needed a more adaptable brand representation in the japanese market.": "In-house na OQtima, 2026. Precisávamos de uma representação de marca mais adaptável ao mercado japonês.",
+   "Shipped": "Lançado",
+   "Share of logins and trades, campaign participations, more IBs and clients, positive feedback on cultural adaptation.": "Participação de logins e operações, adesão às campanhas, mais IBs e clientes, e feedback positivo sobre a adaptação cultural.",
+   "Branding": "Branding",
+   "Exwalt crafts sleek, innovative software solutions that transform your experience. From powerful data analytics to immersive digital environments, each product is designed with precision and simplicity, unlocking new possibilities effortlessly.\nMy role was to create the Exwalt brand that aspired to emulate and compete with the likes of Apple and Microsoft. The result is a minimalist geometric shape that expresses boldness, technology, and limitless horizons.": "A Exwalt cria soluções de software elegantes e inovadoras que transformam sua experiência. Da análise de dados avançada a ambientes digitais imersivos, cada produto é pensado com precisão e simplicidade, abrindo novas possibilidades sem esforço.\nMeu papel foi criar a marca Exwalt, que queria se equiparar e competir com empresas como Apple e Microsoft. O resultado é uma forma geométrica minimalista que expressa ousadia, tecnologia e horizontes sem limites.",
+   "Rebranding": "Rebranding",
+   "Rebranding of the Manises female division footbal club. Based on the union of 2 previous clubs, and simbolizing the famous valencian Torrejón de los Serranos": "Rebranding do time feminino do clube de futebol de Manises. Baseado na união de 2 clubes anteriores e simbolizando o famoso Torrejón de los Serranos, de Valência.",
+   "Plantillas para redes sociales": "Templates para redes sociais",
+   "Illustration": "Ilustração",
+   "The long-awaited TopSpin 2K is officially back 🎾 And the very special visual identity created by DxD for 2K brings the love of tennis in every detail, including a fun color palette and modern gradients, some of the most legendary athletes in history illustrated in realistic style, and a series of 3Ds exclusively designed to represent the main elements of the game and each of the most important Grand Slam® venues in the world.\nMy role involved illustrating the athletes for the covers, including some of the GOATs like Serena Williams and Roger Federer, as well as new tennis stars like Swiatek, Tiafoe, and Alcaraz.": "O tão aguardado TopSpin 2K está de volta 🎾 A identidade visual criada pela DxD para a 2K transmite o amor pelo tênis em cada detalhe: uma paleta de cores divertida e degradês modernos, alguns dos atletas mais lendários da história ilustrados em estilo realista e uma série de 3Ds criados com exclusividade para representar os principais elementos do jogo e cada uma das sedes de Grand Slam® mais importantes do mundo.\nMeu papel foi ilustrar os atletas das capas, incluindo alguns dos maiores de todos os tempos, como Serena Williams e Roger Federer, e novas estrelas como Swiatek, Tiafoe e Alcaraz.",
+   "Watch the video": "Assistir ao vídeo",
+   "Print": "Impresso",
+   "Campaign designer for MB Protect.": "Designer da campanha da MB Protect.",
+   "In-house at Unicorn Creations. The client wanted to promote his product in the most dangerous neighbourhoods in Belgium.": "In-house na Unicorn Creations. O cliente queria promover o produto nos bairros mais perigosos da Bélgica.",
+   "The client lets us know that there was an increase in conversion and product purchase in the specified areas.": "O cliente nos informa que houve aumento na conversão e nas compras do produto nas áreas escolhidas.",
+   "Poster Design": "Design de cartaz",
+   "Personal Branding": "Marca pessoal",
+   "Summer Campaign": "Campanha de verão",
+   "BeeMob launched 3 new bus lines to facilitate movement around the mediterranean french coast. So they asked for a campaign that would show that the passenger would be as relaxed as they would be in the beach, pool, or simply enjoying themselves on the coast.": "A BeeMob lançou 3 novas linhas de ônibus para facilitar o deslocamento pela costa mediterrânea francesa. Pediram uma campanha mostrando que o passageiro estaria tão relaxado quanto na praia, na piscina ou simplesmente aproveitando a costa.",
+   "Cover Art": "Arte de capa",
+   "Presentation Design": "Design de apresentação",
+   "U LEARN U GROW is a branding presentation project done for © PepsiCo that involves a training program which enables the members of the © PepsiCo team to learn the essentials of coaching, training, as well as steady personal and professional growth as an individual and a team. My task was to do the branding, as well as the presentation design and illustrations.": "U LEARN U GROW é um projeto de branding e apresentação para a © PepsiCo: um programa de treinamento que permite aos membros da equipe © PepsiCo aprender o essencial de coaching e treinamento, e crescer de forma constante no lado pessoal e profissional, individualmente e em equipe. Minha tarefa foi o branding, o design da apresentação e as ilustrações.",
+   "Logo Sketches": "Esboços do logo",
+   "Pattern": "Padrão",
+   "Doodles": "Rabiscos",
+   "Title layout": "Layout do título",
+   "Presentation samples": "Exemplos da apresentação",
+   "Brand guidelines": "Manual da marca"
+  },
+  "it": {
+   "UX/UI Case Study": "Caso studio UX/UI",
+   "Founder and sole designer; brand identity, illustration, research, user flows, wireframes and UI design.": "Fondatore e unico designer; identità di marca, illustrazione, ricerca, user flow, wireframe e design UI.",
+   "Self-initiated. It started from my own and my surroundings' experiences of missing Catalan festivals.": "Progetto personale. È nato dalla mia esperienza e da quella delle persone intorno a me, che si perdevano le feste catalane.",
+   "MVP in progress": "MVP in sviluppo",
+   "Events saved or attended through the app, organisers publishing their own events, and returning users during festival season.": "Eventi salvati o frequentati tramite l’app, organizzatori che pubblicano i propri eventi e utenti che tornano durante la stagione delle feste.",
+   "Xibarri is a mobile application that centralizes the festivals, traditions, and cultural events of Catalonia on a single platform, facilitating access for both residents and tourists.\nThe app seeks to preserve and promote the rich catalan culture, offering a practical and modern tool to discover and participate in the authentic celebrations of the territory.": "Xibarri è un’app che riunisce in un’unica piattaforma le feste, le tradizioni e gli eventi culturali della Catalogna, facilitandone l’accesso a residenti e turisti.\nL’app vuole preservare e promuovere la ricca cultura catalana, offrendo uno strumento pratico e moderno per scoprire e partecipare alle celebrazioni autentiche del territorio.",
+   "Original Story:\nHaving recently moved to Barcelona, barely 6 months in, I was walking down Rocafort st. at around 9PM to take the metro.\nI started hearing tribal percussion sounds, along with fireworks emitted from people dressed as demons. At that time, I had no idea what was going on. From my first impression, I thought it was a satanic ritual, with me terrified of possibly becoming their sacrifice victim.\nA year later, I met my catalan friend who has been many years in the world of “correfocs”, and invited me to see the shows, assuring me it was nothing satanic, but only a famous Catalan tradition that dates back to the 7th century.\nThat moment opened a whole new world for me, with so many diverse traditional festivities of Catalonia, that I currently deeply enjoy and practice.\nBut I was faced with a problem; I had difficulties to find out about these festivities, because many of them were not advertised on the streets with posters, social media... but when finally I knew about them by word of mouth, the dates had already passed. From this experience, and my love of Catalan cultural festivals, the app concept was born.": "La storia:\nTrasferito a Barcellona da appena 6 mesi, scendevo per carrer Rocafort verso le 21 per prendere la metro.\nHo iniziato a sentire percussioni tribali e fuochi d’artificio lanciati da persone vestite da demoni. In quel momento non avevo idea di cosa stesse succedendo. La mia prima impressione era che fosse un rito satanico, e avevo il terrore di diventarne la vittima.\nUn anno dopo ho conosciuto un amico catalano che da molti anni fa parte del mondo dei “correfocs”. Mi ha invitato a vedere gli spettacoli assicurandomi che non c’era niente di satanico: era una famosa tradizione catalana che risale al VII secolo.\nQuel momento mi ha aperto un mondo nuovo, fatto di tantissime feste tradizionali catalane, che oggi vivo e pratico con passione.\nMa avevo un problema: era difficile venire a sapere di queste feste, perché molte non erano pubblicizzate con manifesti per strada né sui social... e quando finalmente lo scoprivo col passaparola, le date erano già passate. Da questa esperienza, e dal mio amore per le feste culturali catalane, è nato il concept dell’app.",
+   "PROTOTYPE": "PROTOTIPO",
+   "Brand Refresh + UX/UI Case Study": "Restyling del brand + caso studio UX/UI",
+   "Self-initiated proposal. I did the research, user flow, persona, brand refresh and UI design on my own.": "Proposta di mia iniziativa. Ho curato da solo la ricerca, lo user flow, la persona, il restyling del brand e il design UI.",
+   "In-house at OQtima, 2026. The broker had a desktop-only portal, with a picture of someone holding a phone on the main hero banner.": "In-house presso OQtima, 2026. Il broker aveva un portale solo desktop, con la foto di una persona che tiene in mano un telefono nel banner principale.",
+   "Proposal, not built. Presented to the marketing team, who welcomed the idea.": "Proposta, non sviluppata. Presentata al team marketing, che ha accolto bene l’idea.",
+   "Share of logins and trades from mobile, and fewer users switching to desktop to deposit or withdraw.": "Quota di accessi e operazioni da mobile, e meno utenti che passano al desktop per depositare o prelevare.",
+   "OQtima reimagines trading as a calm, intuitive everyday experience. From market data and order execution to portfolio tracking, risk management and performance insights, everything comes together in one seamless mobile platform designed around the way traders actually work.\nPurpose\nFor a trading platform, trust and credibility are everything; A more solid and coherent identity tells potential clients, partners, and investors that OQtima is serious, stable, and thrives to stand out from the rest.\nCompetitive Differentiation\nA distinct visual identity and a memorable slogan can take the brand to a different level\nCustomer Acquisition Cost\nThe stronger the brand identity, the more conversion rate of client acquisition\nRetention & Loyalty\nTraders who feel aligned with a brand’s identity stay longer\nTiming\nOQtima is launching competitions, promotions, collaborating with new campaigns, and currently we are looking to build a community around the brand for social media. So it would make all the sense to refresh the brand and align it with the top competitors.": "OQtima reinventa il trading come un’esperienza quotidiana calma e intuitiva. Dai dati di mercato e l’esecuzione degli ordini al monitoraggio del portafoglio, alla gestione del rischio e all’analisi delle performance, tutto si riunisce in un’unica piattaforma mobile fluida, pensata per il modo in cui i trader lavorano davvero.\nScopo\nPer una piattaforma di trading, fiducia e credibilità sono tutto; un’identità più solida e coerente comunica a potenziali clienti, partner e investitori che OQtima è seria, stabile e punta a distinguersi.\nDifferenziazione competitiva\nUn’identità visiva distintiva e uno slogan memorabile possono portare il brand a un altro livello\nCosto di acquisizione clienti\nPiù forte è l’identità del brand, più alto è il tasso di conversione nell’acquisizione di clienti\nFidelizzazione\nI trader che si riconoscono in un brand restano più a lungo\nTempismo\nOQtima sta lanciando competizioni e promozioni, collabora a nuove campagne e vuole costruire una community intorno al brand sui social. Per questo ha tutto il senso rinnovare il brand e allinearlo ai principali concorrenti.",
+   "Open the interactive prototype": "Apri il prototipo interattivo",
+   "Branding + Web Design": "Branding + web design",
+   "Lead designer. I owned the brand identity, information architecture, user flows and UI, including the 9-question matching flow and the broker comparison tool.": "Lead designer. Ho curato identità di marca, architettura dell’informazione, user flow e UI, incluso il flusso di 9 domande per trovare il broker e lo strumento di confronto dei broker.",
+   "A platform that helps traders compare forex brokers, prop firms and crypto exchanges.": "Una piattaforma che aiuta i trader a confrontare broker forex, prop firm ed exchange di criptovalute.",
+   "Live at www.tradeneto.com": "Online su www.tradeneto.com",
+   "Quiz completions, clicks through to broker reviews, and returning visitors.": "Quiz completati, clic verso le recensioni dei broker e visitatori di ritorno.",
+   "E-commerce Web Design": "Web design e-commerce",
+   "Brand identity, design system, user flows and UI for the full e-commerce site.": "Identità di marca, design system, user flow e UI dell’intero negozio online.",
+   "Freelance designer for Makfero Joaillier, a family jewellery maker in Brussels.": "Designer freelance per Makfero Joaillier, gioielleria di famiglia a Bruxelles.",
+   "Live at makfero.com.": "Online su makfero.com.",
+   "Online orders and enquiries, time spent on product pages, and visits to the “Notre histoire” page.": "Ordini e richieste online, tempo trascorso sulle pagine prodotto e visite alla pagina “Notre histoire”.",
+   "Mascot Design": "Design di mascotte",
+   "Direct the mascot design that is accustomed to the cultural adaptation of the japanese audience.": "Dirigere il design di una mascotte adattata culturalmente al pubblico giapponese.",
+   "In-house at OQtima, 2026. We needed a more adaptable brand representation in the japanese market.": "In-house presso OQtima, 2026. Ci serviva una rappresentazione del brand più adattabile al mercato giapponese.",
+   "Shipped": "Pubblicato",
+   "Share of logins and trades, campaign participations, more IBs and clients, positive feedback on cultural adaptation.": "Quota di accessi e operazioni, partecipazione alle campagne, più IB e clienti, e feedback positivi sull’adattamento culturale.",
+   "Branding": "Branding",
+   "Exwalt crafts sleek, innovative software solutions that transform your experience. From powerful data analytics to immersive digital environments, each product is designed with precision and simplicity, unlocking new possibilities effortlessly.\nMy role was to create the Exwalt brand that aspired to emulate and compete with the likes of Apple and Microsoft. The result is a minimalist geometric shape that expresses boldness, technology, and limitless horizons.": "Exwalt crea soluzioni software eleganti e innovative che trasformano la tua esperienza. Dall’analisi avanzata dei dati agli ambienti digitali immersivi, ogni prodotto è progettato con precisione e semplicità, aprendo nuove possibilità senza sforzo.\nIl mio ruolo è stato creare il brand Exwalt, che puntava a emulare e competere con aziende come Apple e Microsoft. Il risultato è una forma geometrica minimalista che esprime audacia, tecnologia e orizzonti senza limiti.",
+   "Rebranding": "Rebranding",
+   "Rebranding of the Manises female division footbal club. Based on the union of 2 previous clubs, and simbolizing the famous valencian Torrejón de los Serranos": "Rebranding della sezione femminile della squadra di calcio di Manises. Nato dall’unione di 2 club precedenti, simboleggia il famoso Torrejón de los Serranos di Valencia.",
+   "Plantillas para redes sociales": "Template per i social media",
+   "Illustration": "Illustrazione",
+   "The long-awaited TopSpin 2K is officially back 🎾 And the very special visual identity created by DxD for 2K brings the love of tennis in every detail, including a fun color palette and modern gradients, some of the most legendary athletes in history illustrated in realistic style, and a series of 3Ds exclusively designed to represent the main elements of the game and each of the most important Grand Slam® venues in the world.\nMy role involved illustrating the athletes for the covers, including some of the GOATs like Serena Williams and Roger Federer, as well as new tennis stars like Swiatek, Tiafoe, and Alcaraz.": "L’attesissimo TopSpin 2K è tornato 🎾 L’identità visiva creata da DxD per 2K porta l’amore per il tennis in ogni dettaglio: una palette di colori giocosa e gradienti moderni, alcuni degli atleti più leggendari della storia illustrati in stile realistico e una serie di 3D creati in esclusiva per rappresentare gli elementi principali del gioco e ognuna delle sedi del Grande Slam® più importanti al mondo.\nIl mio ruolo è stato illustrare gli atleti delle copertine, tra cui alcune leggende come Serena Williams e Roger Federer e nuove stelle come Swiatek, Tiafoe e Alcaraz.",
+   "Watch the video": "Guarda il video",
+   "Print": "Stampa",
+   "Campaign designer for MB Protect.": "Designer della campagna MB Protect.",
+   "In-house at Unicorn Creations. The client wanted to promote his product in the most dangerous neighbourhoods in Belgium.": "In-house presso Unicorn Creations. Il cliente voleva promuovere il suo prodotto nei quartieri più pericolosi del Belgio.",
+   "The client lets us know that there was an increase in conversion and product purchase in the specified areas.": "Il cliente ci comunica un aumento delle conversioni e degli acquisti del prodotto nelle zone indicate.",
+   "Poster Design": "Design di poster",
+   "Personal Branding": "Personal branding",
+   "Summer Campaign": "Campagna estiva",
+   "BeeMob launched 3 new bus lines to facilitate movement around the mediterranean french coast. So they asked for a campaign that would show that the passenger would be as relaxed as they would be in the beach, pool, or simply enjoying themselves on the coast.": "BeeMob ha lanciato 3 nuove linee di autobus per facilitare gli spostamenti lungo la costa mediterranea francese. Ci hanno chiesto una campagna che mostrasse il passeggero rilassato come in spiaggia, in piscina o semplicemente godendosi la costa.",
+   "Cover Art": "Illustrazione di copertina",
+   "Presentation Design": "Design di presentazione",
+   "U LEARN U GROW is a branding presentation project done for © PepsiCo that involves a training program which enables the members of the © PepsiCo team to learn the essentials of coaching, training, as well as steady personal and professional growth as an individual and a team. My task was to do the branding, as well as the presentation design and illustrations.": "U LEARN U GROW è un progetto di branding e presentazione per © PepsiCo: un programma di formazione che permette ai membri del team © PepsiCo di imparare le basi del coaching e della formazione e di crescere costantemente a livello personale e professionale, come individui e come squadra. Mi sono occupato del branding, del design della presentazione e delle illustrazioni.",
+   "Logo Sketches": "Schizzi del logo",
+   "Pattern": "Pattern",
+   "Doodles": "Scarabocchi",
+   "Title layout": "Layout del titolo",
+   "Presentation samples": "Esempi della presentazione",
+   "Brand guidelines": "Linee guida del brand"
+  }
+ },
+ "clients": [
+  "©PepsiCo",
+  "2K Games",
+  "La Unión Femenina Manises F.C.",
+  "EXWALT Teknoloji, Sanayi, Ticaret LTD",
+  "Overman-Green Web Systems AB",
+  "Makfero Joaillier"
+ ],
+ "portrait": "/img/about/portrait-01.webp"
+}
