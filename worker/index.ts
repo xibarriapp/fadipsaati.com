@@ -1,7 +1,8 @@
 /**
- * Cloudflare Worker in front of the static Astro build.
- * Runs ONLY for "/" (language redirect) and "/api/*" (contact form).
- * Everything else is served directly from static assets (see wrangler.jsonc).
+ * Cloudflare Worker in front of the static build (scripts/build.mjs).
+ * Runs first on every request (see wrangler.jsonc): www → apex redirect,
+ * language redirect on "/", contact form on "/api/contact". Everything else
+ * goes straight to the static assets.
  *
  * Secrets (never in code): RESEND_API_KEY. Plain vars: CONTACT_TO_EMAIL, CONTACT_FROM_EMAIL.
  */
@@ -13,7 +14,7 @@ interface Env {
   CONTACT_FROM_EMAIL?: string;
 }
 
-const LOCALES = ['en', 'fr', 'es', 'ca', 'pt'] as const;
+const LOCALES = ['en', 'es', 'ca', 'fr', 'pt', 'it'] as const;
 type Locale = (typeof LOCALES)[number];
 const DEFAULT_LOCALE: Locale = 'en';
 /** Functional cookie set by the language switcher. No consent banner needed. */
@@ -51,7 +52,7 @@ async function handleRoot(request: Request, env: Env): Promise<Response> {
   const locale = isLocale(chosen) ? chosen : negotiate(request.headers.get('Accept-Language'));
   if (locale !== DEFAULT_LOCALE) {
     const url = new URL(request.url);
-    url.pathname = `/${locale}`;
+    url.pathname = `/${locale}/`;
     return new Response(null, {
       status: 302,
       headers: { Location: url.toString(), Vary: 'Accept-Language, Cookie' },
@@ -97,7 +98,12 @@ async function handleContact(request: Request, env: Env): Promise<Response> {
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
-    const { pathname } = new URL(request.url);
+    const url = new URL(request.url);
+    const { pathname } = url;
+    if (url.hostname === 'www.fadipsaati.com') {
+      url.hostname = 'fadipsaati.com';
+      return Response.redirect(url.toString(), 301);
+    }
     if (pathname === '/') return handleRoot(request, env);
     if (pathname === '/api/contact') return handleContact(request, env);
     return env.ASSETS.fetch(request);

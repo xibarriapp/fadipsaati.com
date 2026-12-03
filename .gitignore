@@ -13,7 +13,7 @@ credentials*.json
 # --- Dependencies & build output ---------------------------------------
 node_modules/
 dist/
-.astro/
+
 .cache/
 
 # --- Raw originals live outside git (see docs/architecture.md#images) ---

@@ -1,34 +1,58 @@
 # Design system
 
-> Status: **exploring.** Six Design directions are being reviewed; this file is completed once
-> the Author approves one. Decisions already taken are below.
+> Status: **approved** — Design direction **01 Eclipsis** (2026-12-03), after many rounds of
+> Author feedback on the design canvas. Source of truth in code: `src/styles/site.css`.
 
-## Decided
+## Principles
 
-- **Reference:** the Framer template *Eclipsis* (project "Eclipsis copy") is the inspiration:
-  editorial, large light-weight sans headlines, near-black / near-white surfaces, generous
-  spacing, image-led project grid, oversized wordmark in the footer.
-- **Theme:** light **and** dark, with a visible toggle. Default follows the system
-  (`prefers-color-scheme`); the Visitor's choice is saved in `localStorage` and applied before
-  first paint (no flash).
-- **Motion:** at the level of Eclipsis — scroll-reveal fades/slides, hover states on Project
-  cards, smooth page transitions. Always respect `prefers-reduced-motion`.
-- **Images** are the hero of every Project page; text never sits on top of the Author's images.
-- **Accessibility:** WCAG AA contrast in both Themes, visible focus, keyboard-operable nav and toggles.
+- **Reference:** the Framer template *Eclipsis*: editorial, large light-weight headlines,
+  generous spacing, image-led Project grid.
+- **Brand:** colours and logo come from the Author's own identity (orange/rust on warm
+  near-black and cream).
+- **Images are the hero.** Project pages show every image, full width, one after another,
+  in the old site's order. Text never sits on the Author's images (except the hero slider caption,
+  over a dark gradient).
+- **Accessibility:** WCAG AA contrast in both Themes, visible focus, keyboard-operable menu,
+  slider and filters, 44 px touch targets, `prefers-reduced-motion` respected.
 
-## Eclipsis reference tokens (starting point, not final)
+## Tokens
 
-| Token | Value |
-|---|---|
-| Font | Inter Display (400), tight tracking on headings (-0.02 to -0.03em) |
-| H1 / H2 / H3 | 96 / 64 / 52 px desktop → 48 / 40 / 40 px phone |
-| Body | 14–20 px, line-height 1.5 |
-| Neutral scale | 0 #FFF · 50 #FAFAFA · 100 #F5F5F5 · 200 #E5E5E5 · 300 #D4D4D4 · 400 #A1A1A1 · 500 #737373 · 600 #525252 · 700 #404040 · 800 #262626 · 900 #171717 · 950 #0A0A0A |
-| Breakpoints | 1440 / 810 / 390 |
+| Token | Dark (default) | Light |
+|---|---|---|
+| `--bg` | `#121110` | `#F2E7DA` |
+| `--fg` | `#F2E7DA` | `#121110` |
+| `--muted` | `#A89F94` | `#5E554C` |
+| `--line` | `#2A2623` | `#D9CCBC` |
+| `--surface` | `#1C1A18` | `#EADFD1` |
+| `--alt` / `--altfg` (inverted bands) | `#F2E7DA` / `#121110` | `#121110` / `#F2E7DA` |
+| `--accent` (buttons, highlights) | `#FF9000` | `#B33B00` |
+| `--arrow` (breadcrumbs = the arrow in the logo) | `#F95100` | `#B33B00` |
 
-## To decide with the Design directions
+- **Font:** Metropolis (300–700 + italic), self-hosted in `public/fonts/` (SIL OFL).
+- **Type scale:** H1 `clamp(48px, 6.7vw, 96px)`, H2 `clamp(40px, 4.45vw, 64px)`,
+  H3 `clamp(36px, 3.6vw, 52px)`, body 15–20 px, small 14 px. Tracking −0.02em on headings.
+- **Radius:** 12 px for images, cards, buttons and the CTA box (`--r`). Pills (language, tags) 99 px.
+- **Layout:** content max 1440 px, 80 px side padding (20 px under 900 px). Breakpoint 900 px.
 
-- Final type pairing and scale, accent color (if any).
-- Work page layout (grid / list / filters by Tag).
-- Project vs Case study layout.
-- Navigation pattern and language switcher placement.
+## Components
+
+- **Header:** sticky, blurred background. Logo (light/dark versions) left, nav centred
+  (Projects with count, About, Contact), right: language dropdown (globe + code, native names,
+  check mark) and a round theme button (sun/moon).
+- **Home:** title "Senior Designer & Illustrator" + subtitle; full-bleed **hero slider** of the first
+  5 Projects (clip-path wipe, no zoom; progress bars, arrows, counter; autoplay 6 s, pauses on hover/focus);
+  About band (portrait, 4 stats, intro); Selected work (first 4 Projects, 2-column, 3:4 covers).
+- **Project card:** cover 3:4 + title + subtitle. Hover: soft accent **glow** around the image and an
+  accent **underline** on the title. No image zoom.
+- **Breadcrumbs** on every page except Home, in the `--arrow` colour.
+- **Project page:** title, subtitle, optional Summary (4 fields), then every Block in order.
+  Text Blocks: max 760 px; **Subheadings** small uppercase accent with a divider above.
+  Embeds: 16:9 iframe with rounded border. Then "More projects" (next 3).
+- **Projects page:** tag filter pills + 2-column grid.
+- **CTA box** before the footer: "Let's work together" + Contact button.
+- **Footer:** the Author's **symbol** left (rotates 45° on hover), nav and contact columns, © line.
+
+## Theme
+
+Dark by default. The toggle choice is saved in `localStorage` and applied by a tiny inline
+script before first paint (no flash). Its hash is allowed in the Content-Security-Policy.

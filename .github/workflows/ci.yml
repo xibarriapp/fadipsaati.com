@@ -1,4 +1,4 @@
-# Runs on every PR into master: secret scan, lint, typecheck, build, link check,
+# Runs on every PR into master: secret scan, build, checks (links, images, pages),
 # then uploads a Cloudflare preview version so the PR can be tested manually.
 name: CI
 
@@ -28,7 +28,7 @@ jobs:
             git /repo --redact --verbose --log-opts="origin/${{ github.base_ref }}..HEAD"
 
   build:
-    name: Lint, check, build, links
+    name: Build and check
     runs-on: ubuntu-latest
     needs: secrets
     steps:
@@ -37,14 +37,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-          cache: pnpm
-      - name: Install
-        run: |
-          if [ -f pnpm-lock.yaml ]; then pnpm install --frozen-lockfile; else pnpm install --no-frozen-lockfile; fi
-      - run: pnpm lint
-      - run: pnpm check
+      # The build needs no packages: plain Node.
       - run: pnpm build
-      - run: pnpm links
+      - run: pnpm check
       - uses: actions/upload-artifact@v4
         with:
           name: dist
@@ -63,9 +58,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-          cache: pnpm
-      - run: |
-          if [ -f pnpm-lock.yaml ]; then pnpm install --frozen-lockfile; else pnpm install --no-frozen-lockfile; fi
       - uses: actions/download-artifact@v4
         with:
           name: dist
@@ -76,6 +68,7 @@ jobs:
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: '4.42.0'
           command: versions upload --preview-alias pr-${{ github.event.pull_request.number }}
       - name: Comment preview URL on the PR
         uses: actions/github-script@v7

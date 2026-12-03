@@ -1,7 +1,7 @@
 # CLAUDE.md — fadipsaati.com
 
 Personal portfolio of **Fadi Pierre Saati** (designer). This repo is a migration of the
-old Adobe Portfolio site (fadipsaati.com) to a static Astro site on Cloudflare Workers.
+old Adobe Portfolio site (fadipsaati.com) to a static site (zero-dependency Node build) on Cloudflare Workers.
 Content is the same as the old site; design and languages are new.
 
 ## Read these first (source of truth)
@@ -20,12 +20,12 @@ If a decision changes, **update the matching doc in the same PR**. Docs and code
 
 1. **One branch per feature.** Never commit directly to `master`.
    Branch names: `feature/<short-name>`, `fix/<short-name>`, `chore/<short-name>`, `content/<short-name>`.
-2. Open a **pull request into `master`**. CI runs (gitleaks, lint, `astro check`, build,
-   link check) and posts a **Cloudflare preview URL** on the PR.
+2. Open a **pull request into `master`**. CI runs (gitleaks, build, `pnpm check`: links, images,
+   pages) and posts a **Cloudflare preview URL** on the PR.
 3. **Manual check before every merge/push to `master`.** Open the preview URL (or run
    `pnpm preview` locally) and verify by hand that the site works. Minimum checklist:
-   - Home, Work, every Project page touched, About, Contact load without errors (check the console).
-   - Language switcher works in all 5 languages and the choice is remembered.
+   - Home, Projects, every Project page touched, About, Contact load without errors (check the console).
+   - Language switcher works in all 6 languages and the choice is remembered.
    - Light/dark toggle works and persists.
    - Phone width (≈390px) and desktop (≈1440px) both look right.
    - Contact form sends (or shows a clear error if not configured).
@@ -48,15 +48,17 @@ If a decision changes, **update the matching doc in the same PR**. Docs and code
 ## Commands
 
 ```bash
-pnpm install        # install deps
-pnpm dev            # local dev server (Astro)
+pnpm build          # node scripts/build.mjs → dist/ (no packages needed)
+pnpm check          # syntax + scripts/check.mjs (links, images, pages) — run after build
+pnpm install        # only needed for wrangler (preview / manual deploy)
 pnpm preview        # build + run the real Worker locally (wrangler dev) — use for the manual check
-pnpm check && pnpm lint && pnpm build && pnpm links   # what CI runs
+pnpm build && pnpm check   # what CI runs
 ```
 
 ## Conventions
 
-- Code, comments, commits and docs in **English**. Site content in 5 languages (EN, FR, ES, CA, PT).
+- Code, comments, commits and docs in **English**. Site content in 6 languages (EN, ES, CA, FR, PT-BR, IT).
 - **Never translate text inside images.** Only HTML text is translated.
-- Keep the old slugs; new URLs are `/work/<slug>` (+ locale prefix for non-English).
+- Keep the old slugs; new URLs are `/projects/<slug>/` (+ locale prefix for non-English).
+- Content lives in `content/site.json` and `content/ui.json`; never hard-code copy in templates.
 - Commit messages: Conventional Commits (`feat:`, `fix:`, `chore:`, `content:`, `docs:`).

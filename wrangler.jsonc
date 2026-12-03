@@ -9,11 +9,19 @@
     "directory": "./dist",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    // The Worker only runs for the language redirect on "/" and the contact API.
-    // Every other request is served straight from static assets.
-    "run_worker_first": ["/", "/api/*"]
+    "html_handling": "auto-trailing-slash",
+    // The Worker runs first on every request: it sends www to the apex domain,
+    // picks the language on "/", and answers the contact form on "/api/contact".
+    // Everything else is passed straight to the static assets.
+    "run_worker_first": true
   },
-  "observability": { "enabled": true }
-  // Custom domains are attached after DNS cutover (docs/architecture.md#dns-cutover):
-  // "routes": [{ "pattern": "fadipsaati.com", "custom_domain": true }]
+  // workers.dev + preview URLs are what CI uses for the per-PR preview.
+  "workers_dev": true,
+  "preview_urls": true,
+  "observability": { "enabled": true },
+  // Production domains (docs/architecture.md#dns-cutover). Cloudflare creates the DNS records.
+  "routes": [
+    { "pattern": "fadipsaati.com", "custom_domain": true },
+    { "pattern": "www.fadipsaati.com", "custom_domain": true }
+  ]
 }
