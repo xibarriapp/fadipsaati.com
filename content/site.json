@@ -298,7 +298,9 @@
     }
    ],
    "imgTotal": 50,
-   "imgShown": 50
+   "imgShown": 50,
+   "hero": "/img/xibarri-uxui-case-study/hero.webp",
+   "heroFocus": "50% 50%"
   },
   {
    "slug": "oqtima-portal-uxui-design",
@@ -429,7 +431,9 @@
     }
    ],
    "imgTotal": 19,
-   "imgShown": 19
+   "imgShown": 19,
+   "hero": "/img/oqtima-portal-uxui-design/hero.webp",
+   "heroFocus": "50% 45%"
   },
   {
    "slug": "tradeneto",
@@ -573,7 +577,9 @@
     }
    ],
    "imgTotal": 23,
-   "imgShown": 23
+   "imgShown": 23,
+   "hero": "/img/tradeneto/hero.webp",
+   "heroFocus": "62% 32%"
   },
   {
    "slug": "makfero",
@@ -607,7 +613,9 @@
     }
    ],
    "imgTotal": 1,
-   "imgShown": 1
+   "imgShown": 1,
+   "hero": "/img/makfero/hero.webp",
+   "heroFocus": "50% 50%"
   },
   {
    "slug": "oquro-mascot-design",
@@ -705,7 +713,9 @@
     }
    ],
    "imgTotal": 15,
-   "imgShown": 15
+   "imgShown": 15,
+   "hero": "/img/oquro-mascot-design/hero.webp",
+   "heroFocus": "50% 40%"
   },
   {
    "slug": "exwalt-branding",

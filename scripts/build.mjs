@@ -247,7 +247,7 @@ function homePage(l) {
   const slideHtml = slides
     .map(
       (p, i) => `<div class="slide${i === 0 ? ' is-active' : ''}" role="group" aria-roledescription="${esc(u.slide)}" aria-label="${i + 1} / ${N}"${i === 0 ? '' : ' aria-hidden="true"'}>
-    <div class="slide-img"><img class="fill" src="${a(p.cover)}" alt="${esc(p.title)}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="object-position: ${p.focus}" /></div>
+    <div class="slide-img"><img class="fill" src="${a(p.hero || p.cover)}" alt="${esc(p.title)}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="object-position: ${p.hero ? p.heroFocus || '50% 50%' : p.focus}" /></div>
     <div class="slide-cap"><span class="slide-title">${esc(p.title)}</span><span class="slide-kind">${esc(kindLabel(l, p))}</span>
       <a class="slide-cta" href="${url(l, R.project(p.slug))}"${i === 0 ? '' : ' tabindex="-1"'}>${esc(t.view)} <span aria-hidden="true">→</span></a></div>
   </div>`,
