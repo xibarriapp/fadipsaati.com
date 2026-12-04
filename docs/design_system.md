@@ -43,7 +43,7 @@
 - **Home:** title "Senior Designer & Illustrator" + subtitle; full-bleed **hero slider** of the first
   5 Projects (clip-path wipe, no zoom; progress bars, arrows, counter; autoplay 6 s, pauses on hover/focus);
   About band (portrait, 4 stats, intro); Selected work (first 4 Projects, 2-column, 3:4 covers).
-- **Project card:** cover 3:4 + title + subtitle. Hover: a 3px accent **line draws itself around the
+- **Project card:** cover 3:4 + title + subtitle. Hover: a 1.5px accent **line draws itself around the
   frame** (clockwise from the top-left, 0.9 s, rewinds on leave) and an accent **underline** on the
   title. No image zoom. (Replaced the earlier glow, 2026-12-04.)
 - **Breadcrumbs** on every page except Home, in the `--arrow` colour.
