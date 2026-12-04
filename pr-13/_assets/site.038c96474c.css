@@ -337,13 +337,14 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 @media (prefers-reduced-motion:reduce){.roll-word .ch,.navlink.roll::after,.navlink.roll sup{transition:none}.navlink.roll:hover .ch{transform:none;color:var(--accent)}}
 /* Project card hover: instead of the glow, an accent line draws itself around the frame,
    clockwise from the top-left corner, and rewinds on leave. Conic gradient on an animated
-   angle (@property), masked to a 1.5px ring that follows the 12px corners. */
+   angle (@property), masked to a hairline ring (1px, 0.5px on high-density screens) that follows the 12px corners. */
 @property --trace{syntax:'<angle>';inherits:false;initial-value:0deg}
 .card:hover .ph,.card:focus-visible .ph{box-shadow:none}
-.card .card-img::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;padding:1.5px;
+.card .card-img::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border-radius:inherit;padding:1px;
   background:conic-gradient(from -37deg,var(--accent) var(--trace),transparent 0);
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
   mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
   --trace:0deg;transition:--trace 1.6s cubic-bezier(.65,0,.35,1)}
 .card:hover .card-img::after,.card:focus-visible .card-img::after{--trace:360deg}
 @media (prefers-reduced-motion:reduce){.card .card-img::after{transition:none}}
+@media (min-resolution:2dppx){.card .card-img::after{padding:.5px}}
