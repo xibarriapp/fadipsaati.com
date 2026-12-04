@@ -729,8 +729,8 @@
     "Branding"
    ],
    "intro": "My role was to create the Exwalt brand that aspired to emulate and compete with the likes of Apple and Microsoft. The result is a minimalist geometric shape that expresses boldness, technology, and limitless horizons.",
-   "cover": "/img/exwalt-branding/cover-00.webp",
-   "focus": "50% 40%",
+   "cover": "/img/exwalt-branding/hero.webp",
+   "focus": "50% 50%",
    "blocks": [
     {
      "kind": "text",
@@ -823,7 +823,7 @@
    ],
    "imgTotal": 15,
    "imgShown": 15,
-   "hero": "/img/exwalt-branding/gallery-02.webp",
+   "hero": "/img/exwalt-branding/hero.webp",
    "heroFocus": "50% 50%"
   },
   {
