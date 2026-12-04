@@ -309,3 +309,5 @@ a.btn{color:var(--accentfg)}
 .logo .logo-light{display:none}:root[data-theme=light] .logo .logo-light{display:block}:root[data-theme=light] .logo .logo-dark{display:none}
 /* Slider caption and controls sit on the same content grid as .wrap (max 1440px, 80px gutters). */
 @media (min-width:901px){.slide-cap,.slider-ui{left:calc(max(0px,(100% - 1440px) / 2) + 80px);right:calc(max(0px,(100% - 1440px) / 2) + 80px)}}
+/* Hero slider: taller so the 3:4 Covers are cropped less (shows ~35–40% of the image height instead of ~27%). */
+.slides{height:clamp(440px,80vh,900px)}
