@@ -96,11 +96,23 @@ const ICON_SUN =
 const ICON_MOON =
   '<svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"></path></svg>';
 
-function navLinks(l) {
+/** Letter-by-letter "roll" label for nav links: screen readers get the plain word (aria-label). */
+function roll(text) {
+  const chars = [...text]
+    .map((c, i) => {
+      const ch = c === ' ' ? '&nbsp;' : esc(c);
+      return `<span class="ch" style="--i:${i}" data-c="${c === ' ' ? '\u00a0' : esc(c)}">${ch}</span>`;
+    })
+    .join('');
+  return `<span class="roll-word" aria-hidden="true">${chars}</span>`;
+}
+
+function navLinks(l, path = '') {
   const t = D.i18n[l];
-  return `<a class="navlink" href="${url(l, R.projects)}">${esc(t.work)}<sup>(${projects.length})</sup></a>
-<a class="navlink" href="${url(l, R.about)}">${esc(t.about)}</a>
-<a class="navlink" href="${url(l, R.contact)}">${esc(t.contact)}</a>`;
+  const cur = (route) => (path.startsWith(route) ? ' aria-current="page"' : '');
+  return `<a class="navlink roll" href="${url(l, R.projects)}" aria-label="${esc(t.work)} (${projects.length})"${cur(R.projects)}>${roll(t.work)}<sup aria-hidden="true">(${projects.length})</sup></a>
+<a class="navlink roll" href="${url(l, R.about)}" aria-label="${esc(t.about)}"${cur(R.about)}>${roll(t.about)}</a>
+<a class="navlink roll" href="${url(l, R.contact)}" aria-label="${esc(t.contact)}"${cur(R.contact)}>${roll(t.contact)}</a>`;
 }
 
 function header(l, path) {
@@ -112,7 +124,7 @@ function header(l, path) {
   return `<a class="skip" href="#main">${esc(u.skip)}</a>
 <header class="hdr"><div class="wrap hdr-in">
 <a class="logo" href="${url(l, R.home)}" aria-label="Fadi Pierre Saati — ${esc(t.home)}"><img class="logo-img logo-dark" src="${a('/img/brand/logo-dark.webp')}" alt="Fadi Pierre Saati — Senior Brand &amp; Digital Designer · Illustrator" width="279" height="44" /><img class="logo-img logo-light" src="${a('/img/brand/logo-light.webp')}" alt="" width="279" height="44" /></a>
-<nav class="nav" aria-label="${esc(u.mainNav)}">${navLinks(l)}</nav>
+<nav class="nav" aria-label="${esc(u.mainNav)}">${navLinks(l, path)}</nav>
 <div class="tools2">
   <div class="langsel">
     <button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-menu" aria-label="${esc(u.language)}: ${LANG_NAME[l]}">${ICON_GLOBE}<span>${l.toUpperCase()}</span>${ICON_CHEV}</button>
