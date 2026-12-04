@@ -242,7 +242,12 @@ ${footer(l)}
 function homePage(l) {
   const t = D.i18n[l];
   const u = UI[l];
-  const slides = projects.slice(0, 5);
+  // Hero slider: the Projects listed in content/site.json → heroSlides (in that order).
+  const slides = (D.heroSlides || projects.slice(0, 5).map((p) => p.slug)).map((slug) => {
+    const p = projects.find((x) => x.slug === slug);
+    if (!p) throw new Error(`heroSlides: unknown Project "${slug}"`);
+    return p;
+  });
   const N = slides.length;
   const slideHtml = slides
     .map(

@@ -822,7 +822,9 @@
     }
    ],
    "imgTotal": 15,
-   "imgShown": 15
+   "imgShown": 15,
+   "hero": "/img/exwalt-branding/gallery-02.webp",
+   "heroFocus": "50% 50%"
   },
   {
    "slug": "la-union-femenina-manises-football-club-rebranding",
@@ -1081,7 +1083,9 @@
     }
    ],
    "imgTotal": 15,
-   "imgShown": 15
+   "imgShown": 15,
+   "hero": "/img/topspin-2k25-illustration/gallery-01.webp",
+   "heroFocus": "50% 50%"
   },
   {
    "slug": "mb-protect-print",
@@ -2091,5 +2095,12 @@
   "Overman-Green Web Systems AB",
   "Makfero Joaillier"
  ],
- "portrait": "/img/about/portrait-01.webp"
+ "portrait": "/img/about/portrait-01.webp",
+ "heroSlides": [
+  "xibarri-uxui-case-study",
+  "oqtima-portal-uxui-design",
+  "exwalt-branding",
+  "topspin-2k25-illustration",
+  "oquro-mascot-design"
+ ]
 }
