@@ -290,7 +290,7 @@ body{--altline:color-mix(in srgb,var(--altfg) 14%,var(--alt));--wm:var(--line)}
 @media (max-width:900px){.cta-sec{padding:16px 0 32px}.cta-box{padding:32px 24px;border-radius:16px}}
 
 /* --- static-site additions --- */
-a.card,a.logo,a.navlink,a.textlink,a.crumb-link,a.slide-cta,a.symbol-btn,a.btn,a.lang-opt,a.tagbtn{text-decoration:none;color:inherit}
+a.card,a.logo,a.navlink,a.textlink,a.slide-cta,a.symbol-btn,a.btn,a.lang-opt,a.tagbtn{text-decoration:none;color:inherit}
 a.btn{color:var(--accentfg)}
 .card{text-align:left}
 .ph{padding:0}
@@ -311,3 +311,10 @@ a.btn{color:var(--accentfg)}
 @media (min-width:901px){.slide-cap,.slider-ui{left:calc(max(0px,(100% - 1440px) / 2) + 80px);right:calc(max(0px,(100% - 1440px) / 2) + 80px)}}
 /* Hero slider: taller so the 3:4 Covers are cropped less (shows ~40–45% of the image height instead of ~27%). */
 .slides{height:clamp(460px,92vh,1000px)}
+/* Breadcrumb: link and current page share one baseline; links keep the logo-arrow colour. */
+a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-decoration:underline;text-decoration-color:transparent}
+.crumb-current,.crumb-sep{display:inline-flex;align-items:center;min-height:32px}
+/* Tag filter: the selected Tag is highlighted in the accent orange. */
+.tagbtn{cursor:pointer;background:transparent;color:var(--fg)}
+.tagbtn:hover{border-color:var(--accent);color:var(--accent)}
+.tagbtn[aria-pressed="true"],.tagbtn[aria-pressed="true"]:hover{background:var(--accent);border-color:var(--accent);color:var(--accentfg)}
