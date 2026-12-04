@@ -73,6 +73,13 @@ function textParts(t) {
 }
 
 const projects = D.projects;
+/** Projects named by slug in a site.json list (heroSlides, selectedWork); falls back to the first `n`. */
+const pick = (slugs, n) =>
+  (slugs || projects.slice(0, n).map((p) => p.slug)).map((slug) => {
+    const p = projects.find((x) => x.slug === slug);
+    if (!p) throw new Error(`content/site.json: unknown Project "${slug}"`);
+    return p;
+  });
 const kindLabel = (l, p) => (p.kind === 'case' ? D.i18n[l].caseStudy : tr(l, p.sub));
 const tagNames = [];
 projects.forEach((p) => p.tags.forEach((n) => tagNames.includes(n) || tagNames.push(n)));
@@ -243,11 +250,7 @@ function homePage(l) {
   const t = D.i18n[l];
   const u = UI[l];
   // Hero slider: the Projects listed in content/site.json → heroSlides (in that order).
-  const slides = (D.heroSlides || projects.slice(0, 5).map((p) => p.slug)).map((slug) => {
-    const p = projects.find((x) => x.slug === slug);
-    if (!p) throw new Error(`heroSlides: unknown Project "${slug}"`);
-    return p;
-  });
+  const slides = pick(D.heroSlides, 5);
   const N = slides.length;
   const slideHtml = slides
     .map(
@@ -287,8 +290,7 @@ ${slideHtml}
 </div></div></section>
 <section class="band dark"><div class="wrap sec sec-work">
 <div class="head-row"><h2 class="h3 head-title">${esc(t.selected)}</h2><p class="small head-side">${esc(t.workLede)}</p></div>
-<div class="grid2">${projects
-    .slice(0, 4)
+<div class="grid2">${pick(D.selectedWork, 4)
     .map((p) => card(l, p, kindLabel(l, p)))
     .join('')}</div>
 <div class="center"><a class="textlink" href="${url(l, R.projects)}">${esc(t.all)} (${projects.length}) <span aria-hidden="true">→</span></a></div>
