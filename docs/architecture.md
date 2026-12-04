@@ -76,21 +76,25 @@ and the contact form needs no email service. If one is ever added, it lives in a
 
 ## DNS cutover
 
-The domain is registered at **Namecheap** and points to Adobe Portfolio until the switch.
-Do this only after the Author approves the site on the github.io address:
+Done on **2026-12-04**. The domain is registered at **Namecheap** and uses **Namecheap Web Hosting
+DNS** (nameservers `dns1/dns2.namecheaphosting.com`, from the Stellar hosting plan). So the
+records are edited in **Namecheap → Hosting List → Go to cPanel → Zone Editor → fadipsaati.com**,
+not on the domain's "Advanced DNS" page.
 
-1. PR adding `public/CNAME` containing `fadipsaati.com` → manual check → squash merge.
-   Production is rebuilt for the domain root, and GitHub Pages sets the custom domain.
-2. Namecheap → Domain List → fadipsaati.com → **Advanced DNS**: delete the records pointing to
-   Adobe Portfolio, then add:
-   - `A` `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - `AAAA` `@` → `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
-   - `CNAME` `www` → `xibarriapp.github.io.`
-   (No email on the domain, so there are no MX records to keep.)
-3. GitHub → Settings → Pages: wait for the DNS check to pass, then tick **Enforce HTTPS**.
-4. Check `https://fadipsaati.com`, `https://www.fadipsaati.com` (→ apex) and an old URL such as
-   `/makfero` (→ `/projects/makfero/`).
-5. Cancel the Adobe Portfolio site only once everything above works.
+Records changed (TTL 300):
+- `fadipsaati.com` `A` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  (was `151.101.192.119`, Adobe Portfolio)
+- `fadipsaati.com` `AAAA` → `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`
+- `www` `CNAME` → `xibarriapp.github.io.` (was `fadipsaati.com`)
+
+Kept unchanged: MX/SPF/DKIM/DMARC (hosting email) and the cPanel helper records
+(`mail`, `webmail`, `cpanel`, `autodiscover`, …).
+
+`public/CNAME` (`fadipsaati.com`) makes GitHub Pages serve the site on the domain. After DNS
+updates: GitHub → Settings → Pages → **Enforce HTTPS**.
+
+**Rollback:** set the apex `A` back to `151.101.192.119` (remove the other `A`/`AAAA`) and `www`
+back to `CNAME fadipsaati.com`. Keep the Adobe Portfolio subscription until the new site is confirmed.
 
 ## Images
 
