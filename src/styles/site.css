@@ -344,6 +344,6 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
   background:conic-gradient(from -37deg,var(--accent) var(--trace),transparent 0);
   -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
   mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
-  --trace:0deg;transition:--trace .9s cubic-bezier(.65,0,.35,1)}
+  --trace:0deg;transition:--trace 1.6s cubic-bezier(.65,0,.35,1)}
 .card:hover .card-img::after,.card:focus-visible .card-img::after{--trace:360deg}
 @media (prefers-reduced-motion:reduce){.card .card-img::after{transition:none}}
