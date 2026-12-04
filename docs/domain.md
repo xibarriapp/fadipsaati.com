@@ -20,7 +20,8 @@ Decisions about *what* the Portfolio contains and how it is organised. Terms: se
 - Case studies use the same page layout as other Projects, with a "Case study" label and a Summary.
 - A Project has: `slug`, `title`, `sub`, `kind`, `tags[]`, `cover`, `focus` (cover crop),
   optional `summary` (Role / Context / Status / Success measure), and `blocks[]`.
-  Order in `content/site.json` = order on the site (the old site's order).
+  Order in `content/site.json` = order on the Projects page (the old site's order).
+  Home picks its own lists by slug: `heroSlides` (hero slider, 5) and `selectedWork` (Selected work, 4).
 - **Every image of the old site is shown, in the old order.** None are hidden.
 - Embeds are shown **inside the page** (iframes), never as a link out: Vimeo (TopSpin) and the
   Figma prototype (OQtima).
