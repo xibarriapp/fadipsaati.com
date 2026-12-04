@@ -12,6 +12,7 @@ and conversation. If you need a new term, add it here first.
 | **Case study** | A Project that documents a full UX process (context, role, process, outcome). A Case study **is** a Project with `kind: 'case'`. Currently: Xibarri, OQtima. | `kind: 'case'` | UX project, deep dive |
 | **Projects page** | The page that lists all Projects (`/projects/`). Nav label: "Projects". (Was "Work" on the old site; `/work` now redirects here.) | `R.projects`, `projectsPage()` | work page, portfolio page |
 | **Tag** | A discipline label on a Project (e.g. "Branding", "UI/UX Design"). A Project has 1..n Tags. Free list, but reuse existing ones. | `tags: string[]` | category, discipline, label |
+| **Hero image** | A landscape image used only in the Home hero slider (`hero`, crop point `heroFocus`). Optional; without it the slider uses the Cover. Recommended 2560 × 1440 with the key content in the centre 720 × 1000 px. | `hero`, `heroFocus` | banner image |
 | **Cover** | The image that represents a Project in the Projects grid and social previews. | `cover` | thumbnail, hero image |
 | **Block** | One piece of a Project body, in order: text, image, image grid, link or embed. Mirrors the old Adobe Portfolio "modules". | `blocks[]`, `kind: 'text' \| 'img' \| 'grid' \| 'link' \| 'embed'` | module, section |
 | **Subheading** | A short line inside a text Block (no closing punctuation, between paragraphs). Rendered as a small uppercase heading. | `textParts()` → `head` | title, label |
