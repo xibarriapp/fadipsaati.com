@@ -320,3 +320,18 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .tagbtn[aria-pressed="true"],.tagbtn[aria-pressed="true"]:hover{background:var(--accent);border-color:var(--accent);color:var(--accentfg)}
 /* Same corner radius as the other buttons (.btn, CTA): 12px. */
 .lang-btn,.slide-cta,.theme-btn{border-radius:12px}
+/* Nav "roll" hover (Projects, About, Contact): letters roll up one after another and an
+   accent copy rolls in from below; an accent line draws in underneath. The current page
+   keeps the line. Off under prefers-reduced-motion (colour change only). */
+.navlink.roll{position:relative;opacity:1}
+.navlink.roll:hover{opacity:1;color:inherit}
+.roll-word{display:inline-flex;overflow:hidden;line-height:1.25;padding-bottom:1px}
+.roll-word .ch{position:relative;display:inline-block;transition:transform .5s cubic-bezier(.77,0,.18,1);transition-delay:calc(var(--i) * 22ms)}
+.roll-word .ch::after{content:attr(data-c);position:absolute;left:0;top:100%;color:var(--accent)}
+.navlink.roll:hover .ch,.navlink.roll:focus-visible .ch{transform:translateY(-100%)}
+.navlink.roll::after{content:"";position:absolute;left:0;right:0;bottom:9px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .45s cubic-bezier(.77,0,.18,1)}
+.navlink.roll:hover::after,.navlink.roll:focus-visible::after,.navlink.roll[aria-current="page"]::after{transform:scaleX(1);transform-origin:left}
+.navlink.roll sup{transition:transform .5s cubic-bezier(.77,0,.18,1) .12s}
+.navlink.roll:hover sup{transform:translateY(-3px) rotate(-8deg)}
+.ftr-col .navlink.roll::after{bottom:7px}
+@media (prefers-reduced-motion:reduce){.roll-word .ch,.navlink.roll::after,.navlink.roll sup{transition:none}.navlink.roll:hover .ch{transform:none;color:var(--accent)}}

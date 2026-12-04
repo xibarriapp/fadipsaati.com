@@ -37,7 +37,8 @@
 ## Components
 
 - **Header:** sticky, blurred background. Logo (light/dark versions) left, nav centred
-  (Projects with count, About, Contact), right: language dropdown (globe + code, native names,
+  (Projects with count, About, Contact; hover = letter-by-letter **roll** into an accent copy plus an
+  accent line drawn underneath; the current page keeps the line), right: language dropdown (globe + code, native names,
   check mark) and a round theme button (sun/moon).
 - **Home:** title "Senior Designer & Illustrator" + subtitle; full-bleed **hero slider** of the first
   5 Projects (clip-path wipe, no zoom; progress bars, arrows, counter; autoplay 6 s, pauses on hover/focus);
