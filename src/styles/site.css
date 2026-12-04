@@ -318,3 +318,5 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .tagbtn{cursor:pointer;background:transparent;color:var(--fg)}
 .tagbtn:hover{border-color:var(--accent);color:var(--accent)}
 .tagbtn[aria-pressed="true"],.tagbtn[aria-pressed="true"]:hover{background:var(--accent);border-color:var(--accent);color:var(--accentfg)}
+/* Same corner radius as the other buttons (.btn, CTA): 12px. */
+.lang-btn,.slide-cta{border-radius:12px}
