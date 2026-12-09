@@ -47,6 +47,8 @@
   frame** (clockwise from the top-left, 1.6 s, rewinds on leave) and an accent **underline** on the
   title. No image zoom. (Replaced the earlier glow, 2026-12-04.)
 - **Breadcrumbs** on every page except Home, in the `--arrow` colour.
+- **Back to projects** button on Project pages (top left, beside the breadcrumbs, and again after the
+  last Block). It returns to the previous page of this site (keeps scroll), or opens the Projects page.
 - **Project page:** title, subtitle, optional Summary (4 fields), then every Block in order.
   Text Blocks: max 760 px; **Subheadings** small uppercase accent with a divider above.
   Embeds: 16:9 iframe with rounded border. Then "More projects" (next 3).
