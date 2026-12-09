@@ -132,6 +132,36 @@
     tick();
   }
 
+  // ----- Scroll motion: [data-rv] elements get .in when they scroll into view (styles in site.css) -----
+  const rv = $$('[data-rv]');
+  if (document.documentElement.classList.contains('motion') && 'IntersectionObserver' in window) {
+    // Stagger containers: observe each child; its delay is its position in its row (same top).
+    const targets = [];
+    rv.forEach((el) => {
+      if (el.dataset.rv !== 'stagger') return targets.push(el);
+      const kids = Array.from(el.children);
+      let row = null;
+      let k = 0;
+      kids.forEach((c) => {
+        const top = c.offsetTop;
+        k = top === row ? k + 1 : 0;
+        row = top;
+        c.style.setProperty('--i', String(k));
+        targets.push(c);
+      });
+    });
+    const io = new IntersectionObserver(
+      (es) =>
+        es.forEach((e) => {
+          if (!e.isIntersecting) return;
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }),
+      { threshold: 0.12, rootMargin: '0px 0px -6% 0px' },
+    );
+    targets.forEach((el) => io.observe(el));
+  } else rv.forEach((el) => el.classList.add('in'));
+
   // ----- Home About: odometer numbers roll to their value when scrolled into view -----
   const ab = $('.ab');
   if (ab) {
