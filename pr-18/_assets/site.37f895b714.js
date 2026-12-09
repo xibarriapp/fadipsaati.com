@@ -1,0 +1,165 @@
+// fadipsaati.com client script: theme, language menu, hero slider, tag filter, contact form (mailto).
+// Plain JS, no dependencies. Every feature checks that its markup exists first.
+(() => {
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // ----- Theme (dark by default, choice remembered) -----
+  const themeBtn = $('.theme-btn');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      const root = document.documentElement;
+      const next = root.dataset.theme === 'light' ? 'dark' : 'light';
+      root.dataset.theme = next;
+      try {
+        localStorage.setItem('theme', next);
+      } catch (e) {
+        /* storage unavailable: theme still switches for this page */
+      }
+    });
+  }
+
+  // ----- Language menu (choice remembered in the `lang` cookie, read by the language script on "/") -----
+  const langBtn = $('.lang-btn');
+  const langMenu = $('#lang-menu');
+  const scrim = $('.lang-scrim');
+  if (langBtn && langMenu && scrim) {
+    const setOpen = (open) => {
+      langBtn.setAttribute('aria-expanded', String(open));
+      langMenu.hidden = !open;
+      scrim.hidden = !open;
+      if (open) ($('[aria-selected="true"]', langMenu) || $('a', langMenu)).focus();
+    };
+    langBtn.addEventListener('click', () => setOpen(langBtn.getAttribute('aria-expanded') !== 'true'));
+    scrim.addEventListener('click', () => setOpen(false));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !langMenu.hidden) {
+        setOpen(false);
+        langBtn.focus();
+      }
+    });
+    langMenu.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      e.preventDefault();
+      const items = $$('a', langMenu);
+      const i = items.indexOf(document.activeElement);
+      items[(i + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length].focus();
+    });
+    $$('a[data-lang]', langMenu).forEach((a) =>
+      a.addEventListener('click', () => {
+        document.cookie = `lang=${a.dataset.lang}; Path=/; Max-Age=31536000; SameSite=Lax`;
+      }),
+    );
+  }
+
+  // ----- Back to projects: return to where the Visitor was (scroll, filter) when they came from this site -----
+  $$('[data-back]').forEach((a) =>
+    a.addEventListener('click', (e) => {
+      try {
+        if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
+          e.preventDefault();
+          history.back();
+        }
+      } catch (err) {
+        /* fall back to the link */
+      }
+    }),
+  );
+
+  // ----- Hero coverflow: 3D cards turning to the centre (auto-plays; pauses on hover/focus) -----
+  const cf = $('.cf');
+  if (cf) {
+    const cards = $$('.cf-card', cf);
+    const caps = $$('.cf-cap', cf);
+    const n = cards.length;
+    const ms = Number(cf.dataset.auto || 4000);
+    let cur = 0;
+    let timer = null;
+    let hold = false;
+    const show = (i) => {
+      cur = (i + n) % n;
+      cards.forEach((c, k) => {
+        let o = k - cur;
+        if (o > n / 2) o -= n;
+        if (o < -n / 2) o += n;
+        c.style.setProperty('--o', o);
+        c.style.setProperty('--a', Math.abs(o));
+        c.toggleAttribute('data-hidden', Math.abs(o) > 2);
+        c.tabIndex = o === 0 ? 0 : -1;
+        c.setAttribute('aria-hidden', String(o !== 0));
+      });
+      caps.forEach((x, k) => {
+        x.classList.toggle('is-on', k === cur);
+        x.tabIndex = k === cur ? 0 : -1;
+        x.setAttribute('aria-hidden', String(k !== cur));
+      });
+    };
+    const tick = () => {
+      clearTimeout(timer);
+      if (!reduceMotion && !hold && !document.hidden) timer = setTimeout(() => (show(cur + 1), tick()), ms);
+    };
+    const go = (i) => (show(i), tick());
+    cards.forEach((c, k) =>
+      c.addEventListener('click', (e) => {
+        if (k !== cur) {
+          e.preventDefault();
+          go(k);
+        }
+      }),
+    );
+    $$('.cf-arrow', cf).forEach((b) => b.addEventListener('click', () => go(cur + Number(b.dataset.dir))));
+    cf.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') go(cur + 1);
+      if (e.key === 'ArrowLeft') go(cur - 1);
+    });
+    // Swipe on touch screens.
+    let x0 = null;
+    cf.addEventListener('touchstart', (e) => (x0 = e.touches[0].clientX), { passive: true });
+    cf.addEventListener('touchend', (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1));
+      x0 = null;
+    });
+    const pause = (v) => () => ((hold = v), v ? clearTimeout(timer) : tick());
+    cf.addEventListener('mouseenter', pause(true));
+    cf.addEventListener('mouseleave', pause(false));
+    cf.addEventListener('focusin', pause(true));
+    cf.addEventListener('focusout', pause(false));
+    document.addEventListener('visibilitychange', tick);
+    show(0);
+    tick();
+  }
+
+  // ----- Tag filter on the Projects page -----
+  const tagbar = $('.tagbar');
+  if (tagbar) {
+    const cards = $$('.project-grid .card');
+    $$('.tagbtn', tagbar).forEach((btn) =>
+      btn.addEventListener('click', () => {
+        const tag = btn.dataset.tag;
+        $$('.tagbtn', tagbar).forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        cards.forEach((c) => {
+          c.hidden = tag !== 'All' && !JSON.parse(c.dataset.tags || '[]').includes(tag);
+        });
+      }),
+    );
+  }
+
+  // ----- Contact form: GitHub Pages has no server, so it opens the Visitor's email app -----
+  const form = $('form.form');
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      const f = new FormData(form);
+      const name = String(f.get('name') || '').trim();
+      const email = String(f.get('email') || '').trim();
+      const body = `${String(f.get('message') || '').trim()}\n\n— ${name} <${email}>`;
+      const subject = `${form.dataset.subject} — ${name}`;
+      window.location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      $('.form-msg', form).textContent = form.dataset.opened;
+    });
+  }
+})();
