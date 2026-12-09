@@ -29,6 +29,9 @@
 | `--arrow` (breadcrumbs = the arrow in the logo) | `#F95100` | `#B33B00` |
 
 - **Font:** Metropolis (300–700 + italic), self-hosted in `public/fonts/` (SIL OFL).
+  Metropolis has no middle dot (·, needed in Catalan “Il·lustració” and in separators), so our
+  WOFF files (TrueType outlines, built from the original OTFs) add one: Metropolis’ own full stop raised
+  to half the x-height (2026-12-09). Font URLs carry `?v=2` so browsers fetch the new files.
 - **Type scale:** H1 `clamp(48px, 6.7vw, 96px)`, H2 `clamp(40px, 4.45vw, 64px)`,
   H3 `clamp(36px, 3.6vw, 52px)`, body 15–20 px, small 14 px. Tracking −0.02em on headings.
 - **Radius:** 12 px for images, cards, buttons and the CTA box (`--r`). Pills (language, tags) 99 px.
