@@ -44,7 +44,10 @@
   (2026-12-09): the `heroSlides` as large 3D cards in perspective, the current one centred and flat, the
   neighbours angled back. Turns every 4 s (pauses on hover/focus/hidden tab; off with reduced motion);
   arrows (12px radius), click a side card, ←/→ keys or swipe. Caption under it: project name +
-  kind — View project. Then the About band and Selected work (`selectedWork`, 2-column, 3:4 covers).
+  kind — View project. Then the **About band** (2026-12-09): portrait in an orange duotone that turns to full colour on
+  hover; About title, intro, four numbers as **odometer reels** that roll up when scrolled into view
+  (screen readers get the plain value); About link. Then Selected
+  work (`selectedWork`, 2-column, 3:4 covers).
 - **Project card:** cover 3:4 + title + subtitle. Hover: a hairline (1px, 0.5px on retina) accent **line draws itself around the
   frame** (clockwise from the top-left, 1.6 s, rewinds on leave) and an accent **underline** on the
   title. No image zoom. (Replaced the earlier glow, 2026-12-04.)
@@ -57,6 +60,20 @@
 - **Projects page:** tag filter pills + 2-column grid.
 - **CTA box** before the footer: "Let's work together" + Contact button.
 - **Footer:** the Author's **symbol** left (rotates 45° on hover), nav and contact columns, © line.
+
+## Motion (scroll)
+
+From Fadi's references (Wildens, Spinza, Framer designer templates), on every page. Elements carry
+`data-rv`; `site.js` adds `.in` when they scroll into view; styles in `site.css` (“Scroll motion”).
+Only active when `html.motion` is set (JS on and no reduced motion), so nothing is ever hidden otherwise.
+
+| `data-rv` | Effect | Used on |
+|---|---|---|
+| `title` | words rise from a mask one after another | page titles, section titles, CTA title |
+| `up` | fade + rise | paragraphs, tag bar, form, back buttons, footer, hero coverflow |
+| `wipe` | a curtain in the page colour slides off; image settles from 112% | portraits, Project images |
+| `frame` | unfolds from a thin horizontal strip | CTA box, embeds |
+| `stagger` | each child comes in as it scrolls in, delayed by its position in its row | card grids, stats, summary |
 
 ## Theme
 

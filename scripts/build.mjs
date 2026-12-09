@@ -138,8 +138,8 @@ function header(l, path) {
 
 function cta(l) {
   const t = D.i18n[l];
-  return `<section class="cta-sec"><div class="wrap"><div class="cta-box reveal">
-<h2 class="h3 cta-title">${esc(t.cta)}</h2>
+  return `<section class="cta-sec"><div class="wrap"><div class="cta-box" data-rv="frame">
+<h2 class="h3 cta-title" data-rv="title">${words(t.cta)}</h2>
 <div class="cta-side"><p class="small">${esc(t.ctaLede)}</p><a class="btn cta-btn" href="${url(l, R.contact)}">${esc(t.contact)} <span aria-hidden="true">→</span></a></div>
 </div></div></section>`;
 }
@@ -147,7 +147,7 @@ function cta(l) {
 function footer(l) {
   const t = D.i18n[l];
   return `<footer class="band dark ftr"><div class="wrap">
-<div class="ftr-main">
+<div class="ftr-main" data-rv="up">
   <a class="symbol-btn" href="${url(l, R.home)}" aria-label="${esc(t.homeLbl)}"><img src="${a('/img/brand/symbol.webp')}" alt="" width="96" height="98" /></a>
   <div class="ftr-cols">
     <nav class="ftr-col" aria-label="Footer">${navLinks(l)}</nav>
@@ -171,7 +171,7 @@ function crumbs(l, items) {
   return `<nav class="crumbs" aria-label="${esc(UI[l].breadcrumb)}"><ol>${li}</ol></nav>`;
 }
 
-function card(l, p, sub, cls = 'card reveal') {
+function card(l, p, sub, cls = 'card') {
   return `<a class="${cls}" href="${url(l, R.project(p.slug))}" data-tags="${esc(JSON.stringify(p.tags))}"><span class="ph card-img"><img class="fill" src="${a(p.cover)}" alt="${esc(p.title)}" loading="lazy" decoding="async" /></span><span class="card-meta"><span class="card-title">${esc(p.title)}</span>${sub ? `<span class="card-sub">${esc(sub)}</span>` : ''}</span></a>`;
 }
 
@@ -187,10 +187,34 @@ const stats = (l) => {
     .join('');
 };
 
+/** Home About numbers as odometer reels (they roll up when scrolled into view; see site.js). */
+function homeStats(l) {
+  const t = D.i18n[l];
+  return [
+    ['8', '+', t.yearsExp],
+    [String(projects.length), '', t.projectsShown],
+    [String(D.clients.length), '', t.brands],
+    ['6', '+', t.langsSpoken],
+  ]
+    .map(
+      ([v, plus, lab]) => `<div class="ab-stat"><dt class="ab-lab">${esc(lab)}</dt><dd class="ab-n" aria-label="${v}${plus}">${[...v]
+        .map((d) => `<span class="ab-roll" data-d="${d}" aria-hidden="true"><span class="ab-reel">${'0123456789'.split('').map((x) => `<span>${x}</span>`).join('')}</span></span>`)
+        .join('')}${plus ? `<span class="ab-plus" aria-hidden="true">${plus}</span>` : ''}</dd></div>`,
+    )
+    .join('');
+}
+
+/** Title text split into words that rise in one after another (data-rv="title", see site.js). */
+const words = (text) =>
+  String(text)
+    .split(' ')
+    .map((w, i) => `<span class="w" style="--i:${i}"><span>${esc(w)}</span></span>`)
+    .join(' ');
+
 // ---------- page shell ----------
 /** Runs before first paint so the remembered theme never flashes. Its hash goes into the CSP. */
 const THEME_SCRIPT =
-  "try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}";
+  "try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')";
 /**
  * English home only: sends the Visitor to their language. A choice made with the switcher
  * (cookie `lang`) wins; otherwise the browser language, if it is one of ours.
@@ -281,8 +305,8 @@ function homePage(l) {
         `<a class="cf-cap${i === 0 ? ' is-on' : ''}" href="${url(l, R.project(p.slug))}"${i === 0 ? '' : ' tabindex="-1" aria-hidden="true"'}><span class="cf-name">${esc(p.title)}</span><span class="cf-kind">${esc(kindLabel(l, p))} — ${esc(t.view)} <span aria-hidden="true">→</span></span></a>`,
     )
     .join('');
-  const body = `<section class="band dark hero"><div class="wrap"><h1 class="hero-title reveal"><span class="h2 hero-l1">${esc(t.heroTitle)}</span><span class="hero-l2">${esc(t.heroSub)}</span></h1></div>
-<div class="cf" role="region" aria-roledescription="${esc(u.carousel)}" aria-label="${esc(t.selected)}" data-auto="4000">
+  const body = `<section class="band dark hero"><div class="wrap"><h1 class="hero-title" data-rv="title"><span class="h2 hero-l1">${words(t.heroTitle)}</span><span class="hero-l2">${words(t.heroSub)}</span></h1></div>
+<div class="cf" data-rv="up" role="region" aria-roledescription="${esc(u.carousel)}" aria-label="${esc(t.selected)}" data-auto="4000">
   <div class="cf-stage">
     ${cards}
   </div>
@@ -293,20 +317,24 @@ function homePage(l) {
   </div>
 </div>
 </section>
-<section class="band light"><div class="wrap sec">
-<div class="about-row home-about">
-  <div class="ph portrait"><img class="fill" src="${a(D.portrait)}" alt="Fadi Pierre Saati" loading="lazy" decoding="async" /></div>
-  <div class="about-right">
-    <div class="stats">${stats(l)}</div>
-    <p class="about-p">${esc(D.about[l][0])}</p>
+<section class="band dark ab" aria-labelledby="home-about-title"><div class="wrap">
+  <div class="ab-top">
+    <a class="ab-photo" data-rv="wipe" href="${url(l, R.about)}" tabindex="-1" aria-hidden="true"><img src="${a(D.portrait)}" alt="" loading="lazy" decoding="async" /></a>
+    <div class="ab-text">
+      <h2 class="h3 ab-head" id="home-about-title" data-rv="title">${words(t.about)}</h2>
+      <p class="ab-p" data-rv="up">${esc(D.about[l][0])}</p>
+      <dl class="ab-stats" data-rv="stagger">${homeStats(l)}</dl>
+      <a class="ab-link" href="${url(l, R.about)}">${esc(t.about)} <span aria-hidden="true">→</span></a>
+    </div>
   </div>
-</div></div></section>
+</div>
+</section>
 <section class="band dark"><div class="wrap sec sec-work">
-<div class="head-row"><h2 class="h3 head-title">${esc(t.selected)}</h2><p class="small head-side">${esc(t.workLede)}</p></div>
-<div class="grid2">${pick(D.selectedWork, 4)
+<div class="head-row"><h2 class="h3 head-title" data-rv="title">${words(t.selected)}</h2><p class="small head-side" data-rv="up">${esc(t.workLede)}</p></div>
+<div class="grid2" data-rv="stagger">${pick(D.selectedWork, 4)
     .map((p) => card(l, p, kindLabel(l, p)))
     .join('')}</div>
-<div class="center"><a class="textlink" href="${url(l, R.projects)}">${esc(t.all)} (${projects.length}) <span aria-hidden="true">→</span></a></div>
+<div class="center" data-rv="up"><a class="textlink" href="${url(l, R.projects)}">${esc(t.all)} (${projects.length}) <span aria-hidden="true">→</span></a></div>
 </div></section>`;
   return shell(l, R.home, {
     title: `Fadi Pierre Saati — ${t.heroTitle}`,
@@ -326,9 +354,9 @@ function projectsPage(l) {
     .join('');
   const body = `<section class="band dark"><div class="wrap sec page-top">
 ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.work }])}
-<div class="head-row"><h1 class="h1 reveal">${esc(t.work)}</h1><p class="small head-side">${esc(t.workLede)}</p></div>
-<div class="tagbar" role="group" aria-label="${esc(u.filter)}">${tags}</div>
-<div class="grid2 project-grid">${projects.map((p) => card(l, p, p.tags.join(' · '))).join('')}</div>
+<div class="head-row"><h1 class="h1" data-rv="title">${words(t.work)}</h1><p class="small head-side" data-rv="up">${esc(t.workLede)}</p></div>
+<div class="tagbar" data-rv="up" role="group" aria-label="${esc(u.filter)}">${tags}</div>
+<div class="grid2 project-grid" data-rv="stagger">${projects.map((p) => card(l, p, p.tags.join(' · '))).join('')}</div>
 </div></section>`;
   return shell(l, R.projects, { title: `${t.work} — Fadi Pierre Saati`, description: t.workLede, body });
 }
@@ -336,22 +364,22 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.work }])}
 function blockHtml(l, b, p) {
   switch (b.kind) {
     case 'img':
-      return `<figure class="shot flow-img"><img class="nat" src="${a(b.src)}" alt="${esc(b.alt || p.title)}" loading="lazy" decoding="async" /></figure>`;
+      return `<figure class="shot flow-img" data-rv="wipe"><img class="nat" src="${a(b.src)}" alt="${esc(b.alt || p.title)}" loading="lazy" decoding="async" /></figure>`;
     case 'grid':
-      return `<div class="flow-grid">${b.items
+      return `<div class="flow-grid" data-rv="stagger">${b.items
         .map(
           (g) =>
             `<figure class="shot"><img class="nat" src="${a(g.src)}" alt="${esc(g.alt || p.title)}" loading="lazy" decoding="async" /></figure>`,
         )
         .join('')}</div>`;
     case 'text':
-      return `<div class="flow-text">${textParts(tr(l, b.text))
+      return `<div class="flow-text" data-rv="up">${textParts(tr(l, b.text))
         .map((x) => (x.head ? `<h3 class="ft-head">${esc(x.text)}</h3>` : `<p class="ft-p">${esc(x.text)}</p>`))
         .join('')}</div>`;
     case 'link':
-      return `<a class="flow-link" href="${esc(b.href)}" rel="noopener">${esc(b.text)} <span aria-hidden="true">↗</span></a>`;
+      return `<a class="flow-link" data-rv="up" href="${esc(b.href)}" rel="noopener">${esc(b.text)} <span aria-hidden="true">↗</span></a>`;
     case 'embed':
-      return `<div class="flow-frame"><iframe src="${esc(b.href)}" title="${esc(`${p.title} — ${tr(l, b.text)}`)}" loading="lazy" allowfullscreen allow="fullscreen; autoplay; picture-in-picture" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe></div>`;
+      return `<div class="flow-frame" data-rv="frame"><iframe src="${esc(b.href)}" title="${esc(`${p.title} — ${tr(l, b.text)}`)}" loading="lazy" allowfullscreen allow="fullscreen; autoplay; picture-in-picture" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe></div>`;
     default:
       throw new Error(`Unknown block kind "${b.kind}" in ${p.slug}`);
   }
@@ -361,7 +389,7 @@ function projectPage(l, p, idx) {
   const t = D.i18n[l];
   const sm = p.summary;
   const summary = sm
-    ? `<dl class="flow-summary">${[
+    ? `<dl class="flow-summary" data-rv="stagger">${[
         [t.role, sm.role],
         [t.context, sm.context],
         [t.status, sm.status],
@@ -372,18 +400,18 @@ function projectPage(l, p, idx) {
     : '';
   const more = [1, 2, 3].map((k) => projects[(idx + k) % projects.length]);
   const body = `<section class="band dark"><div class="wrap sec page-top">
-<div class="back-row"><a class="back-btn" href="${url(l, R.projects)}" data-back><span class="back-arrow" aria-hidden="true">←</span> ${esc(t.back)}</a>
+<div class="back-row" data-rv="up"><a class="back-btn" href="${url(l, R.projects)}" data-back><span class="back-arrow" aria-hidden="true">←</span> ${esc(t.back)}</a>
 ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.work, href: url(l, R.projects) }, { label: p.title }])}</div>
 ${p.kind === 'case' ? `<p class="small eyebrow-s">${esc(t.caseStudy)}</p>` : ''}
-<h1 class="h2 reveal">${esc(p.title)}</h1>
-<p class="flow-sub">${esc(tr(l, p.sub))}</p>
+<h1 class="h2" data-rv="title">${words(p.title)}</h1>
+<p class="flow-sub" data-rv="up">${esc(tr(l, p.sub))}</p>
 ${summary}
 <div class="flow">
 ${p.blocks.map((b) => blockHtml(l, b, p)).join('\n')}
 </div>
-<div class="back-end"><a class="back-btn" href="${url(l, R.projects)}" data-back><span class="back-arrow" aria-hidden="true">←</span> ${esc(t.back)}</a></div>
-<div class="more-head"><h2 class="h3">${esc(t.moreProjects)}</h2></div>
-<div class="grid3">${more.map((m) => card(l, m, '', 'card')).join('')}</div>
+<div class="back-end" data-rv="up"><a class="back-btn" href="${url(l, R.projects)}" data-back><span class="back-arrow" aria-hidden="true">←</span> ${esc(t.back)}</a></div>
+<div class="more-head"><h2 class="h3" data-rv="title">${words(t.moreProjects)}</h2></div>
+<div class="grid3" data-rv="stagger">${more.map((m) => card(l, m, '', 'card')).join('')}</div>
 </div></section>`;
   return shell(l, R.project(p.slug), {
     title: `${p.title} — Fadi Pierre Saati`,
@@ -397,12 +425,12 @@ function aboutPage(l) {
   const t = D.i18n[l];
   const body = `<section class="band dark"><div class="wrap sec page-top">
 ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
-<div class="head-row"><h1 class="h1 reveal">${esc(t.about)}</h1><p class="small head-side">${esc(t.intro)}</p></div>
+<div class="head-row"><h1 class="h1" data-rv="title">${words(t.about)}</h1><p class="small head-side" data-rv="up">${esc(t.intro)}</p></div>
 <div class="about-row">
-  <div class="ph portrait"><img class="fill" src="${a(D.portrait)}" alt="Fadi Pierre Saati" decoding="async" /></div>
-  <div class="stats about-stats">${stats(l)}</div>
+  <div class="ph portrait" data-rv="wipe"><img class="fill" src="${a(D.portrait)}" alt="Fadi Pierre Saati" decoding="async" /></div>
+  <div class="stats about-stats" data-rv="stagger">${stats(l)}</div>
 </div>
-<div class="about-copy">${D.about[l].map((x) => `<p class="lead-p">${esc(x)}</p>`).join('')}</div>
+<div class="about-copy">${D.about[l].map((x) => `<p class="lead-p" data-rv="up">${esc(x)}</p>`).join('')}</div>
 </div></section>`;
   return shell(l, R.about, { title: `${t.about} — Fadi Pierre Saati`, description: D.about[l][0], body });
 }
@@ -412,16 +440,16 @@ function contactPage(l) {
   const u = UI[l];
   const body = `<section class="band dark"><div class="wrap sec page-top">
 ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.contact }])}
-<div class="head-row"><h1 class="h1 reveal">${esc(t.contact)}</h1><p class="small head-side">${esc(t.ctaLede)}</p></div>
+<div class="head-row"><h1 class="h1" data-rv="title">${words(t.contact)}</h1><p class="small head-side" data-rv="up">${esc(t.ctaLede)}</p></div>
 <div class="contact-row">
-  <form class="form" data-to="${EMAIL}" data-subject="${esc(u.mailSubject)}" data-from-label="${esc(t.name)}" data-opened="${esc(u.mailOpened)}">
+  <form class="form" data-rv="up" data-to="${EMAIL}" data-subject="${esc(u.mailSubject)}" data-from-label="${esc(t.name)}" data-opened="${esc(u.mailOpened)}">
     <label class="field"><span>${esc(t.name)} *</span><input name="name" type="text" required autocomplete="name" maxlength="200" /></label>
     <label class="field"><span>${esc(t.email)} *</span><input name="email" type="email" required autocomplete="email" maxlength="320" /></label>
     <label class="field"><span>${esc(t.message)} *</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
     <button class="btn" type="submit">${esc(t.send)} <span aria-hidden="true">→</span></button>
     <p class="form-msg" role="status" aria-live="polite">${esc(u.mailHint)}</p>
   </form>
-  <dl class="facts contact-facts">
+  <dl class="facts contact-facts" data-rv="stagger">
     <div><dt>${esc(t.emailLbl)}</dt><dd><a href="mailto:${EMAIL}">${EMAIL}</a></dd></div>
     <div><dt>${esc(t.phoneLbl)}</dt><dd><a href="${PHONE_HREF}">${PHONE}</a></dd></div>
     <div><dt>LinkedIn</dt><dd><a href="${LINKEDIN}" rel="noopener">linkedin.com/in/fadisaati</a></dd></div>
