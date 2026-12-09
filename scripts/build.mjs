@@ -310,11 +310,11 @@ function homePage(l) {
 <div class="cf" data-rv="up" role="region" aria-roledescription="${esc(u.carousel)}" aria-label="${esc(t.selected)}" data-auto="4000">
   <div class="cf-stage">
     ${cards}
+    <button class="cf-arrow cf-prev" type="button" data-dir="-1" aria-label="${esc(t.prevSlideLbl)}">${ARROW_L}</button>
+    <button class="cf-arrow cf-next" type="button" data-dir="1" aria-label="${esc(t.nextSlideLbl)}">${ARROW_R}</button>
   </div>
   <div class="wrap cf-foot">
-    <button class="cf-arrow" type="button" data-dir="-1" aria-label="${esc(t.prevSlideLbl)}">${ARROW_L}</button>
     <div class="cf-caps" aria-live="polite">${caps}</div>
-    <button class="cf-arrow" type="button" data-dir="1" aria-label="${esc(t.nextSlideLbl)}">${ARROW_R}</button>
   </div>
 </div>
 </section>
