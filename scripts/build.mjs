@@ -264,31 +264,32 @@ function homePage(l) {
   // Hero slider: the Projects listed in content/site.json → heroSlides (in that order).
   const slides = pick(D.heroSlides, 5);
   const N = slides.length;
-  const slideHtml = slides
-    .map(
-      (p, i) => `<div class="slide${i === 0 ? ' is-active' : ''}" role="group" aria-roledescription="${esc(u.slide)}" aria-label="${i + 1} / ${N}"${i === 0 ? '' : ' aria-hidden="true"'}>
-    <div class="slide-img"><img class="fill" src="${a(p.hero || p.cover)}" alt="${esc(p.title)}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="object-position: ${p.hero ? p.heroFocus || '50% 50%' : p.focus}" /></div>
-    <div class="slide-cap"><span class="slide-title">${esc(p.title)}</span><span class="slide-kind">${esc(kindLabel(l, p))}</span>
-      <a class="slide-cta" href="${url(l, R.project(p.slug))}"${i === 0 ? '' : ' tabindex="-1"'}>${esc(t.view)} <span aria-hidden="true">→</span></a></div>
-  </div>`,
-    )
-    .join('\n');
-  const bars = slides
+  // Hero: 3D coverflow of the heroSlides (design_system.md → Home hero). Title left on the grid.
+  const ARROW_L =
+    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>';
+  const ARROW_R =
+    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>';
+  const cards = slides
+    .map((p, i) => {
+      const o = i > N / 2 ? i - N : i; // start position relative to the first card
+      return `<a class="cf-card" href="${url(l, R.project(p.slug))}" data-i="${i}" style="--o:${o};--a:${Math.abs(o)}" role="group" aria-roledescription="${esc(u.slide)}" aria-label="${i + 1} / ${N}: ${esc(p.title)}"${i === 0 ? '' : ' tabindex="-1" aria-hidden="true"'}${Math.abs(o) > 2 ? ' data-hidden' : ''}><img src="${a(p.hero || p.cover)}" alt="${esc(p.title)}" ${i === 0 ? 'fetchpriority="high"' : i === 1 || i === N - 1 ? '' : 'loading="lazy"'} decoding="async" style="object-position: ${p.hero ? p.heroFocus || '50% 50%' : p.focus}" /></a>`;
+    })
+    .join('\n    ');
+  const caps = slides
     .map(
       (p, i) =>
-        `<button class="bar" type="button" aria-label="${esc(p.title)}" aria-current="${i === 0}"><span class="bar-track"><span class="bar-fill${i === 0 ? ' run' : ''}"></span></span><span class="bar-label">0${i + 1}</span></button>`,
+        `<a class="cf-cap${i === 0 ? ' is-on' : ''}" href="${url(l, R.project(p.slug))}"${i === 0 ? '' : ' tabindex="-1" aria-hidden="true"'}><span class="cf-name">${esc(p.title)}</span><span class="cf-kind">${esc(kindLabel(l, p))} — ${esc(t.view)} <span aria-hidden="true">→</span></span></a>`,
     )
     .join('');
   const body = `<section class="band dark hero"><div class="wrap"><h1 class="hero-title reveal"><span class="h2 hero-l1">${esc(t.heroTitle)}</span><span class="hero-l2">${esc(t.heroSub)}</span></h1></div>
-<div class="slider" role="region" aria-roledescription="${esc(u.carousel)}" aria-label="${esc(t.selected)}">
-  <div class="slides">
-${slideHtml}
+<div class="cf" role="region" aria-roledescription="${esc(u.carousel)}" aria-label="${esc(t.selected)}" data-auto="4000">
+  <div class="cf-stage">
+    ${cards}
   </div>
-  <div class="slider-ui">
-    <div class="bars">${bars}</div>
-    <div class="arrows"><span class="counter"><span class="counter-n">01</span> / 0${N}</span>
-      <button class="arrow-btn" type="button" data-dir="-1" aria-label="${esc(t.prevSlideLbl)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
-      <button class="arrow-btn" type="button" data-dir="1" aria-label="${esc(t.nextSlideLbl)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button></div>
+  <div class="wrap cf-foot">
+    <button class="cf-arrow" type="button" data-dir="-1" aria-label="${esc(t.prevSlideLbl)}">${ARROW_L}</button>
+    <div class="cf-caps" aria-live="polite">${caps}</div>
+    <button class="cf-arrow" type="button" data-dir="1" aria-label="${esc(t.nextSlideLbl)}">${ARROW_R}</button>
   </div>
 </div>
 </section>
