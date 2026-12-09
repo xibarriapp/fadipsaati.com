@@ -67,48 +67,69 @@
     }),
   );
 
-  // ----- Hero slider -----
-  const slider = $('.slider');
-  if (slider) {
-    const slides = $$('.slide', slider);
-    const bars = $$('.bar', slider);
-    const fills = $$('.bar-fill', slider);
-    const counter = $('.counter-n', slider);
+  // ----- Hero coverflow: 3D cards turning to the centre (auto-plays; pauses on hover/focus) -----
+  const cf = $('.cf');
+  if (cf) {
+    const cards = $$('.cf-card', cf);
+    const caps = $$('.cf-cap', cf);
+    const n = cards.length;
+    const ms = Number(cf.dataset.auto || 4000);
     let cur = 0;
-    const go = (to) => {
-      to = (to + slides.length) % slides.length;
-      if (to === cur) return;
-      slides.forEach((s, i) => {
-        s.classList.toggle('is-active', i === to);
-        s.classList.toggle('is-prev', i === cur);
-        s.setAttribute('aria-hidden', String(i !== to));
-        const cta = $('.slide-cta', s);
-        if (cta) cta.tabIndex = i === to ? 0 : -1;
+    let timer = null;
+    let hold = false;
+    const show = (i) => {
+      cur = (i + n) % n;
+      cards.forEach((c, k) => {
+        let o = k - cur;
+        if (o > n / 2) o -= n;
+        if (o < -n / 2) o += n;
+        c.style.setProperty('--o', o);
+        c.style.setProperty('--a', Math.abs(o));
+        c.toggleAttribute('data-hidden', Math.abs(o) > 2);
+        c.tabIndex = o === 0 ? 0 : -1;
+        c.setAttribute('aria-hidden', String(o !== 0));
       });
-      fills.forEach((f, i) => {
-        f.classList.remove('run', 'full');
-        if (i < to) f.classList.add('full');
+      caps.forEach((x, k) => {
+        x.classList.toggle('is-on', k === cur);
+        x.tabIndex = k === cur ? 0 : -1;
+        x.setAttribute('aria-hidden', String(k !== cur));
       });
-      // Restart the progress animation on the new bar.
-      void fills[to].offsetWidth;
-      if (!reduceMotion) fills[to].classList.add('run');
-      else fills[to].classList.add('full');
-      bars.forEach((b, i) => b.setAttribute('aria-current', String(i === to)));
-      if (counter) counter.textContent = `0${to + 1}`;
-      cur = to;
     };
-    fills.forEach((f) => f.addEventListener('animationend', () => go(cur + 1)));
-    bars.forEach((b, i) => b.addEventListener('click', () => go(i)));
-    $$('.arrow-btn', slider).forEach((b) => b.addEventListener('click', () => go(cur + Number(b.dataset.dir))));
-    slider.addEventListener('mouseenter', () => slider.classList.add('paused'));
-    slider.addEventListener('mouseleave', () => slider.classList.remove('paused'));
-    slider.addEventListener('focusin', () => slider.classList.add('paused'));
-    slider.addEventListener('focusout', () => slider.classList.remove('paused'));
-    slider.addEventListener('keydown', (e) => {
+    const tick = () => {
+      clearTimeout(timer);
+      if (!reduceMotion && !hold && !document.hidden) timer = setTimeout(() => (show(cur + 1), tick()), ms);
+    };
+    const go = (i) => (show(i), tick());
+    cards.forEach((c, k) =>
+      c.addEventListener('click', (e) => {
+        if (k !== cur) {
+          e.preventDefault();
+          go(k);
+        }
+      }),
+    );
+    $$('.cf-arrow', cf).forEach((b) => b.addEventListener('click', () => go(cur + Number(b.dataset.dir))));
+    cf.addEventListener('keydown', (e) => {
       if (e.key === 'ArrowRight') go(cur + 1);
       if (e.key === 'ArrowLeft') go(cur - 1);
     });
-    if (reduceMotion) fills[0].classList.replace('run', 'full');
+    // Swipe on touch screens.
+    let x0 = null;
+    cf.addEventListener('touchstart', (e) => (x0 = e.touches[0].clientX), { passive: true });
+    cf.addEventListener('touchend', (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1));
+      x0 = null;
+    });
+    const pause = (v) => () => ((hold = v), v ? clearTimeout(timer) : tick());
+    cf.addEventListener('mouseenter', pause(true));
+    cf.addEventListener('mouseleave', pause(false));
+    cf.addEventListener('focusin', pause(true));
+    cf.addEventListener('focusout', pause(false));
+    document.addEventListener('visibilitychange', tick);
+    show(0);
+    tick();
   }
 
   // ----- Tag filter on the Projects page -----
