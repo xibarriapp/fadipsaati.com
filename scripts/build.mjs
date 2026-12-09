@@ -264,7 +264,7 @@ ${alternates}
 <meta http-equiv="Content-Security-Policy" content="${CSP}" />${NOINDEX ? '\n<meta name="robots" content="noindex" />' : ''}
 <link rel="icon" type="image/png" href="${a('/favicon.png')}" />
 <link rel="apple-touch-icon" href="${a('/apple-touch-icon.png')}" />
-<link rel="preload" href="${a('/fonts/metropolis-400.woff')}" as="font" type="font/woff" crossorigin />
+<link rel="preload" href="${a('/fonts/metropolis-400.woff?v=2')}" as="font" type="font/woff" crossorigin />
 <script>${THEME_SCRIPT}</script>${l === 'en' && path === R.home ? `\n<script>${LANG_SCRIPT}</script>` : ''}
 <link rel="stylesheet" href="${CSS_URL}" />
 <script src="${JS_URL}" defer></script>
