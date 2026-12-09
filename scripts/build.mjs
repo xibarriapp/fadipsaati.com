@@ -364,22 +364,22 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.work }])}
 function blockHtml(l, b, p) {
   switch (b.kind) {
     case 'img':
-      return `<figure class="shot flow-img" data-rv="wipe"><img class="nat" src="${a(b.src)}" alt="${esc(b.alt || p.title)}" loading="lazy" decoding="async" /></figure>`;
+      return `<figure class="shot flow-img"><img class="nat" src="${a(b.src)}" alt="${esc(b.alt || p.title)}" loading="lazy" decoding="async" /></figure>`;
     case 'grid':
-      return `<div class="flow-grid" data-rv="stagger">${b.items
+      return `<div class="flow-grid">${b.items
         .map(
           (g) =>
             `<figure class="shot"><img class="nat" src="${a(g.src)}" alt="${esc(g.alt || p.title)}" loading="lazy" decoding="async" /></figure>`,
         )
         .join('')}</div>`;
     case 'text':
-      return `<div class="flow-text" data-rv="up">${textParts(tr(l, b.text))
+      return `<div class="flow-text">${textParts(tr(l, b.text))
         .map((x) => (x.head ? `<h3 class="ft-head">${esc(x.text)}</h3>` : `<p class="ft-p">${esc(x.text)}</p>`))
         .join('')}</div>`;
     case 'link':
-      return `<a class="flow-link" data-rv="up" href="${esc(b.href)}" rel="noopener">${esc(b.text)} <span aria-hidden="true">↗</span></a>`;
+      return `<a class="flow-link" href="${esc(b.href)}" rel="noopener">${esc(b.text)} <span aria-hidden="true">↗</span></a>`;
     case 'embed':
-      return `<div class="flow-frame" data-rv="frame"><iframe src="${esc(b.href)}" title="${esc(`${p.title} — ${tr(l, b.text)}`)}" loading="lazy" allowfullscreen allow="fullscreen; autoplay; picture-in-picture" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe></div>`;
+      return `<div class="flow-frame"><iframe src="${esc(b.href)}" title="${esc(`${p.title} — ${tr(l, b.text)}`)}" loading="lazy" allowfullscreen allow="fullscreen; autoplay; picture-in-picture" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe></div>`;
     default:
       throw new Error(`Unknown block kind "${b.kind}" in ${p.slug}`);
   }
@@ -389,7 +389,7 @@ function projectPage(l, p, idx) {
   const t = D.i18n[l];
   const sm = p.summary;
   const summary = sm
-    ? `<dl class="flow-summary" data-rv="stagger">${[
+    ? `<dl class="flow-summary">${[
         [t.role, sm.role],
         [t.context, sm.context],
         [t.status, sm.status],

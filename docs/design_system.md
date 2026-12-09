@@ -75,12 +75,15 @@ Only active when `html.motion` is set (JS on and no reduced motion), so nothing 
 |---|---|---|
 | `title` | words rise from a mask one after another | page titles, section titles, CTA title |
 | `up` | fade + rise | paragraphs, tag bar, form, back buttons, footer, hero coverflow |
-| `wipe` | a curtain in the page colour slides off; image settles from 112% | portraits, Project images |
+| `wipe` | a curtain in the page colour slides off; image settles from 112% | portraits |
 | `frame` | unfolds from a thin horizontal strip | CTA box, embeds |
 | `stagger` | each child comes in as it scrolls in, delayed by its position in its row | card grids, stats, summary |
 
 Elements that come into view at the same moment play **in sequence**, top to bottom, 180 ms apart
 (`--seq`); children of one `stagger` share a step.
+
+**Project page content is static** (2026-12-09): images, text, embeds and the summary appear without
+animation; only the title, subtitle, back buttons and More projects animate.
 
 ## Theme
 
