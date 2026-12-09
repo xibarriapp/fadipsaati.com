@@ -88,12 +88,11 @@ export function aboutLabOptions({ l, D, t, projects, url, a, esc, R, tagNames })
     },
     {
       name: 'Odometer',
-      idea: 'Big numbers that roll up like an odometer when they scroll in; the portrait turns from black-and-white orange duotone to full colour on hover; brands scroll along the bottom.',
+      idea: 'Numbers that roll up like an odometer when they scroll in, under the paragraph; the portrait turns from black-and-white orange duotone to full colour on hover; brands scroll along the bottom.',
       html: `<section class="band dark al al6"><div class="wrap">
   <div class="al6-top">
     <span class="al6-photo"><img src="${P}" alt="Fadi Pierre Saati" loading="lazy" /></span>
-    <div class="al6-text"><h2 class="h3 al6-head">${esc(t.about)}</h2><p class="al6-p">${esc(about[0])}</p>${more}</div>
-  </div>
+    <div class="al6-text"><h2 class="h3 al6-head">${esc(t.about)}</h2><p class="al6-p">${esc(about[0])}</p>
   <div class="al6-stats">${stats
     .map(
       ([v, s, lab]) => `<div class="al6-stat"><span class="al6-n">${[...v]
@@ -101,6 +100,8 @@ export function aboutLabOptions({ l, D, t, projects, url, a, esc, R, tagNames })
         .join('')}${s ? `<span class="al6-plus">${s}</span>` : ''}</span><span class="al6-lab">${esc(lab)}</span></div>`,
     )
     .join('')}</div>
+  ${more}</div>
+  </div>
 </div>
 <div class="al6-band"><div class="al6-track">${[...clients, ...clients, ...clients].map((c) => `<span>${esc(c)}</span>`).join('<i>✦</i>')}</div></div></section>`,
     },

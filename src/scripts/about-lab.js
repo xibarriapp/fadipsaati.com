@@ -21,6 +21,15 @@
     });
 
   // Odometer reels roll to their digit.
+  // Each reel is as wide as its own final digit (a "1" is narrower than a "0").
+  $$('.al6-roll', sec).forEach((r) => {
+    const probe = document.createElement('span');
+    probe.textContent = r.dataset.d;
+    probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap';
+    r.parentNode.appendChild(probe);
+    r.style.width = `${probe.getBoundingClientRect().width}px`;
+    probe.remove();
+  });
   const roll = () => $$('.al6-roll', sec).forEach((r, i) => {
     const reel = $('.al6-reel', r);
     reel.style.transitionDelay = `${i * 120}ms`;
