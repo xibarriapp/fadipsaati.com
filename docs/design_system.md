@@ -44,7 +44,10 @@
   (2026-12-09): the `heroSlides` as large 3D cards in perspective, the current one centred and flat, the
   neighbours angled back. Turns every 4 s (pauses on hover/focus/hidden tab; off with reduced motion);
   arrows (12px radius), click a side card, ←/→ keys or swipe. Caption under it: project name +
-  kind — View project. Then the About band and Selected work (`selectedWork`, 2-column, 3:4 covers).
+  kind — View project. Then the **About band** (2026-12-09): portrait in an orange duotone that turns to full colour on
+  hover; About title, intro, four numbers as **odometer reels** that roll up when scrolled into view
+  (screen readers get the plain value); About link; Brands scrolling along the bottom. Then Selected
+  work (`selectedWork`, 2-column, 3:4 covers).
 - **Project card:** cover 3:4 + title + subtitle. Hover: a hairline (1px, 0.5px on retina) accent **line draws itself around the
   frame** (clockwise from the top-left, 1.6 s, rewinds on leave) and an accent **underline** on the
   title. No image zoom. (Replaced the earlier glow, 2026-12-04.)

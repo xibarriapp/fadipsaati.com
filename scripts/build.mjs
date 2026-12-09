@@ -187,6 +187,23 @@ const stats = (l) => {
     .join('');
 };
 
+/** Home About numbers as odometer reels (they roll up when scrolled into view; see site.js). */
+function homeStats(l) {
+  const t = D.i18n[l];
+  return [
+    ['8', '+', t.yearsExp],
+    [String(projects.length), '', t.projectsShown],
+    [String(D.clients.length), '', t.brands],
+    ['6', '+', t.langsSpoken],
+  ]
+    .map(
+      ([v, plus, lab]) => `<div class="ab-stat"><dt class="ab-lab">${esc(lab)}</dt><dd class="ab-n" aria-label="${v}${plus}">${[...v]
+        .map((d) => `<span class="ab-roll" data-d="${d}" aria-hidden="true"><span class="ab-reel">${'0123456789'.split('').map((x) => `<span>${x}</span>`).join('')}</span></span>`)
+        .join('')}${plus ? `<span class="ab-plus" aria-hidden="true">${plus}</span>` : ''}</dd></div>`,
+    )
+    .join('');
+}
+
 // ---------- page shell ----------
 /** Runs before first paint so the remembered theme never flashes. Its hash goes into the CSP. */
 const THEME_SCRIPT =
@@ -293,14 +310,21 @@ function homePage(l) {
   </div>
 </div>
 </section>
-<section class="band light"><div class="wrap sec">
-<div class="about-row home-about">
-  <div class="ph portrait"><img class="fill" src="${a(D.portrait)}" alt="Fadi Pierre Saati" loading="lazy" decoding="async" /></div>
-  <div class="about-right">
-    <div class="stats">${stats(l)}</div>
-    <p class="about-p">${esc(D.about[l][0])}</p>
+<section class="band dark ab" aria-labelledby="home-about-title"><div class="wrap">
+  <div class="ab-top">
+    <a class="ab-photo" href="${url(l, R.about)}" tabindex="-1" aria-hidden="true"><img src="${a(D.portrait)}" alt="" loading="lazy" decoding="async" /></a>
+    <div class="ab-text">
+      <h2 class="h3 ab-head" id="home-about-title">${esc(t.about)}</h2>
+      <p class="ab-p">${esc(D.about[l][0])}</p>
+      <dl class="ab-stats">${homeStats(l)}</dl>
+      <a class="ab-link" href="${url(l, R.about)}">${esc(t.about)} <span aria-hidden="true">→</span></a>
+    </div>
   </div>
-</div></div></section>
+</div>
+<div class="ab-band" aria-label="${esc(t.brands)}"><div class="ab-track">${[0, 1, 2]
+    .map((k) => D.clients.map((c) => `<span${k ? ' aria-hidden="true"' : ''}>${esc(c.replace(/^©/, ''))}</span>`).join('<i aria-hidden="true">✦</i>'))
+    .join('<i aria-hidden="true">✦</i>')}</div></div>
+</section>
 <section class="band dark"><div class="wrap sec sec-work">
 <div class="head-row"><h2 class="h3 head-title">${esc(t.selected)}</h2><p class="small head-side">${esc(t.workLede)}</p></div>
 <div class="grid2">${pick(D.selectedWork, 4)

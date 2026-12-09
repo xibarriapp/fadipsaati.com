@@ -132,6 +132,32 @@
     tick();
   }
 
+  // ----- Home About: odometer numbers roll to their value when scrolled into view -----
+  const ab = $('.ab');
+  if (ab) {
+    const rolls = $$('.ab-roll', ab);
+    // Each reel is as wide as its own final digit (a "1" is narrower than a "0").
+    rolls.forEach((r) => {
+      const probe = document.createElement('span');
+      probe.textContent = r.dataset.d;
+      probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap';
+      r.parentNode.appendChild(probe);
+      r.style.width = `${probe.getBoundingClientRect().width}px`;
+      probe.remove();
+    });
+    const run = () =>
+      rolls.forEach((r, i) => {
+        const reel = $('.ab-reel', r);
+        reel.style.transitionDelay = reduceMotion ? '0s' : `${i * 120}ms`;
+        reel.style.transform = `translateY(-${Number(r.dataset.d)}em)`;
+      });
+    if (!('IntersectionObserver' in window) || reduceMotion) run();
+    else {
+      const io = new IntersectionObserver((es) => es.some((e) => e.isIntersecting) && (run(), io.disconnect()), { threshold: 0.3 });
+      io.observe($('.ab-stats', ab));
+    }
+  }
+
   // ----- Tag filter on the Projects page -----
   const tagbar = $('.tagbar');
   if (tagbar) {
