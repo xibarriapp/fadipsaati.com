@@ -46,7 +46,7 @@
 - **Home:** title "Senior Designer & Illustrator" + subtitle, left on the grid; then the **hero coverflow**
   (2026-12-09): the `heroSlides` as large 3D cards in perspective, the current one centred and flat, the
   neighbours angled back. Turns every 4 s (pauses on hover/focus/hidden tab; off with reduced motion);
-  arrows (12px radius), click a side card, ←/→ keys or swipe. Caption under it: project name +
+  arrows (12px radius, on either side of the front image; inside its edges on phones), click a side card, ←/→ keys or swipe. Caption under it: project name +
   kind — View project. Then the **About band** (2026-12-09): portrait in full colour; About title, intro,
   four numbers as **odometer reels** that roll up right after each number has appeared (reel widths in em,
   measured once the font is ready)
