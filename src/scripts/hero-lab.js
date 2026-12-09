@@ -128,4 +128,100 @@
       x.addEventListener('focus', () => p.go(k));
     });
   }
+
+  // ===== Round 2 =====
+  const onView = (el, fn) => {
+    const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && (fn(), io.disconnect())), { threshold: 0.15 });
+    io.observe(el);
+  };
+
+  // 7 — Framed
+  const h7 = $('.hl7');
+  if (h7) {
+    requestAnimationFrame(() => setTimeout(() => h7.classList.add('in'), 120));
+    const imgs = $$('.hl7-img', h7);
+    const cards = $$('.hl7-card', h7);
+    player(h7, imgs.length, (i) => {
+      imgs.forEach((x, k) => x.classList.toggle('is-on', k === i));
+      cards.forEach((x, k) => x.classList.toggle('is-on', k === i));
+    });
+  }
+
+  // 8 — Bento
+  const h8 = $('.hl8');
+  if (h8) onView(h8, () => h8.classList.add('in'));
+
+  // 9 — Collage: entrance + parallax that follows the mouse
+  const h9 = $('.hl9');
+  if (h9) {
+    setTimeout(() => h9.classList.add('in'), 100);
+    const stage = $('.hl9-stage', h9);
+    if (!reduce)
+      stage.addEventListener('mousemove', (e) => {
+        const r = stage.getBoundingClientRect();
+        stage.style.setProperty('--mx', ((e.clientX - r.left) / r.width - 0.5).toFixed(3));
+        stage.style.setProperty('--my', ((e.clientY - r.top) / r.height - 0.5).toFixed(3));
+      });
+  }
+
+  // 10 — Split type
+  const h10 = $('.hl10');
+  if (h10) {
+    const pics = $$('.hl10-pic', h10);
+    const caps = $$('.hl10-cap', h10);
+    let prev = 0;
+    player(h10, pics.length, (i) => {
+      pics.forEach((x, k) => {
+        x.classList.toggle('was', k === prev && k !== i);
+        x.classList.toggle('is-on', k === i);
+        x.tabIndex = k === i ? 0 : -1;
+      });
+      caps.forEach((x, k) => x.classList.toggle('is-on', k === i));
+      prev = i;
+    });
+  }
+
+  // 11 — Word window
+  const h11 = $('.hl11');
+  if (h11) {
+    const imgs = $$('.hl11-img', h11);
+    const caps = $$('.hl11-cap', h11);
+    const win = $('.hl11-win', h11);
+    player(h11, imgs.length, (i) => {
+      imgs.forEach((x, k) => x.classList.toggle('is-on', k === i));
+      caps.forEach((x, k) => x.classList.toggle('is-on', k === i));
+      win.href = imgs[i].dataset.href;
+    });
+  }
+
+  // 12 — Coverflow
+  const h12 = $('.hl12');
+  if (h12) {
+    const cards = $$('.hl12-card', h12);
+    const caps = $$('.hl12-cap', h12);
+    const n = cards.length;
+    const p = player(h12, n, (i) => {
+      cards.forEach((c, k) => {
+        let o = k - i;
+        if (o > n / 2) o -= n;
+        if (o < -n / 2) o += n;
+        c.style.setProperty('--o', o);
+        c.style.setProperty('--a', Math.abs(o));
+        if (Math.abs(o) > 2) c.setAttribute('data-hidden', '');
+        else c.removeAttribute('data-hidden');
+        c.tabIndex = o === 0 ? 0 : -1;
+      });
+      caps.forEach((x, k) => x.classList.toggle('is-on', k === i));
+    });
+    cards.forEach((c, k) =>
+      c.addEventListener('click', (e) => {
+        if (k !== p.cur) {
+          e.preventDefault();
+          p.go(k);
+        }
+      }),
+    );
+    $('.hl12-prev', h12).addEventListener('click', () => p.go(p.cur - 1));
+    $('.hl12-next', h12).addEventListener('click', () => p.go(p.cur + 1));
+  }
 })();

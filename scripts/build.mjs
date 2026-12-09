@@ -535,7 +535,7 @@ function heroLab() {
   let index = shell(l, '/', {
     title: 'Hero banner options — Fadi Pierre Saati',
     description: 'Options for the Home hero banner.',
-    body: `<section class="band dark"><div class="wrap sec page-top"><h1 class="h1">Hero options</h1><p class="lead-p">Six new directions for the Home banner, each on a full copy of the Home page. The switcher at the top of each page jumps between them.</p><ol class="hl-picks">${list}</ol></div></section>`,
+    body: `<section class="band dark"><div class="wrap sec page-top"><h1 class="h1">Hero options</h1><p class="lead-p">Twelve directions for the Home banner (7–12 follow your references), each on a full copy of the Home page. The switcher at the top of each page jumps between them.</p><ol class="hl-picks">${list}</ol></div></section>`,
   });
   index = index.replace('</head>', `<link rel="stylesheet" href="${css}" />\n<meta name="robots" content="noindex" />\n</head>`);
   write('hero-lab/index.html', index);

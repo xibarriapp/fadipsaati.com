@@ -100,5 +100,106 @@ export function heroLabOptions({ l, D, t, projects, slides, url, a, esc, R, kind
     .join('')}</div>
 </div></section>`,
     },
+    // ---------- Round 2 (from Fadi's references: Wildens, Spinza, Framer designer templates) ----------
+    {
+      name: 'Framed',
+      idea: 'After Wildens: the hero sits in a rounded frame that unfolds on load; huge two-line uppercase title, second line pushed right; a small card in the corner cycles the projects; quick proof row.',
+      html: (() => {
+        const words = String(t.heroTitle).split(' ');
+        const half = Math.ceil(words.length / 2);
+        const l1 = words.slice(0, half).join(' ');
+        const l2 = words.slice(half).join(' ');
+        return `<section class="hl hl7" data-auto="4500"><div class="hl7-frame">
+  ${slides.map((p, i) => `<img class="hl7-img${i === 0 ? ' is-on' : ''}" src="${img(p)}" alt="" style="object-position:${p.heroFocus || '50% 50%'}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'} />`).join('')}
+  <div class="hl7-shade"></div>
+  <h1 class="hl7-title"><span class="hl7-line"><span>${esc(l1)}</span></span><span class="hl7-line hl7-off"><span>${esc(l2)}</span></span></h1>
+  <p class="hl7-proof"><span class="hl7-dot"></span>${esc(t.heroSub)}<br /><span class="hl7-dim">8+ ${esc(t.yearsExp.toLowerCase())} · ${projects.length} ${esc(t.projectsShown.toLowerCase())}</span></p>
+  <div class="hl7-cards">${slides
+    .map((p, i) => `<a class="hl7-card${i === 0 ? ' is-on' : ''}" href="${href(p)}"><span class="hl7-chip">${esc(kindLabel(l, p))} <span aria-hidden="true">→</span></span><img src="${a(p.cover)}" alt="" loading="lazy" /><span class="hl7-cname">${esc(p.title)}</span></a>`)
+    .join('')}</div>
+  <div class="hl7-mark">Fadi Pierre Saati<sup>®</sup></div>
+</div></section>`;
+      })(),
+    },
+    {
+      name: 'Bento',
+      idea: 'After Spinza: a bento grid of the five projects that cascades in on load; hovering a tile dims it, traces the orange line and shows a View project pill.',
+      html: `<section class="band dark hl hl8"><div class="wrap">
+  <div class="hl8-head"><h1 class="hl8-title">${title}</h1><p class="small hl8-lede">${esc(t.workLede)}</p></div>
+  <div class="hl8-grid">${slides
+    .map(
+      (p, i) => `<a class="hl8-tile hl8-t${i + 1}" href="${href(p)}" style="--d:${i}"><img src="${img(p)}" alt="" style="object-position:${p.heroFocus || '50% 50%'}" ${i ? 'loading="lazy"' : ''} /><span class="hl8-shade"></span>${i === 0 ? `<span class="hl8-badge"><b>${n2(0)}</b> ${esc(t.caseStudy)}</span>` : ''}<span class="hl8-pill">${view} →</span><span class="hl8-cap"><span class="hl8-name">${esc(p.title)}</span><span class="hl8-kind">${esc(kindLabel(l, p))}</span></span></a>`,
+    )
+    .join('')}</div>
+</div></section>`,
+    },
+    {
+      name: 'Collage',
+      idea: 'After Caspia and Gen Studio: the title sits centred while project covers float around it at different depths, drifting and following the mouse; hover one to bring it forward.',
+      html: (() => {
+        const spots = [
+          [6, 8, 1.0, -6], [20, 64, 0.85, 5], [72, 6, 0.9, 7], [84, 58, 1.0, -5], [4, 62, 0.7, 4],
+          [58, 70, 0.8, -7], [40, 4, 0.6, -3], [90, 26, 0.6, 6], [36, 82, 0.55, 3], [70, 84, 0.55, -4],
+        ];
+        const picks = projects.slice(0, spots.length);
+        return `<section class="band dark hl hl9"><div class="hl9-stage">
+  ${picks
+    .map((p, i) => {
+      const [x, y, s, r] = spots[i];
+      return `<a class="hl9-item" href="${href(p)}" style="--x:${x}%;--y:${y}%;--s:${s};--r:${r}deg;--z:${s};--f:${6 + (i % 4)}s"><span class="hl9-img"><img src="${a(p.cover)}" alt="${esc(p.title)}" loading="lazy" /></span><span class="hl9-name">${esc(p.title)}</span></a>`;
+    })
+    .join('')}
+  <div class="hl9-center"><h1 class="hl9-title">${title}</h1></div>
+</div></section>`;
+      })(),
+    },
+    {
+      name: 'Split type',
+      idea: 'After Vertical and Miko Miller: your name broken into three giant lines; the project picture sits in the middle and the letters invert where they cross it.',
+      html: `<section class="band dark hl hl10" data-auto="4200"><div class="wrap hl10-in">
+  <div class="hl10-pics">${slides
+    .map((p, i) => `<a class="hl10-pic${i === 0 ? ' is-on' : ''}" href="${href(p)}" tabindex="${i === 0 ? 0 : -1}"><img src="${img(p)}" alt="${esc(p.title)}" style="object-position:${p.heroFocus || '50% 50%'}" ${i ? 'loading="lazy"' : ''} /></a>`)
+    .join('')}</div>
+  <h1 class="hl10-type" aria-label="Fadi Pierre Saati — ${esc(t.heroTitle)}"><span>FADI</span><span class="hl10-in2">PIERRE</span><span>SAATI</span></h1>
+  <div class="hl10-side">
+    <p class="hl10-role">${esc(t.heroTitle)}<br /><span>${esc(t.heroSub)}</span></p>
+    <div class="hl10-caps">${slides
+      .map((p, i) => `<a class="hl10-cap${i === 0 ? ' is-on' : ''}" href="${href(p)}"><span class="hl10-n">${n2(i)} / ${n2(slides.length - 1)}</span><span class="hl10-name">${esc(p.title)}</span><span class="hl10-kind">${esc(kindLabel(l, p))} — ${view} →</span></a>`)
+      .join('')}</div>
+  </div>
+</div></section>`,
+    },
+    {
+      name: 'Word window',
+      idea: 'After Videsi: FADI and SAATI set huge with a rounded picture window between them that cycles the projects and widens when you hover it.',
+      html: `<section class="band dark hl hl11" data-auto="3800"><div class="wrap">
+  <div class="hl11-row" aria-hidden="true"><span class="hl11-word">FADI</span><a class="hl11-win" href="${href(slides[0])}" tabindex="-1">${slides
+    .map((p, i) => `<img class="hl11-img${i === 0 ? ' is-on' : ''}" src="${img(p)}" alt="" style="object-position:${p.heroFocus || '50% 50%'}" ${i ? 'loading="lazy"' : ''} data-href="${href(p)}" />`)
+    .join('')}</a><span class="hl11-word">SAATI</span></div>
+  <div class="hl11-foot">
+    <h1 class="hl11-title">${title}</h1>
+    <div class="hl11-caps">${slides
+      .map((p, i) => `<a class="hl11-cap${i === 0 ? ' is-on' : ''}" href="${href(p)}"><span class="hl11-n">${n2(i)}</span><span class="hl11-name">${esc(p.title)}</span><span class="hl11-kind">${esc(kindLabel(l, p))} — ${view} →</span></a>`)
+      .join('')}</div>
+  </div>
+</div></section>`,
+    },
+    {
+      name: 'Coverflow',
+      idea: 'After Titarvl and Leporello: the five projects as large cards in 3D, fanned in perspective and rotating to the centre; click a side card or the arrows to turn.',
+      html: `<section class="band dark hl hl12" data-auto="4000">
+  <div class="wrap"><h1 class="hl12-title">${title}</h1></div>
+  <div class="hl12-stage">${slides
+    .map((p, i) => `<a class="hl12-card" href="${href(p)}" data-i="${i}"><img src="${img(p)}" alt="${esc(p.title)}" style="object-position:${p.heroFocus || '50% 50%'}" ${i > 1 ? 'loading="lazy"' : ''} /></a>`)
+    .join('')}</div>
+  <div class="wrap hl12-foot">
+    <button type="button" class="arrow-btn hl12-prev" aria-label="${esc(t.prevSlideLbl)}">←</button>
+    <div class="hl12-caps">${slides
+      .map((p, i) => `<a class="hl12-cap${i === 0 ? ' is-on' : ''}" href="${href(p)}"><span class="hl12-name">${esc(p.title)}</span><span class="hl12-kind">${esc(kindLabel(l, p))} — ${view} →</span></a>`)
+      .join('')}</div>
+    <button type="button" class="arrow-btn hl12-next" aria-label="${esc(t.nextSlideLbl)}">→</button>
+  </div>
+</section>`,
+    },
   ];
 }
