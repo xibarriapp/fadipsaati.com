@@ -324,7 +324,7 @@ function homePage(l) {
       <h2 class="h3 ab-head" id="home-about-title" data-rv="title">${words(t.about)}</h2>
       <p class="ab-p" data-rv="up">${esc(D.about[l][0])}</p>
       <dl class="ab-stats" data-rv="stagger">${homeStats(l)}</dl>
-      <a class="ab-link" href="${url(l, R.about)}">${esc(t.about)} <span aria-hidden="true">→</span></a>
+      <a class="ab-link" data-rv="up" href="${url(l, R.about)}">${esc(t.about)} <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </div>
