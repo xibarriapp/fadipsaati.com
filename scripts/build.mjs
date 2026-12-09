@@ -7,6 +7,7 @@ import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { aboutLabOptions } from './about-lab.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
@@ -264,31 +265,32 @@ function homePage(l) {
   // Hero slider: the Projects listed in content/site.json → heroSlides (in that order).
   const slides = pick(D.heroSlides, 5);
   const N = slides.length;
-  const slideHtml = slides
-    .map(
-      (p, i) => `<div class="slide${i === 0 ? ' is-active' : ''}" role="group" aria-roledescription="${esc(u.slide)}" aria-label="${i + 1} / ${N}"${i === 0 ? '' : ' aria-hidden="true"'}>
-    <div class="slide-img"><img class="fill" src="${a(p.hero || p.cover)}" alt="${esc(p.title)}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="object-position: ${p.hero ? p.heroFocus || '50% 50%' : p.focus}" /></div>
-    <div class="slide-cap"><span class="slide-title">${esc(p.title)}</span><span class="slide-kind">${esc(kindLabel(l, p))}</span>
-      <a class="slide-cta" href="${url(l, R.project(p.slug))}"${i === 0 ? '' : ' tabindex="-1"'}>${esc(t.view)} <span aria-hidden="true">→</span></a></div>
-  </div>`,
-    )
-    .join('\n');
-  const bars = slides
+  // Hero: 3D coverflow of the heroSlides (design_system.md → Home hero). Title left on the grid.
+  const ARROW_L =
+    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>';
+  const ARROW_R =
+    '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>';
+  const cards = slides
+    .map((p, i) => {
+      const o = i > N / 2 ? i - N : i; // start position relative to the first card
+      return `<a class="cf-card" href="${url(l, R.project(p.slug))}" data-i="${i}" style="--o:${o};--a:${Math.abs(o)}" role="group" aria-roledescription="${esc(u.slide)}" aria-label="${i + 1} / ${N}: ${esc(p.title)}"${i === 0 ? '' : ' tabindex="-1" aria-hidden="true"'}${Math.abs(o) > 2 ? ' data-hidden' : ''}><img src="${a(p.hero || p.cover)}" alt="${esc(p.title)}" ${i === 0 ? 'fetchpriority="high"' : i === 1 || i === N - 1 ? '' : 'loading="lazy"'} decoding="async" style="object-position: ${p.hero ? p.heroFocus || '50% 50%' : p.focus}" /></a>`;
+    })
+    .join('\n    ');
+  const caps = slides
     .map(
       (p, i) =>
-        `<button class="bar" type="button" aria-label="${esc(p.title)}" aria-current="${i === 0}"><span class="bar-track"><span class="bar-fill${i === 0 ? ' run' : ''}"></span></span><span class="bar-label">0${i + 1}</span></button>`,
+        `<a class="cf-cap${i === 0 ? ' is-on' : ''}" href="${url(l, R.project(p.slug))}"${i === 0 ? '' : ' tabindex="-1" aria-hidden="true"'}><span class="cf-name">${esc(p.title)}</span><span class="cf-kind">${esc(kindLabel(l, p))} — ${esc(t.view)} <span aria-hidden="true">→</span></span></a>`,
     )
     .join('');
   const body = `<section class="band dark hero"><div class="wrap"><h1 class="hero-title reveal"><span class="h2 hero-l1">${esc(t.heroTitle)}</span><span class="hero-l2">${esc(t.heroSub)}</span></h1></div>
-<div class="slider" role="region" aria-roledescription="${esc(u.carousel)}" aria-label="${esc(t.selected)}">
-  <div class="slides">
-${slideHtml}
+<div class="cf" role="region" aria-roledescription="${esc(u.carousel)}" aria-label="${esc(t.selected)}" data-auto="4000">
+  <div class="cf-stage">
+    ${cards}
   </div>
-  <div class="slider-ui">
-    <div class="bars">${bars}</div>
-    <div class="arrows"><span class="counter"><span class="counter-n">01</span> / 0${N}</span>
-      <button class="arrow-btn" type="button" data-dir="-1" aria-label="${esc(t.prevSlideLbl)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
-      <button class="arrow-btn" type="button" data-dir="1" aria-label="${esc(t.nextSlideLbl)}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button></div>
+  <div class="wrap cf-foot">
+    <button class="cf-arrow" type="button" data-dir="-1" aria-label="${esc(t.prevSlideLbl)}">${ARROW_L}</button>
+    <div class="cf-caps" aria-live="polite">${caps}</div>
+    <button class="cf-arrow" type="button" data-dir="1" aria-label="${esc(t.nextSlideLbl)}">${ARROW_R}</button>
   </div>
 </div>
 </section>
@@ -507,4 +509,38 @@ function build() {
   console.log(`Built ${pages} pages in ${LOCALES.length} languages → dist/`);
 }
 
+// ---------- ABOUT LAB (lab/about-options branch only) ----------
+function aboutLab() {
+  const l = 'en';
+  const t = D.i18n[l];
+  const css = hashed('src/styles/about-lab.css', 'about-lab.css');
+  const js = hashed('src/scripts/about-lab.js', 'about-lab.js');
+  const opts = aboutLabOptions({ l, D, t, projects, url, a, esc, R, tagNames });
+  const home = homePage(l).replace(`<script>${LANG_SCRIPT}</script>`, '');
+  const re = /<section class="band light"><div class="wrap sec">\n<div class="about-row home-about">[\s\S]*?<\/section>/;
+  if (!re.test(home)) throw new Error('about lab: About band not found');
+  const nav = (i) =>
+    `<nav class="al-switch" aria-label="About options">${opts
+      .map((o, k) => `<a href="${a(`/about-lab/${k + 1}/`)}"${k === i ? ' aria-current="page"' : ''}>${k + 1} · ${esc(o.name)}</a>`)
+      .join('')}<a href="${a('/')}">Current</a></nav>`;
+  opts.forEach((o, i) => {
+    let html = home.replace(re, `<div id="about-option"></div>\n${nav(i)}\n${o.html}`);
+    html = html.replace('</head>', `<link rel="stylesheet" href="${css}" />\n<script src="${js}" defer></script>\n<meta name="robots" content="noindex" />\n</head>`);
+    html = html.replace(/<title>[^<]*<\/title>/, `<title>About option ${i + 1}: ${esc(o.name)} — Fadi Pierre Saati</title>`);
+    write(`about-lab/${i + 1}/index.html`, html);
+  });
+  const list = opts
+    .map((o, i) => `<li><a class="al-pick" href="${a(`/about-lab/${i + 1}/#about-option`)}"><span class="al-pick-n">0${i + 1}</span><span class="al-pick-name">${esc(o.name)}</span><span class="al-pick-idea">${esc(o.idea)}</span></a></li>`)
+    .join('');
+  let index = shell(l, '/', {
+    title: 'About section options — Fadi Pierre Saati',
+    description: 'Options for the Home About section.',
+    body: `<section class="band dark"><div class="wrap sec page-top"><h1 class="h1">About options</h1><p class="lead-p">Six directions for the About section on Home, from your references. Each opens on a full copy of Home, scrolled to the About section; the switcher above it jumps between options.</p><ol class="al-picks">${list}</ol></div></section>`,
+  });
+  index = index.replace('</head>', `<link rel="stylesheet" href="${css}" />\n<meta name="robots" content="noindex" />\n</head>`);
+  write('about-lab/index.html', index);
+  console.log(`About lab: ${opts.length} options → dist/about-lab/`);
+}
+
 build();
+aboutLab();

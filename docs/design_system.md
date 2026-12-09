@@ -40,9 +40,11 @@
   (Projects with count, About, Contact; hover = letter-by-letter **roll** into an accent copy plus an
   accent line drawn underneath; the current page keeps the line), right: language dropdown (globe + code, native names,
   check mark) and a round theme button (sun/moon).
-- **Home:** title "Senior Designer & Illustrator" + subtitle; full-bleed **hero slider** of the first
-  5 Projects (clip-path wipe, no zoom; progress bars, arrows, counter; autoplay 6 s, pauses on hover/focus);
-  About band (portrait, 4 stats, intro); Selected work (first 4 Projects, 2-column, 3:4 covers).
+- **Home:** title "Senior Designer & Illustrator" + subtitle, left on the grid; then the **hero coverflow**
+  (2026-12-09): the `heroSlides` as large 3D cards in perspective, the current one centred and flat, the
+  neighbours angled back. Turns every 4 s (pauses on hover/focus/hidden tab; off with reduced motion);
+  arrows (12px radius), click a side card, ←/→ keys or swipe. Caption under it: project name +
+  kind — View project. Then the About band and Selected work (`selectedWork`, 2-column, 3:4 covers).
 - **Project card:** cover 3:4 + title + subtitle. Hover: a hairline (1px, 0.5px on retina) accent **line draws itself around the
   frame** (clockwise from the top-left, 1.6 s, rewinds on leave) and an accent **underline** on the
   title. No image zoom. (Replaced the earlier glow, 2026-12-04.)
