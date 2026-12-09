@@ -151,41 +151,56 @@
       });
     });
     const io = new IntersectionObserver(
-      (es) =>
+      (es) => {
+        // Elements that come into view together play one after another, top to bottom (--seq).
+        // Children of one stagger container share a step; their own --i spaces them out.
+        let n = -1;
+        let group = null;
         es.forEach((e) => {
           if (!e.isIntersecting) return;
-          e.target.classList.add('in');
-          io.unobserve(e.target);
-        }),
+          const el = e.target;
+          const parent = el.parentElement && el.parentElement.dataset.rv === 'stagger' ? el.parentElement : el;
+          if (parent !== group || parent === el) n += 1;
+          group = parent;
+          const seq = n * 180;
+          el.style.setProperty('--seq', `${seq}ms`);
+          el.classList.add('in');
+          el.dispatchEvent(new CustomEvent('rv:in', { detail: { delay: seq + Number(getComputedStyle(el).getPropertyValue('--i') || 0) * 90 } }));
+          io.unobserve(el);
+        });
+      },
       { threshold: 0.12, rootMargin: '0px 0px -6% 0px' },
     );
     targets.forEach((el) => io.observe(el));
   } else rv.forEach((el) => el.classList.add('in'));
 
-  // ----- Home About: odometer numbers roll to their value when scrolled into view -----
+  // ----- Home About: odometer numbers roll to their value once their stat has appeared -----
   const ab = $('.ab');
   if (ab) {
     const rolls = $$('.ab-roll', ab);
-    // Each reel is as wide as its own final digit (a "1" is narrower than a "0").
-    rolls.forEach((r) => {
-      const probe = document.createElement('span');
-      probe.textContent = r.dataset.d;
-      probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap';
-      r.parentNode.appendChild(probe);
-      r.style.width = `${probe.getBoundingClientRect().width}px`;
-      probe.remove();
-    });
-    const run = () =>
-      rolls.forEach((r, i) => {
-        const reel = $('.ab-reel', r);
-        reel.style.transitionDelay = reduceMotion ? '0s' : `${i * 120}ms`;
-        reel.style.transform = `translateY(-${Number(r.dataset.d)}em)`;
+    // Each reel is as wide as its own final digit (a "1" is narrower than a "0"). Measured in em
+    // once the web font is ready, so it stays right when the font loads late or the window resizes.
+    const size = () =>
+      rolls.forEach((r) => {
+        const probe = document.createElement('span');
+        probe.textContent = r.dataset.d;
+        probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap';
+        r.parentNode.appendChild(probe);
+        const fs = parseFloat(getComputedStyle(r).fontSize) || 16;
+        r.style.width = `${(probe.getBoundingClientRect().width / fs + 0.02).toFixed(3)}em`;
+        probe.remove();
       });
-    if (!('IntersectionObserver' in window) || reduceMotion) run();
-    else {
-      const io = new IntersectionObserver((es) => es.some((e) => e.isIntersecting) && (run(), io.disconnect()), { threshold: 0.3 });
-      io.observe($('.ab-stats', ab));
-    }
+    size();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(size);
+    const roll = (stat, delay) =>
+      $$('.ab-reel', stat).forEach((reel, k) => {
+        reel.style.transitionDelay = reduceMotion ? '0s' : `${delay + 350 + k * 120}ms`;
+        reel.style.transform = `translateY(-${Number(reel.parentNode.dataset.d)}em)`;
+      });
+    const stats = $$('.ab-stat', ab);
+    if (document.documentElement.classList.contains('motion') && 'IntersectionObserver' in window)
+      stats.forEach((st) => st.addEventListener('rv:in', (e) => roll(st, e.detail.delay), { once: true }));
+    else stats.forEach((st) => roll(st, 0));
   }
 
   // ----- Tag filter on the Projects page -----
