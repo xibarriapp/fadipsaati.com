@@ -47,8 +47,9 @@
   (2026-12-09): the `heroSlides` as large 3D cards in perspective, the current one centred and flat, the
   neighbours angled back. Turns every 4 s (pauses on hover/focus/hidden tab; off with reduced motion);
   arrows (12px radius), click a side card, ←/→ keys or swipe. Caption under it: project name +
-  kind — View project. Then the **About band** (2026-12-09): portrait in an orange duotone that turns to full colour on
-  hover; About title, intro, four numbers as **odometer reels** that roll up when scrolled into view
+  kind — View project. Then the **About band** (2026-12-09): portrait in full colour; About title, intro,
+  four numbers as **odometer reels** that roll up right after each number has appeared (reel widths in em,
+  measured once the font is ready)
   (screen readers get the plain value); About link. Then Selected
   work (`selectedWork`, 2-column, 3:4 covers).
 - **Project card:** cover 3:4 + title + subtitle. Hover: a hairline (1px, 0.5px on retina) accent **line draws itself around the
@@ -77,6 +78,9 @@ Only active when `html.motion` is set (JS on and no reduced motion), so nothing 
 | `wipe` | a curtain in the page colour slides off; image settles from 112% | portraits, Project images |
 | `frame` | unfolds from a thin horizontal strip | CTA box, embeds |
 | `stagger` | each child comes in as it scrolls in, delayed by its position in its row | card grids, stats, summary |
+
+Elements that come into view at the same moment play **in sequence**, top to bottom, 180 ms apart
+(`--seq`); children of one `stagger` share a step.
 
 ## Theme
 
