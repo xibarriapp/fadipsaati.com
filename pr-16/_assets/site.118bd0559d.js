@@ -53,6 +53,20 @@
     );
   }
 
+  // ----- Back to projects: return to where the Visitor was (scroll, filter) when they came from this site -----
+  $$('[data-back]').forEach((a) =>
+    a.addEventListener('click', (e) => {
+      try {
+        if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
+          e.preventDefault();
+          history.back();
+        }
+      } catch (err) {
+        /* fall back to the link */
+      }
+    }),
+  );
+
   // ----- Hero slider -----
   const slider = $('.slider');
   if (slider) {
