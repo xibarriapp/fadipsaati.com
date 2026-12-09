@@ -348,3 +348,12 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .card:hover .card-img::after,.card:focus-visible .card-img::after{--trace:360deg}
 @media (prefers-reduced-motion:reduce){.card .card-img::after{transition:none}}
 @media (min-resolution:2dppx){.card .card-img::after{padding:.5px}}
+/* Back to projects button (Project pages, top and after the last Block). */
+.back-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-bottom:48px}
+.back-row .crumbs{margin:0}
+.back-btn{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:12px;color:var(--fg);text-decoration:none;font-size:15px;transition:border-color .3s,color .3s,background .3s}
+.back-btn:hover,.back-btn:focus-visible{border-color:var(--accent);color:var(--accent)}
+.back-arrow{display:inline-block;transition:transform .4s cubic-bezier(.65,0,.35,1)}
+.back-btn:hover .back-arrow,.back-btn:focus-visible .back-arrow{transform:translateX(-4px)}
+.back-end{display:flex;justify-content:center;margin:72px 0 8px}
+@media (prefers-reduced-motion:reduce){.back-arrow{transition:none}}

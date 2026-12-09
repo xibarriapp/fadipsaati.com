@@ -371,7 +371,8 @@ function projectPage(l, p, idx) {
     : '';
   const more = [1, 2, 3].map((k) => projects[(idx + k) % projects.length]);
   const body = `<section class="band dark"><div class="wrap sec page-top">
-${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.work, href: url(l, R.projects) }, { label: p.title }])}
+<div class="back-row"><a class="back-btn" href="${url(l, R.projects)}" data-back><span class="back-arrow" aria-hidden="true">←</span> ${esc(t.back)}</a>
+${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.work, href: url(l, R.projects) }, { label: p.title }])}</div>
 ${p.kind === 'case' ? `<p class="small eyebrow-s">${esc(t.caseStudy)}</p>` : ''}
 <h1 class="h2 reveal">${esc(p.title)}</h1>
 <p class="flow-sub">${esc(tr(l, p.sub))}</p>
@@ -379,6 +380,7 @@ ${summary}
 <div class="flow">
 ${p.blocks.map((b) => blockHtml(l, b, p)).join('\n')}
 </div>
+<div class="back-end"><a class="back-btn" href="${url(l, R.projects)}" data-back><span class="back-arrow" aria-hidden="true">←</span> ${esc(t.back)}</a></div>
 <div class="more-head"><h2 class="h3">${esc(t.moreProjects)}</h2></div>
 <div class="grid3">${more.map((m) => card(l, m, '', 'card')).join('')}</div>
 </div></section>`;
