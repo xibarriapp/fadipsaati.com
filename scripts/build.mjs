@@ -216,10 +216,11 @@ const words = (text) =>
 const THEME_SCRIPT =
   "try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')";
 /**
- * English home only: sends the Visitor to their language. A choice made with the switcher
- * (cookie `lang`) wins; otherwise the browser language, if it is one of ours.
+ * Every English page: sends the Visitor to the same page in their language. A choice made
+ * with the switcher (cookie `lang`) wins; otherwise the first browser language we support.
+ * Reads the path at runtime, so it is one script (one CSP hash) for all pages.
  */
-const LANG_SCRIPT = `try{var L=${JSON.stringify(LOCALES)},m=document.cookie.match(/(?:^|; )lang=([a-z]{2})/),c=m&&m[1],n=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()}).filter(function(x){return L.indexOf(x)>=0})[0],t=c&&L.indexOf(c)>=0?c:n;if(t&&t!=='en')location.replace(${JSON.stringify(BASE)}+'/'+t+'/')}catch(e){}`;
+const LANG_SCRIPT = `try{var L=${JSON.stringify(LOCALES)},B=${JSON.stringify(BASE)},m=document.cookie.match(/(?:^|; )lang=([a-z]{2})/),c=m&&m[1],n=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()}).filter(function(x){return L.indexOf(x)>=0})[0],t=c&&L.indexOf(c)>=0?c:n,p=location.pathname;if(t&&t!=='en'&&p.indexOf(B)===0)location.replace(B+'/'+t+(p.slice(B.length)||'/')+location.search+location.hash)}catch(e){}`;
 const sha = (s) => `'sha256-${createHash('sha256').update(s).digest('base64')}'`;
 /** Delivered as a <meta> tag: GitHub Pages cannot set response headers. */
 const CSP = [
@@ -238,7 +239,7 @@ const CSP = [
 let CSS_URL = '';
 let JS_URL = '';
 
-function shell(l, path, { title, description, body, image }) {
+function shell(l, path, { title, description, body, image, notFound = false }) {
   const alternates = LOCALES.map(
     (code) => `<link rel="alternate" hreflang="${HTML_LANG[code]}" href="${SITE}${route(code, path)}" />`,
   ).join('\n');
@@ -265,7 +266,7 @@ ${alternates}
 <link rel="icon" type="image/png" href="${a('/favicon.png')}" />
 <link rel="apple-touch-icon" href="${a('/apple-touch-icon.png')}" />
 <link rel="preload" href="${a('/fonts/metropolis-400.woff?v=2')}" as="font" type="font/woff" crossorigin />
-<script>${THEME_SCRIPT}</script>${l === 'en' && path === R.home ? `\n<script>${LANG_SCRIPT}</script>` : ''}
+<script>${THEME_SCRIPT}</script>${l === 'en' && !notFound ? `\n<script>${LANG_SCRIPT}</script>` : ''}
 <link rel="stylesheet" href="${CSS_URL}" />
 <script src="${JS_URL}" defer></script>
 </head>
@@ -465,7 +466,7 @@ function notFoundPage(l) {
 <h1 class="h1">404</h1><p class="lead-p">${esc(u.notFound)}</p>
 <a class="btn" href="${url(l, R.home)}">${esc(t.home)} <span aria-hidden="true">→</span></a>
 </div></section>`;
-  return shell(l, '/', { title: `404 — Fadi Pierre Saati`, description: u.notFound, body });
+  return shell(l, '/', { title: `404 — Fadi Pierre Saati`, description: u.notFound, body, notFound: true });
 }
 
 // ---------- old URLs ----------

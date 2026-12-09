@@ -43,7 +43,8 @@ labels were merged or removed at the Author's request.) Tag names are not transl
 - Locales: **English (default), Castellano, Català, Français, Português (Brasil), Italiano**
   (`en`, `es`, `ca`, `fr`, `pt`, `it`). The switcher lists them in that order, with native names.
 - English at the root (`/projects/makfero/`); others prefixed (`/fr/projects/makfero/`). Slugs are NOT translated.
-- On `/`, a tiny script sends the Visitor to their browser language if it is one of ours.
+- On every English page, a tiny script sends the Visitor to the same page in their browser language
+  if it is one of ours (e.g. `/projects/makfero/` → `/es/projects/makfero/`).
   A choice made with the language switcher is stored in a functional cookie `lang` and wins over the browser.
 - Translations are written by Claude and reviewed by the Author before publishing.
 - **Text inside images is never translated.**
