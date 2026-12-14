@@ -219,7 +219,7 @@ const CSP = [
   "font-src 'self'",
   "connect-src 'self'",
   // Embedded prototypes and videos inside Project pages.
-  'frame-src https://embed.figma.com https://www.figma.com https://player.vimeo.com',
+  'frame-src https://embed.figma.com https://www.figma.com https://player.vimeo.com https://www.instagram.com',
   "form-action 'self' mailto:",
   "base-uri 'self'",
   "object-src 'none'",
@@ -360,6 +360,14 @@ function blockHtml(l, b, p) {
         .map(
           (g) =>
             `<figure class="shot"><img class="nat" src="${a(g.src)}" alt="${esc(g.alt || p.title)}" loading="lazy" decoding="async" /></figure>`,
+        )
+        .join('')}</div>`;
+    case 'instagram':
+      // Instagram's official post embeds (carousels swipe, reels play). Height comes from the embed (site.js).
+      return `<div class="ig-grid">${b.posts
+        .map(
+          (code, i) =>
+            `<div class="ig-post"><iframe src="https://www.instagram.com/p/${esc(code)}/embed/" title="${esc(`@${b.account} — Instagram post ${i + 1}`)}" loading="lazy" scrolling="no" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" sandbox="allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox"></iframe></div>`,
         )
         .join('')}</div>`;
     case 'head':

@@ -686,45 +686,18 @@
      "alt": "Xibarri — social media posts"
     },
     {
-     "kind": "grid",
-     "ratio": "4/5",
-     "items": [
-      {
-       "src": "/img/social-media/xibarrii-01.webp",
-       "alt": "Xibarri — Instagram post 1"
-      },
-      {
-       "src": "/img/social-media/xibarrii-02.webp",
-       "alt": "Xibarri — Instagram post 2"
-      },
-      {
-       "src": "/img/social-media/xibarrii-03.webp",
-       "alt": "Xibarri — Instagram post 3"
-      },
-      {
-       "src": "/img/social-media/xibarrii-04.webp",
-       "alt": "Xibarri — Instagram post 4"
-      },
-      {
-       "src": "/img/social-media/xibarrii-05.webp",
-       "alt": "Xibarri — Instagram post 5"
-      },
-      {
-       "src": "/img/social-media/xibarrii-06.webp",
-       "alt": "Xibarri — Instagram post 6"
-      },
-      {
-       "src": "/img/social-media/xibarrii-07.webp",
-       "alt": "Xibarri — Instagram post 7"
-      },
-      {
-       "src": "/img/social-media/xibarrii-08.webp",
-       "alt": "Xibarri — Instagram post 8"
-      },
-      {
-       "src": "/img/social-media/xibarrii-09.webp",
-       "alt": "Xibarri — Instagram post 9"
-      }
+     "kind": "instagram",
+     "account": "xibarrii",
+     "posts": [
+      "DgxzY8cCUlX",
+      "DgVrQZOiORg",
+      "DgKe01ejSyN",
+      "DgIw5MZiNCI",
+      "Df745BEEgau",
+      "DfktvBhiXVb",
+      "DfF0MVeih5D",
+      "DeUr7GDjI0Q",
+      "DeIF7D3iLo1"
      ]
     },
     {
@@ -738,45 +711,18 @@
      "note": "@learnwithoqtima"
     },
     {
-     "kind": "grid",
-     "ratio": "4/5",
-     "items": [
-      {
-       "src": "/img/social-media/learnwithoqtima-01.webp",
-       "alt": "OQtima — Instagram post 1"
-      },
-      {
-       "src": "/img/social-media/learnwithoqtima-02.webp",
-       "alt": "OQtima — Instagram post 2"
-      },
-      {
-       "src": "/img/social-media/learnwithoqtima-03.webp",
-       "alt": "OQtima — Instagram post 3"
-      },
-      {
-       "src": "/img/social-media/learnwithoqtima-04.webp",
-       "alt": "OQtima — Instagram post 4"
-      },
-      {
-       "src": "/img/social-media/learnwithoqtima-05.webp",
-       "alt": "OQtima — Instagram post 5"
-      },
-      {
-       "src": "/img/social-media/learnwithoqtima-06.webp",
-       "alt": "OQtima — Instagram post 6"
-      },
-      {
-       "src": "/img/social-media/learnwithoqtima-07.webp",
-       "alt": "OQtima — Instagram post 7"
-      },
-      {
-       "src": "/img/social-media/learnwithoqtima-08.webp",
-       "alt": "OQtima — Instagram post 8"
-      },
-      {
-       "src": "/img/social-media/learnwithoqtima-09.webp",
-       "alt": "OQtima — Instagram post 9"
-      }
+     "kind": "instagram",
+     "account": "learnwithoqtima",
+     "posts": [
+      "DfCD59_DmfW",
+      "De86Tw7Dugz",
+      "De1V-3yDkRT",
+      "DewIMjODr0t",
+      "Deq9N0UCHCI",
+      "Degv1RiDlf5",
+      "Debe9lnDkSB",
+      "DeRMU5ujvOt",
+      "DeMAxHgDgkN"
      ]
     },
     {
@@ -794,8 +740,8 @@
      "alt": "La Unión Femenina Manises — social media posts"
     }
    ],
-   "imgTotal": 25,
-   "imgShown": 25
+   "imgTotal": 7,
+   "imgShown": 7
   },
   {
    "slug": "oquro-mascot-design",
