@@ -31,7 +31,8 @@ Decisions about *what* the Portfolio contains and how it is organised. Terms: se
   embeds by shortcode: carousels and reels work as on Instagram).
 - **Social Media** (`social-media`, added 2026-12-14, not from the old site): Cafler, Cukies World and
   La Unión Femenina Manises from Fadi's Behance "Social Media Portfolio" (images + 3 Cafler videos), and
-  the 9 latest posts of Instagram @xibarrii and @learnwithoqtima as official embeds (list taken 2026-12-14;
+  Instagram posts as official embeds: the 9 latest of @xibarrii and 6 of @learnwithoqtima (no reels, which
+  Fadi didn't make, and not the Diversification post) (list taken 2026-12-14;
   update the shortcodes in `site.json` by hand).
 
 ## Tags
