@@ -3,7 +3,7 @@
 // Env: SITE_BASE (path the site is served under, e.g. "/fadipsaati.com/pr-2"; default ""),
 //      SITE_ORIGIN (default https://fadipsaati.com), SITE_NOINDEX=1 for Previews.
 // See docs/architecture.md#build.
-import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
@@ -27,6 +27,7 @@ const EMAIL = 'fadi.saati.94@gmail.com';
 const PHONE = '+34 604 106 354';
 const PHONE_HREF = 'tel:+34604106354';
 const LINKEDIN = 'https://www.linkedin.com/in/fadisaati';
+const BEHANCE = 'https://www.behance.net/fadipsaati';
 const YEAR = new Date().getUTCFullYear();
 
 const esc = (s) =>
@@ -227,12 +228,48 @@ const CSP = [
 let CSS_URL = '';
 let JS_URL = '';
 
-function shell(l, path, { title, description, body, image, notFound = false }) {
+const OG_LOCALE = { en: 'en_GB', es: 'es_ES', ca: 'ca_ES', fr: 'fr_FR', pt: 'pt_BR', it: 'it_IT' };
+
+/** Structured data (schema.org JSON-LD) Google reads: who Fadi is, the site, and each Project. */
+const PERSON_ID = `${SITE}/#person`;
+function jsonLd(l, extra = []) {
+  const t = D.i18n[l];
+  const graph = [
+    {
+      '@type': 'Person',
+      '@id': PERSON_ID,
+      name: 'Fadi Pierre Saati',
+      url: `${SITE}/`,
+      image: `${SITE}${D.portrait}`,
+      jobTitle: t.heroTitle,
+      description: t.seo.aboutDesc,
+      email: `mailto:${EMAIL}`,
+      address: { '@type': 'PostalAddress', addressLocality: 'Barcelona', addressCountry: 'ES' },
+      sameAs: [LINKEDIN, BEHANCE],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE}/#website`,
+      name: 'Fadi Pierre Saati',
+      url: `${SITE}/`,
+      inLanguage: HTML_LANG[l],
+      publisher: { '@id': PERSON_ID },
+    },
+    ...extra,
+  ];
+  // "<" escaped so text can never close the script element.
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>`;
+}
+
+function shell(l, path, { title, description, body, image, notFound = false, ld = [] }) {
   const alternates = LOCALES.map(
     (code) => `<link rel="alternate" hreflang="${HTML_LANG[code]}" href="${SITE}${route(code, path)}" />`,
   ).join('\n');
   const canonical = `${SITE}${route(l, path)}`;
-  const ogImage = `${SITE}${image || D.portrait}`;
+  // Share image: a 1200x630 JPG from public/og/ (made by scripts/og-images.py).
+  const og = image || '/og/site.jpg';
+  if (!existsSync(join(ROOT, 'public', og))) throw new Error(`Missing share image public${og}: run python3 scripts/og-images.py`);
+  const ogImage = `${SITE}${og}`;
   return `<!doctype html>
 <html lang="${HTML_LANG[l]}">
 <head>
@@ -247,8 +284,14 @@ ${alternates}
 <meta property="og:title" content="${esc(title)}" />
 <meta property="og:description" content="${esc(description)}" />
 <meta property="og:url" content="${canonical}" />
+<meta property="og:site_name" content="Fadi Pierre Saati" />
+<meta property="og:locale" content="${OG_LOCALE[l]}" />
 <meta property="og:image" content="${ogImage}" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/jpeg" />
 <meta name="twitter:card" content="summary_large_image" />
+${notFound ? '' : jsonLd(l, ld)}
 <meta name="theme-color" content="#121110" />
 <meta http-equiv="Content-Security-Policy" content="${CSP}" />${NOINDEX ? '\n<meta name="robots" content="noindex" />' : ''}
 <link rel="icon" type="image/png" href="${a('/favicon.png')}" />
@@ -326,8 +369,8 @@ function homePage(l) {
 <div class="center" data-rv="up"><a class="textlink" href="${url(l, R.projects)}"><span class="u">${esc(t.all)} (${projects.length})</span> <span aria-hidden="true">→</span></a></div>
 </div></section>`;
   return shell(l, R.home, {
-    title: `Fadi Pierre Saati — ${t.heroTitle}`,
-    description: t.intro,
+    title: t.seo.homeTitle,
+    description: t.seo.homeDesc,
     body,
   });
 }
@@ -347,7 +390,7 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.work }])}
 <div class="tagbar" data-rv="up" role="group" aria-label="${esc(u.filter)}">${tags}</div>
 <div class="grid2 project-grid" data-rv="stagger">${projects.map((p) => card(l, p, p.tags.join(' · '))).join('')}</div>
 </div></section>`;
-  return shell(l, R.projects, { title: `${t.work} — Fadi Pierre Saati`, description: t.workLede, body });
+  return shell(l, R.projects, { title: `${t.seo.workTitle} — Fadi Pierre Saati`, description: t.seo.workDesc, body });
 }
 
 function blockHtml(l, b, p) {
@@ -423,10 +466,32 @@ ${p.blocks.map((b) => blockHtml(l, b, p)).join('\n')}
 <div class="grid3" data-rv="stagger">${more.map((m) => card(l, m, '', 'card')).join('')}</div>
 </div></section>`;
   return shell(l, R.project(p.slug), {
-    title: `${p.title} — Fadi Pierre Saati`,
-    description: `${p.title}: ${tr(l, p.sub)}. ${sm ? tr(l, sm.context) : t.intro}`.slice(0, 300),
+    title: `${p.title} — ${tr(l, p.sub)} — Fadi Pierre Saati`,
+    description: tr(l, p.seo),
+    ld: [
+      {
+        '@type': 'CreativeWork',
+        name: p.title,
+        headline: `${p.title} — ${tr(l, p.sub)}`,
+        description: tr(l, p.seo),
+        url: `${SITE}${route(l, R.project(p.slug))}`,
+        image: `${SITE}${p.cover}`,
+        keywords: p.tags.join(', '),
+        inLanguage: HTML_LANG[l],
+        author: { '@id': PERSON_ID },
+        creator: { '@id': PERSON_ID },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: t.home, item: `${SITE}${route(l, R.home)}` },
+          { '@type': 'ListItem', position: 2, name: t.work, item: `${SITE}${route(l, R.projects)}` },
+          { '@type': 'ListItem', position: 3, name: p.title },
+        ],
+      },
+    ],
     body,
-    image: p.cover,
+    image: `/og/${p.slug}.jpg`,
   });
 }
 
@@ -471,7 +536,7 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
 </div>
 ${experience(l)}
 </div></section>`;
-  return shell(l, R.about, { title: `${t.about} — Fadi Pierre Saati`, description: D.about[l][0], body });
+  return shell(l, R.about, { title: `${t.about} — Fadi Pierre Saati`, description: t.seo.aboutDesc, body, image: '/og/about.jpg' });
 }
 
 function contactPage(l) {
@@ -494,7 +559,7 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.contact }])}
     <div><dt>LinkedIn</dt><dd><a href="${LINKEDIN}" rel="noopener">linkedin.com/in/fadisaati</a></dd></div>
   </dl>
 </div></div></section>`;
-  return shell(l, R.contact, { title: `${t.contact} — Fadi Pierre Saati`, description: t.ctaLede, body });
+  return shell(l, R.contact, { title: `${t.contact} — Fadi Pierre Saati`, description: t.seo.contactDesc, body });
 }
 
 function notFoundPage(l) {
