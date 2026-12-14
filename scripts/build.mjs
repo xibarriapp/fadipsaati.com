@@ -175,18 +175,6 @@ function card(l, p, sub, cls = 'card') {
   return `<a class="${cls}" href="${url(l, R.project(p.slug))}" data-tags="${esc(JSON.stringify(p.tags))}"><span class="ph card-img"><img class="fill" src="${a(p.cover)}" alt="${esc(p.title)}" loading="lazy" decoding="async" /></span><span class="card-meta"><span class="card-title">${esc(p.title)}</span>${sub ? `<span class="card-sub">${esc(sub)}</span>` : ''}</span></a>`;
 }
 
-const stats = (l) => {
-  const t = D.i18n[l];
-  return [
-    [t.yearsExp, '8+'],
-    [t.projectsShown, String(projects.length)],
-    [t.brands, String(D.clients.length)],
-    [t.langsSpoken, '6+'],
-  ]
-    .map(([a, n]) => `<div class="stat"><span class="small">${esc(a)}</span><span class="stat-n">${n}</span></div>`)
-    .join('');
-};
-
 /** Home About numbers as odometer reels (they roll up when scrolled into view; see site.js). */
 function homeStats(l) {
   const t = D.i18n[l];
@@ -427,11 +415,15 @@ function aboutPage(l) {
   const body = `<section class="band dark"><div class="wrap sec page-top">
 ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
 <div class="head-row"><h1 class="h1" data-rv="title">${words(t.about)}</h1><p class="small head-side" data-rv="up">${esc(t.intro)}</p></div>
-<div class="about-row">
-  <div class="ph portrait" data-rv="wipe"><img class="fill" src="${a(D.portrait)}" alt="Fadi Pierre Saati" decoding="async" /></div>
-  <div class="stats about-stats" data-rv="stagger">${stats(l)}</div>
+<div class="ab ab-page">
+  <div class="ab-top">
+    <div class="ab-photo" data-rv="wipe"><img src="${a(D.portrait)}" alt="Fadi Pierre Saati" decoding="async" /></div>
+    <div class="ab-text">
+      ${D.about[l].map((x) => `<p class="ab-p" data-rv="up">${esc(x)}</p>`).join('\n      ')}
+      <dl class="ab-stats" data-rv="stagger">${homeStats(l)}</dl>
+    </div>
+  </div>
 </div>
-<div class="about-copy">${D.about[l].map((x) => `<p class="lead-p" data-rv="up">${esc(x)}</p>`).join('')}</div>
 </div></section>`;
   return shell(l, R.about, { title: `${t.about} — Fadi Pierre Saati`, description: D.about[l][0], body });
 }
