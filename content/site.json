@@ -1494,7 +1494,8 @@
    "homeLbl": "Back to home",
    "langsSpoken": "Languages I speak",
    "home": "Home",
-   "experience": "Experience"
+   "experience": "Experience",
+   "present": "Present"
   },
   "fr": {
    "work": "Projets",
@@ -1550,7 +1551,8 @@
    "homeLbl": "Retour à l’accueil",
    "langsSpoken": "Langues que je parle",
    "home": "Accueil",
-   "experience": "Expérience"
+   "experience": "Expérience",
+   "present": "Aujourd’hui"
   },
   "es": {
    "work": "Proyectos",
@@ -1606,7 +1608,8 @@
    "homeLbl": "Volver al inicio",
    "langsSpoken": "Idiomas que hablo",
    "home": "Inicio",
-   "experience": "Experiencia"
+   "experience": "Experiencia",
+   "present": "Actualidad"
   },
   "ca": {
    "work": "Projectes",
@@ -1662,7 +1665,8 @@
    "homeLbl": "Tornar a l’inici",
    "langsSpoken": "Idiomes que parlo",
    "home": "Inici",
-   "experience": "Experiència"
+   "experience": "Experiència",
+   "present": "Actualitat"
   },
   "pt": {
    "work": "Projetos",
@@ -1718,7 +1722,8 @@
    "homeLbl": "Voltar ao início",
    "langsSpoken": "Idiomas que falo",
    "home": "Início",
-   "experience": "Experiência"
+   "experience": "Experiência",
+   "present": "Atual"
   },
   "it": {
    "work": "Progetti",
@@ -1774,7 +1779,8 @@
    "homeLbl": "Torna alla home",
    "langsSpoken": "Lingue che parlo",
    "home": "Home",
-   "experience": "Esperienza"
+   "experience": "Esperienza",
+   "present": "Oggi"
   }
  },
  "about": {
@@ -2119,7 +2125,7 @@
   {
    "company": "exwalt",
    "start": "2022-04",
-   "end": "2026-12",
+   "end": null,
    "type": {
     "en": "Freelance",
     "es": "Freelance",

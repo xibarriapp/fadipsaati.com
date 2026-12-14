@@ -421,7 +421,7 @@ function experience(l) {
   const items = D.experience
     .map(
       (x) => `<li class="xp-item">
-    <p class="xp-when"><time datetime="${x.start}">${esc(when(x.start))}</time> – <time datetime="${x.end}">${esc(when(x.end))}</time><span>${esc(x.type[l])} · ${esc(x.mode[l])}</span></p>
+    <p class="xp-when"><time datetime="${x.start}">${esc(when(x.start))}</time> – ${x.end ? `<time datetime="${x.end}">${esc(when(x.end))}</time>` : esc(t.present)}<span>${esc(x.type[l])} · ${esc(x.mode[l])}</span></p>
     <div class="xp-head"><h3 class="xp-role">${esc(x.role[l])}</h3><p class="xp-co">${esc(x.company)}</p></div>
     <ul class="xp-points">${x.points[l].map((pt) => `<li>${esc(pt)}</li>`).join('')}</ul>
   </li>`,

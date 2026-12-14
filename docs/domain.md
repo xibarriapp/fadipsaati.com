@@ -52,7 +52,7 @@ labels were merged or removed at the Author's request.) Tag names are not transl
 ## Experience
 
 - The About page lists **Experience**: the 4 most recent roles from Fadi's LinkedIn (copied 2026-12-14),
-  in `content/site.json` → `experience` (company, start/end `YYYY-MM`, type, mode, role and bullet points per
+  in `content/site.json` → `experience` (company, start/end `YYYY-MM`, end `null` = current role shown as “Present”, type, mode, role and bullet points per
   language). Dates are formatted per language by the build. Update it by hand when LinkedIn changes.
 
 ## Contact
