@@ -49,6 +49,12 @@ labels were merged or removed at the Author's request.) Tag names are not transl
 - Translations are written by Claude and reviewed by the Author before publishing.
 - **Text inside images is never translated.**
 
+## Experience
+
+- The About page lists **Experience**: the 4 most recent roles from Fadi's LinkedIn (copied 2026-12-14),
+  in `content/site.json` → `experience` (company, start/end `YYYY-MM`, type, mode, role and bullet points per
+  language). Dates are formatted per language by the build. Update it by hand when LinkedIn changes.
+
 ## Contact
 
 - Same as the old site: a **contact form** (Name, Email, Message) plus email, phone and LinkedIn.

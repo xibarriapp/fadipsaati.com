@@ -53,7 +53,8 @@
   (screen readers get the plain value); About link. Then Selected
   work (`selectedWork`, 2-column, 3:4 covers).
 - **About page** (2026-12-14): page title + intro line, then the same **About band** as Home (portrait left;
-  both About paragraphs and the odometer numbers right), without the About link; the Contact box follows.
+  both About paragraphs and the odometer numbers right), without the About link. Then **Experience**: one row per role (dates + type · mode | role + company in
+  accent | bullet points with accent dashes), one column under 900px. Then the Contact box.
 - **Project card:** cover 3:4 + title + subtitle. Hover: a hairline (1px, 0.5px on retina) accent **line draws itself around the
   frame** (clockwise from the top-left, 1.6 s, rewinds on leave) and an accent **underline** on the
   title. No image zoom. (Replaced the earlier glow, 2026-12-04.)

@@ -410,6 +410,31 @@ ${p.blocks.map((b) => blockHtml(l, b, p)).join('\n')}
   });
 }
 
+/** About page: work experience (content/site.json "experience", copied from LinkedIn). */
+function experience(l) {
+  const t = D.i18n[l];
+  const fmt = new Intl.DateTimeFormat(HTML_LANG[l], { month: 'short', year: 'numeric' });
+  const when = (ym) => {
+    const [y, m] = ym.split('-').map(Number);
+    return fmt.format(new Date(Date.UTC(y, m - 1, 15)));
+  };
+  const items = D.experience
+    .map(
+      (x) => `<li class="xp-item">
+    <p class="xp-when"><time datetime="${x.start}">${esc(when(x.start))}</time> – <time datetime="${x.end}">${esc(when(x.end))}</time><span>${esc(x.type[l])} · ${esc(x.mode[l])}</span></p>
+    <div class="xp-head"><h3 class="xp-role">${esc(x.role[l])}</h3><p class="xp-co">${esc(x.company)}</p></div>
+    <ul class="xp-points">${x.points[l].map((pt) => `<li>${esc(pt)}</li>`).join('')}</ul>
+  </li>`,
+    )
+    .join('\n  ');
+  return `<section class="xp" aria-labelledby="xp-title">
+<h2 class="h3 xp-title" id="xp-title" data-rv="title">${words(t.experience)}</h2>
+<ol class="xp-list" data-rv="stagger">
+  ${items}
+</ol>
+</section>`;
+}
+
 function aboutPage(l) {
   const t = D.i18n[l];
   const body = `<section class="band dark"><div class="wrap sec page-top">
@@ -424,6 +449,7 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
     </div>
   </div>
 </div>
+${experience(l)}
 </div></section>`;
   return shell(l, R.about, { title: `${t.about} — Fadi Pierre Saati`, description: D.about[l][0], body });
 }
