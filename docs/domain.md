@@ -37,7 +37,8 @@ Decisions about *what* the Portfolio contains and how it is organised. Terms: se
 
 ## Tags
 
-Fixed set: **UX/UI Design, Illustration, Graphic Design, Branding, Social Media** (Social Media added 2026-12-14). (The old site's other
+Fixed set: **UX/UI Design, Illustration, Graphic Design, Branding.** (Social Media was a Tag for one day;
+2026-12-15 the Social Media project moved to Graphic Design + Illustration.) (The old site's other
 labels were merged or removed at the Author's request.) Tag names are not translated.
 
 ## URLs
