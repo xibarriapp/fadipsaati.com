@@ -381,6 +381,20 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .ab-p + .ab-p{margin-top:1em}
 /* About page: the same band as Home About, under the page title */
 .ab-page{padding:0}
+/* About page: Experience list (2026-12-14) */
+.xp{margin-top:clamp(72px,9vw,128px)}
+.xp-title{margin:0 0 clamp(24px,3vw,40px)}
+.xp-list{list-style:none;margin:0;padding:0}
+.xp-item{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:16px clamp(24px,4vw,56px);padding:28px 0;border-top:1px solid var(--line)}
+.xp-item:last-child{border-bottom:1px solid var(--line)}
+.xp-when{margin:0;font-size:14px;line-height:1.5;color:var(--fg)}
+.xp-when span{display:block;color:var(--muted)}
+.xp-role{margin:0;font-size:clamp(20px,1.8vw,26px);font-weight:400;line-height:1.2;letter-spacing:-.01em}
+.xp-co{margin:6px 0 0;color:var(--accent)}
+.xp-points{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.55;color:var(--muted)}
+.xp-points li{position:relative;padding-left:18px}
+.xp-points li::before{content:'–';position:absolute;left:0;top:0;color:var(--accent)}
+@media (max-width:900px){.xp-item{grid-template-columns:1fr}}
 .ab-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:36px 0 8px}
 .ab-stat{display:flex;flex-direction:column-reverse;justify-content:flex-end;border-top:1px solid var(--line);padding-top:14px}
 .ab-lab{display:block;margin-top:8px;font-size:13px;line-height:1.35;color:var(--muted)}
