@@ -29,6 +29,7 @@ content/ui.json     Extra interface strings per Locale (menus, form messages, 40
 src/styles/site.css All CSS (tokens: docs/design_system.md)
 src/scripts/site.js Client JS: theme, language menu, slider, tag filter, contact form (mailto)
 scripts/build.mjs   Build → dist/ (pages, redirect pages, sitemap.xml, robots.txt, hashed CSS/JS)
+scripts/og-images.py  Dev-only (Python + Pillow): share images public/og/*.jpg
 scripts/check.mjs   Post-build checks (CI runs it)
 scripts/serve.mjs   Local server for the manual check
 scripts/publish-gh-pages.sh  Copies dist/ into the gh-pages branch (Production or a Preview folder)
@@ -91,6 +92,20 @@ Do this only after the Author approves the site on the github.io address:
 4. Check `https://fadipsaati.com`, `https://www.fadipsaati.com` (→ apex) and an old URL such as
    `/makfero` (→ `/projects/makfero/`).
 5. Cancel the Adobe Portfolio site only once everything above works.
+
+## SEO
+
+- Every page: own `<title>` and description (`i18n.<l>.seo` for Home/Projects/About/Contact, each
+  Project's `seo` text translated through `tr`), canonical, hreflang for the 6 Locales + x-default.
+- Structured data (JSON-LD `@graph`): `Person` (Fadi: Barcelona, LinkedIn, Behance) and `WebSite` on
+  every page; `CreativeWork` + `BreadcrumbList` on Project pages. JSON-LD is a data block, not a
+  script, so the CSP does not need to allow it.
+- Share previews (Open Graph / Twitter): 1200×630 JPG from `public/og/` — `site.jpg` (Home, Projects,
+  Contact), `about.jpg`, and `<slug>.jpg` per Project. Make them with `python3 scripts/og-images.py`
+  after adding a Project or changing its hero; the build fails if one is missing.
+- Image `alt` texts describe each image (English, all Locales).
+- Google Search Console and Bing Webmaster Tools: domain verified by DNS TXT record; sitemap
+  `https://fadipsaati.com/sitemap.xml` submitted (2026-12-15).
 
 ## Images
 
