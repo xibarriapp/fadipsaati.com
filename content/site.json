@@ -1493,7 +1493,8 @@
    "nextSlideLbl": "Next slide",
    "homeLbl": "Back to home",
    "langsSpoken": "Languages I speak",
-   "home": "Home"
+   "home": "Home",
+   "experience": "Experience"
   },
   "fr": {
    "work": "Projets",
@@ -1548,7 +1549,8 @@
    "nextSlideLbl": "Diapositive suivante",
    "homeLbl": "Retour à l’accueil",
    "langsSpoken": "Langues que je parle",
-   "home": "Accueil"
+   "home": "Accueil",
+   "experience": "Expérience"
   },
   "es": {
    "work": "Proyectos",
@@ -1603,7 +1605,8 @@
    "nextSlideLbl": "Diapositiva siguiente",
    "homeLbl": "Volver al inicio",
    "langsSpoken": "Idiomas que hablo",
-   "home": "Inicio"
+   "home": "Inicio",
+   "experience": "Experiencia"
   },
   "ca": {
    "work": "Projectes",
@@ -1658,7 +1661,8 @@
    "nextSlideLbl": "Diapositiva següent",
    "homeLbl": "Tornar a l’inici",
    "langsSpoken": "Idiomes que parlo",
-   "home": "Inici"
+   "home": "Inici",
+   "experience": "Experiència"
   },
   "pt": {
    "work": "Projetos",
@@ -1713,7 +1717,8 @@
    "nextSlideLbl": "Próximo slide",
    "homeLbl": "Voltar ao início",
    "langsSpoken": "Idiomas que falo",
-   "home": "Início"
+   "home": "Início",
+   "experience": "Experiência"
   },
   "it": {
    "work": "Progetti",
@@ -1768,7 +1773,8 @@
    "nextSlideLbl": "Slide successiva",
    "homeLbl": "Torna alla home",
    "langsSpoken": "Lingue che parlo",
-   "home": "Home"
+   "home": "Home",
+   "experience": "Esperienza"
   }
  },
  "about": {
@@ -2108,5 +2114,263 @@
   "oqtima-portal-uxui-design",
   "topspin-2k25-illustration",
   "makfero"
+ ],
+ "experience": [
+  {
+   "company": "exwalt",
+   "start": "2022-04",
+   "end": "2026-12",
+   "type": {
+    "en": "Freelance",
+    "es": "Freelance",
+    "ca": "Freelance",
+    "fr": "Freelance",
+    "pt": "Freelance",
+    "it": "Freelance"
+   },
+   "mode": {
+    "en": "Remote",
+    "es": "Remoto",
+    "ca": "En remot",
+    "fr": "À distance",
+    "pt": "Remoto",
+    "it": "Da remoto"
+   },
+   "role": {
+    "en": "Concept Artist, Graphic Designer & UX/UI Designer",
+    "es": "Concept artist, diseñador gráfico y diseñador UX/UI",
+    "ca": "Concept artist, dissenyador gràfic i dissenyador UX/UI",
+    "fr": "Concept artist, graphiste et designer UX/UI",
+    "pt": "Concept artist, designer gráfico e designer UX/UI",
+    "it": "Concept artist, graphic designer e UX/UI designer"
+   },
+   "points": {
+    "en": [
+     "Designed characters, environments and props aligned with the creative vision of video games.",
+     "Created moodboards and visual explorations to guide design decisions.",
+     "Researched visual references and trends to enrich the game universe.",
+     "Developed the startup’s brand and identity.",
+     "UI design and illustration for the Steam game “You’re Late”."
+    ],
+    "es": [
+     "Diseño de personajes, escenarios y objetos alineados con la visión creativa de videojuegos.",
+     "Moodboards y exploraciones visuales para guiar las decisiones de diseño.",
+     "Investigación de referencias y tendencias visuales para enriquecer el universo del juego.",
+     "Desarrollo de la marca e identidad de la startup.",
+     "Diseño de interfaz e ilustración para el juego de Steam «You’re Late»."
+    ],
+    "ca": [
+     "Disseny de personatges, escenaris i objectes alineats amb la visió creativa de videojocs.",
+     "Moodboards i exploracions visuals per guiar les decisions de disseny.",
+     "Recerca de referències i tendències visuals per enriquir l’univers del joc.",
+     "Desenvolupament de la marca i la identitat de la startup.",
+     "Disseny d’interfície i il·lustració per al joc de Steam «You’re Late»."
+    ],
+    "fr": [
+     "Conception de personnages, d’environnements et d’accessoires fidèles à la vision créative de jeux vidéo.",
+     "Moodboards et explorations visuelles pour guider les choix de design.",
+     "Recherche de références et de tendances visuelles pour enrichir l’univers du jeu.",
+     "Création de la marque et de l’identité de la startup.",
+     "Design d’interface et illustration pour le jeu Steam « You’re Late »."
+    ],
+    "pt": [
+     "Design de personagens, cenários e objetos alinhados à visão criativa de videogames.",
+     "Moodboards e explorações visuais para orientar as decisões de design.",
+     "Pesquisa de referências e tendências visuais para enriquecer o universo do jogo.",
+     "Desenvolvimento da marca e identidade da startup.",
+     "Design de interface e ilustração para o jogo da Steam “You’re Late”."
+    ],
+    "it": [
+     "Design di personaggi, ambienti e oggetti in linea con la visione creativa di videogiochi.",
+     "Moodboard ed esplorazioni visive per guidare le scelte di design.",
+     "Ricerca di riferimenti e tendenze visive per arricchire l’universo di gioco.",
+     "Sviluppo del brand e dell’identità della startup.",
+     "UI design e illustrazione per il gioco Steam “You’re Late”."
+    ]
+   }
+  },
+  {
+   "company": "OQtima",
+   "start": "2025-08",
+   "end": "2026-10",
+   "type": {
+    "en": "Full-time",
+    "es": "Jornada completa",
+    "ca": "Jornada completa",
+    "fr": "Temps plein",
+    "pt": "Tempo integral",
+    "it": "Tempo pieno"
+   },
+   "mode": {
+    "en": "On-site",
+    "es": "Presencial",
+    "ca": "Presencial",
+    "fr": "Sur site",
+    "pt": "Presencial",
+    "it": "In sede"
+   },
+   "role": {
+    "en": "Web & Digital Designer",
+    "es": "Diseñador web y digital",
+    "ca": "Dissenyador web i digital",
+    "fr": "Designer web et digital",
+    "pt": "Designer web e digital",
+    "it": "Web & digital designer"
+   },
+   "points": {
+    "en": [
+     "Multilingual digital assets for Google, AdRoll, Microsoft, Myfxbook, WhatsApp and Forex Factory campaigns in English, Brazilian Portuguese, Spanish and Japanese.",
+     "Print and digital brand materials for international exhibitions.",
+     "Creative projects for Japanese clients, including the brand’s mascot illustration.",
+     "Landing pages from design to code for recurring campaigns, plus new website pages.",
+     "Social media content for Instagram, LinkedIn and X, and email banners for clients and Introducing Brokers."
+    ],
+    "es": [
+     "Piezas digitales multilingües para campañas en Google, AdRoll, Microsoft, Myfxbook, WhatsApp y Forex Factory, en inglés, portugués de Brasil, español y japonés.",
+     "Material de marca impreso y digital para ferias internacionales.",
+     "Proyectos creativos para clientes japoneses, incluida la ilustración de la mascota de la marca.",
+     "Landing pages del diseño al código para campañas recurrentes, y nuevas páginas web.",
+     "Contenido para Instagram, LinkedIn y X, y banners de email para clientes e Introducing Brokers."
+    ],
+    "ca": [
+     "Peces digitals multilingües per a campanyes a Google, AdRoll, Microsoft, Myfxbook, WhatsApp i Forex Factory, en anglès, portuguès del Brasil, castellà i japonès.",
+     "Material de marca imprès i digital per a fires internacionals.",
+     "Projectes creatius per a clients japonesos, inclosa la il·lustració de la mascota de la marca.",
+     "Landing pages del disseny al codi per a campanyes recurrents, i noves pàgines web.",
+     "Contingut per a Instagram, LinkedIn i X, i bàners d’email per a clients i Introducing Brokers."
+    ],
+    "fr": [
+     "Supports digitaux multilingues pour des campagnes Google, AdRoll, Microsoft, Myfxbook, WhatsApp et Forex Factory, en anglais, portugais du Brésil, espagnol et japonais.",
+     "Supports de marque imprimés et digitaux pour des salons internationaux.",
+     "Projets créatifs pour des clients japonais, dont l’illustration de la mascotte de la marque.",
+     "Landing pages du design au code pour des campagnes récurrentes, et nouvelles pages web.",
+     "Contenus pour Instagram, LinkedIn et X, et bannières e-mail pour les clients et les Introducing Brokers."
+    ],
+    "pt": [
+     "Peças digitais multilíngues para campanhas no Google, AdRoll, Microsoft, Myfxbook, WhatsApp e Forex Factory, em inglês, português do Brasil, espanhol e japonês.",
+     "Materiais de marca impressos e digitais para feiras internacionais.",
+     "Projetos criativos para clientes japoneses, incluindo a ilustração do mascote da marca.",
+     "Landing pages do design ao código para campanhas recorrentes, além de novas páginas do site.",
+     "Conteúdo para Instagram, LinkedIn e X, e banners de e-mail para clientes e Introducing Brokers."
+    ],
+    "it": [
+     "Materiali digitali multilingue per campagne su Google, AdRoll, Microsoft, Myfxbook, WhatsApp e Forex Factory, in inglese, portoghese brasiliano, spagnolo e giapponese.",
+     "Materiali di brand stampati e digitali per fiere internazionali.",
+     "Progetti creativi per clienti giapponesi, inclusa l’illustrazione della mascotte del brand.",
+     "Landing page dal design al codice per campagne ricorrenti, e nuove pagine del sito.",
+     "Contenuti per Instagram, LinkedIn e X, e banner email per clienti e Introducing Broker."
+    ]
+   }
+  },
+  {
+   "company": "Cafler",
+   "start": "2024-11",
+   "end": "2025-04",
+   "type": {
+    "en": "Full-time",
+    "es": "Jornada completa",
+    "ca": "Jornada completa",
+    "fr": "Temps plein",
+    "pt": "Tempo integral",
+    "it": "Tempo pieno"
+   },
+   "mode": {
+    "en": "On-site",
+    "es": "Presencial",
+    "ca": "Presencial",
+    "fr": "Sur site",
+    "pt": "Presencial",
+    "it": "In sede"
+   },
+   "role": {
+    "en": "Graphic Designer",
+    "es": "Diseñador gráfico",
+    "ca": "Dissenyador gràfic",
+    "fr": "Graphiste",
+    "pt": "Designer gráfico",
+    "it": "Graphic designer"
+   },
+   "points": {
+    "en": [
+     "Creative concepts and visual direction for internal campaigns, initiatives and events.",
+     "Brand consistency across internal communications and event materials.",
+     "Videos, newsletters, presentations and digital marketing for 3 countries in English, French and Spanish."
+    ],
+    "es": [
+     "Conceptos creativos y dirección visual para campañas internas, iniciativas y eventos.",
+     "Coherencia de marca en la comunicación interna y el material de eventos.",
+     "Vídeos, newsletters, presentaciones y marketing digital para 3 países, en inglés, francés y español."
+    ],
+    "ca": [
+     "Conceptes creatius i direcció visual per a campanyes internes, iniciatives i esdeveniments.",
+     "Coherència de marca en la comunicació interna i el material d’esdeveniments.",
+     "Vídeos, newsletters, presentacions i màrqueting digital per a 3 països, en anglès, francès i castellà."
+    ],
+    "fr": [
+     "Concepts créatifs et direction visuelle pour des campagnes internes, des initiatives et des événements.",
+     "Cohérence de la marque dans la communication interne et les supports d’événements.",
+     "Vidéos, newsletters, présentations et marketing digital pour 3 pays, en anglais, français et espagnol."
+    ],
+    "pt": [
+     "Conceitos criativos e direção visual para campanhas internas, iniciativas e eventos.",
+     "Consistência da marca na comunicação interna e nos materiais de eventos.",
+     "Vídeos, newsletters, apresentações e marketing digital para 3 países, em inglês, francês e espanhol."
+    ],
+    "it": [
+     "Concept creativi e direzione visiva per campagne interne, iniziative ed eventi.",
+     "Coerenza del brand nella comunicazione interna e nei materiali per eventi.",
+     "Video, newsletter, presentazioni e marketing digitale per 3 paesi, in inglese, francese e spagnolo."
+    ]
+   }
+  },
+  {
+   "company": "2K",
+   "start": "2023-11",
+   "end": "2023-12",
+   "type": {
+    "en": "Direct contract",
+    "es": "Contrato directo",
+    "ca": "Contracte directe",
+    "fr": "Contrat direct",
+    "pt": "Contrato direto",
+    "it": "Contratto diretto"
+   },
+   "mode": {
+    "en": "Remote",
+    "es": "Remoto",
+    "ca": "En remot",
+    "fr": "À distance",
+    "pt": "Remoto",
+    "it": "Da remoto"
+   },
+   "role": {
+    "en": "Freelance Illustrator",
+    "es": "Ilustrador freelance",
+    "ca": "Il·lustrador freelance",
+    "fr": "Illustrateur freelance",
+    "pt": "Ilustrador freelance",
+    "it": "Illustratore freelance"
+   },
+   "points": {
+    "en": [
+     "Illustrated famous tennis players for the cover of TopSpin 2K25."
+    ],
+    "es": [
+     "Ilustración de tenistas famosos para la portada de TopSpin 2K25."
+    ],
+    "ca": [
+     "Il·lustració de tennistes famosos per a la portada de TopSpin 2K25."
+    ],
+    "fr": [
+     "Illustration de joueurs de tennis célèbres pour la jaquette de TopSpin 2K25."
+    ],
+    "pt": [
+     "Ilustração de tenistas famosos para a capa de TopSpin 2K25."
+    ],
+    "it": [
+     "Illustrazione di tennisti famosi per la copertina di TopSpin 2K25."
+    ]
+   }
+  }
  ]
 }
