@@ -90,8 +90,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .flow-feed .shot{aspect-ratio:var(--ratio);overflow:hidden}
 .flow-feed .shot img{width:100%;height:100%;object-fit:cover}
 .ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
-.ig-post{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line)}
-.ig-post iframe{display:block;width:100%;height:560px;border:0}
+.ig-post{border-radius:var(--r);overflow:hidden;background:#fff;border:1px solid var(--line);container-type:inline-size}
+/* 4:5 media + Instagram's header and footer (~140px); replaced by the height the embed reports, if it does */
+.ig-post iframe{display:block;width:100%;height:calc(125cqw + 140px);border:0}
 @media (max-width:1000px){.ig-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:700px){.ig-grid{grid-template-columns:minmax(0,1fr)}}
 .flow-videos .shot{aspect-ratio:9/16;overflow:hidden;background:#000}
