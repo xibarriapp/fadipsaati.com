@@ -313,7 +313,7 @@ function homePage(l) {
       <h2 class="h3 ab-head" id="home-about-title" data-rv="title">${words(t.about)}</h2>
       <p class="ab-p" data-rv="up">${esc(D.about[l][0])}</p>
       <dl class="ab-stats" data-rv="stagger">${homeStats(l)}</dl>
-      <a class="ab-link" data-rv="up" href="${url(l, R.about)}">${esc(t.about)} <span aria-hidden="true">→</span></a>
+      <a class="ab-link" data-rv="up" href="${url(l, R.about)}"><span class="u">${esc(t.about)}</span> <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </div>
@@ -323,7 +323,7 @@ function homePage(l) {
 <div class="grid2" data-rv="stagger">${pick(D.selectedWork, 4)
     .map((p) => card(l, p, kindLabel(l, p)))
     .join('')}</div>
-<div class="center" data-rv="up"><a class="textlink" href="${url(l, R.projects)}">${esc(t.all)} (${projects.length}) <span aria-hidden="true">→</span></a></div>
+<div class="center" data-rv="up"><a class="textlink" href="${url(l, R.projects)}"><span class="u">${esc(t.all)} (${projects.length})</span> <span aria-hidden="true">→</span></a></div>
 </div></section>`;
   return shell(l, R.home, {
     title: `Fadi Pierre Saati — ${t.heroTitle}`,
@@ -366,7 +366,7 @@ function blockHtml(l, b, p) {
         .map((x) => (x.head ? `<h3 class="ft-head">${esc(x.text)}</h3>` : `<p class="ft-p">${esc(x.text)}</p>`))
         .join('')}</div>`;
     case 'link':
-      return `<a class="flow-link" href="${esc(b.href)}" rel="noopener">${esc(b.text)} <span aria-hidden="true">↗</span></a>`;
+      return `<a class="flow-link" href="${esc(b.href)}" rel="noopener"><span class="u">${esc(b.text)}</span> <span aria-hidden="true">↗</span></a>`;
     case 'embed':
       return `<div class="flow-frame"><iframe src="${esc(b.href)}" title="${esc(`${p.title} — ${tr(l, b.text)}`)}" loading="lazy" allowfullscreen allow="fullscreen; autoplay; picture-in-picture" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox"></iframe></div>`;
     default:
