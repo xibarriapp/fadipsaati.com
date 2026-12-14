@@ -203,6 +203,20 @@
     else stats.forEach((st) => roll(st, 0));
   }
 
+  // ----- Project page videos: play (muted, looping) only while on screen -----
+  const vids = $$('.flow-videos video');
+  if (vids.length && 'IntersectionObserver' in window && !reduceMotion) {
+    const vio = new IntersectionObserver(
+      (es) =>
+        es.forEach((e) => {
+          if (e.isIntersecting) e.target.play().catch(() => {});
+          else e.target.pause();
+        }),
+      { threshold: 0.35 },
+    );
+    vids.forEach((v) => vio.observe(v));
+  } else vids.forEach((v) => v.setAttribute('controls', ''));
+
   // ----- Tag filter on the Projects page -----
   const tagbar = $('.tagbar');
   if (tagbar) {

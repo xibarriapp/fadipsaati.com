@@ -355,10 +355,22 @@ function blockHtml(l, b, p) {
     case 'img':
       return `<figure class="shot flow-img"><img class="nat" src="${a(b.src)}" alt="${esc(b.alt || p.title)}" loading="lazy" decoding="async" /></figure>`;
     case 'grid':
-      return `<div class="flow-grid">${b.items
+      // ratio (e.g. "4/5"): every tile cropped to the same shape, like an Instagram feed.
+      return `<div class="flow-grid${b.ratio ? ' flow-feed' : ''}"${b.ratio ? ` style="--ratio:${esc(b.ratio)}"` : ''}>${b.items
         .map(
           (g) =>
             `<figure class="shot"><img class="nat" src="${a(g.src)}" alt="${esc(g.alt || p.title)}" loading="lazy" decoding="async" /></figure>`,
+        )
+        .join('')}</div>`;
+    case 'head':
+      // A brand or part heading inside a Project page; `note` is an optional handle such as @account.
+      return `<h2 class="flow-head">${esc(tr(l, b.text))}${b.note ? ` <span>${esc(b.note)}</span>` : ''}</h2>`;
+    case 'video':
+      // Muted, looping vertical videos; site.js plays them while they are on screen.
+      return `<div class="flow-grid flow-videos">${b.items
+        .map(
+          (v) =>
+            `<figure class="shot"><video src="${a(v.src)}" poster="${a(v.poster)}" muted loop playsinline preload="none" aria-label="${esc(v.alt || p.title)}"></video></figure>`,
         )
         .join('')}</div>`;
     case 'text':
