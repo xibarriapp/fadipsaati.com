@@ -25,10 +25,19 @@ Decisions about *what* the Portfolio contains and how it is organised. Terms: se
 - **Every image of the old site is shown, in the old order.** None are hidden.
 - Embeds are shown **inside the page** (iframes), never as a link out: Vimeo (TopSpin) and the
   Figma prototype (OQtima).
+- Block kinds: `img`, `grid` (optional `ratio`, e.g. `"4/5"`, crops every tile to one shape like an
+  Instagram feed), `text`, `head` (a brand/part heading, optional `note` such as `@account`), `link`,
+  `embed`, `video` (self-hosted MP4 + poster, with sound and controls), `instagram` (official Instagram post
+  embeds by shortcode: carousels and reels work as on Instagram).
+- **Social Media** (`social-media`, added 2026-12-14, not from the old site): Cafler, Cukies World and
+  La Unión Femenina Manises from Fadi's Behance "Social Media Portfolio" (images + 3 Cafler videos), and
+  Instagram posts as official embeds: the 9 latest of @xibarrii and 6 of @learnwithoqtima (no reels, which
+  Fadi didn't make, and not the Diversification post) (list taken 2026-12-14;
+  update the shortcodes in `site.json` by hand).
 
 ## Tags
 
-Fixed set: **UX/UI Design, Illustration, Graphic Design, Branding.** (The old site's other
+Fixed set: **UX/UI Design, Illustration, Graphic Design, Branding, Social Media** (Social Media added 2026-12-14). (The old site's other
 labels were merged or removed at the Author's request.) Tag names are not translated.
 
 ## URLs

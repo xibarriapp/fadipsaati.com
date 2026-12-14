@@ -85,6 +85,9 @@ Only active when `html.motion` is set (JS on and no reduced motion), so nothing 
 Elements that come into view at the same moment play **in sequence**, top to bottom, 180 ms apart
 (`--seq`); children of one `stagger` share a step.
 
+**Project page parts** (2026-12-14): `head` blocks are 24–34px headings with an orange handle; Instagram embeds sit 3 per row (2 under 1000px,
+1 under 700px), sized to the height the embed reports; videos are 9:16 tiles, 3 per row, with sound and controls (play on click; one at a time).
+
 **Arrow links** (2026-12-14): only the words are underlined, never the → / ↗ (label in `.u`).
 
 **Project page content is static** (2026-12-09): images, text, embeds and the summary appear without

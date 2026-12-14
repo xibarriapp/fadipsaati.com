@@ -618,6 +618,129 @@
    "heroFocus": "50% 50%"
   },
   {
+   "slug": "social-media",
+   "title": "Social Media",
+   "sub": "Social media design",
+   "kind": "project",
+   "hue": 18,
+   "tags": [
+    "Social Media",
+    "Graphic Design"
+   ],
+   "summary": {
+    "role": "Concept, art direction and design of posts, carousels, stories and short videos, in several languages.",
+    "context": "Social media work for brands in mobility, finance, gaming, culture and sport.",
+    "status": "Ongoing: @xibarrii and @learnwithoqtima are live accounts.",
+    "success": "Saves, shares and comments, and a feed that is recognisable as the brand at a glance."
+   },
+   "intro": "A selection of social media design: campaign posts, carousels and short videos, each one built on the brand's own identity.",
+   "cover": "/img/social-media/cover-00.webp",
+   "focus": "50% 50%",
+   "blocks": [
+    {
+     "kind": "head",
+     "text": "Cafler"
+    },
+    {
+     "kind": "img",
+     "src": "/img/social-media/behance-cafler.webp",
+     "alt": "Cafler — social media posts"
+    },
+    {
+     "kind": "video",
+     "items": [
+      {
+       "src": "/img/social-media/cafler-1.mp4",
+       "poster": "/img/social-media/cafler-1-poster.webp",
+       "alt": "Cafler — video 1"
+      },
+      {
+       "src": "/img/social-media/cafler-2.mp4",
+       "poster": "/img/social-media/cafler-2-poster.webp",
+       "alt": "Cafler — video 2"
+      },
+      {
+       "src": "/img/social-media/cafler-3.mp4",
+       "poster": "/img/social-media/cafler-3-poster.webp",
+       "alt": "Cafler — video 3"
+      }
+     ]
+    },
+    {
+     "kind": "head",
+     "text": "Cukies World"
+    },
+    {
+     "kind": "img",
+     "src": "/img/social-media/behance-cukies-world.webp",
+     "alt": "Cukies World — social media posts"
+    },
+    {
+     "kind": "head",
+     "text": "Xibarri",
+     "note": "@xibarrii"
+    },
+    {
+     "kind": "img",
+     "src": "/img/social-media/behance-xibarri-1.webp",
+     "alt": "Xibarri — social media posts"
+    },
+    {
+     "kind": "instagram",
+     "account": "xibarrii",
+     "posts": [
+      "DgxzY8cCUlX",
+      "DgVrQZOiORg",
+      "DgKe01ejSyN",
+      "DgIw5MZiNCI",
+      "Df745BEEgau",
+      "DfktvBhiXVb",
+      "DfF0MVeih5D",
+      "DeUr7GDjI0Q",
+      "DeIF7D3iLo1"
+     ]
+    },
+    {
+     "kind": "link",
+     "text": "instagram.com/xibarrii",
+     "href": "https://www.instagram.com/xibarrii/"
+    },
+    {
+     "kind": "head",
+     "text": "OQtima",
+     "note": "@learnwithoqtima"
+    },
+    {
+     "kind": "instagram",
+     "account": "learnwithoqtima",
+     "posts": [
+      "De86Tw7Dugz",
+      "De1V-3yDkRT",
+      "DewIMjODr0t",
+      "Debe9lnDkSB",
+      "DeRMU5ujvOt",
+      "DeMAxHgDgkN"
+     ]
+    },
+    {
+     "kind": "link",
+     "text": "instagram.com/learnwithoqtima",
+     "href": "https://www.instagram.com/learnwithoqtima/"
+    },
+    {
+     "kind": "head",
+     "text": "La Unión Femenina Manises"
+    },
+    {
+     "kind": "img",
+     "src": "/img/social-media/behance-xibarri-2.webp",
+     "alt": "La Unión Femenina Manises — social media posts"
+    }
+   ],
+   "imgTotal": 7,
+   "imgShown": 7
+  },
+  {
    "slug": "oquro-mascot-design",
    "title": "OQuro",
    "sub": "Mascot Design",
@@ -1868,7 +1991,13 @@
    "Doodles": "Garabatos",
    "Title layout": "Composición del título",
    "Presentation samples": "Ejemplos de la presentación",
-   "Brand guidelines": "Manual de marca"
+   "Brand guidelines": "Manual de marca",
+   "Social media design": "Diseño para redes sociales",
+   "Concept, art direction and design of posts, carousels, stories and short videos, in several languages.": "Concepto, dirección de arte y diseño de posts, carruseles, stories y vídeos cortos, en varios idiomas.",
+   "Social media work for brands in mobility, finance, gaming, culture and sport.": "Trabajo para redes sociales de marcas de movilidad, finanzas, videojuegos, cultura y deporte.",
+   "Ongoing: @xibarrii and @learnwithoqtima are live accounts.": "En curso: @xibarrii y @learnwithoqtima son cuentas activas.",
+   "Saves, shares and comments, and a feed that is recognisable as the brand at a glance.": "Guardados, compartidos y comentarios, y un feed que se reconoce como la marca de un vistazo.",
+   "A selection of social media design: campaign posts, carousels and short videos, each one built on the brand's own identity.": "Una selección de diseño para redes sociales: posts de campaña, carruseles y vídeos cortos, cada uno construido sobre la identidad de la propia marca."
   },
   "ca": {
    "UX/UI Case Study": "Cas d’estudi UX/UI",
@@ -1925,7 +2054,13 @@
    "Doodles": "Gargots",
    "Title layout": "Composició del títol",
    "Presentation samples": "Exemples de la presentació",
-   "Brand guidelines": "Manual de marca"
+   "Brand guidelines": "Manual de marca",
+   "Social media design": "Disseny per a xarxes socials",
+   "Concept, art direction and design of posts, carousels, stories and short videos, in several languages.": "Concepte, direcció d’art i disseny de posts, carrusels, stories i vídeos curts, en diversos idiomes.",
+   "Social media work for brands in mobility, finance, gaming, culture and sport.": "Feina per a xarxes socials de marques de mobilitat, finances, videojocs, cultura i esport.",
+   "Ongoing: @xibarrii and @learnwithoqtima are live accounts.": "En curs: @xibarrii i @learnwithoqtima són comptes actius.",
+   "Saves, shares and comments, and a feed that is recognisable as the brand at a glance.": "Desats, compartits i comentaris, i un feed que es reconeix com la marca d’un cop d’ull.",
+   "A selection of social media design: campaign posts, carousels and short videos, each one built on the brand's own identity.": "Una selecció de disseny per a xarxes socials: posts de campanya, carrusels i vídeos curts, cadascun construït sobre la identitat de la mateixa marca."
   },
   "fr": {
    "UX/UI Case Study": "Étude de cas UX/UI",
@@ -1982,7 +2117,13 @@
    "Doodles": "Gribouillis",
    "Title layout": "Mise en page du titre",
    "Presentation samples": "Exemples de la présentation",
-   "Brand guidelines": "Charte graphique"
+   "Brand guidelines": "Charte graphique",
+   "Social media design": "Design pour les réseaux sociaux",
+   "Concept, art direction and design of posts, carousels, stories and short videos, in several languages.": "Concept, direction artistique et design de posts, carrousels, stories et vidéos courtes, en plusieurs langues.",
+   "Social media work for brands in mobility, finance, gaming, culture and sport.": "Travail pour les réseaux sociaux de marques de mobilité, finance, jeu vidéo, culture et sport.",
+   "Ongoing: @xibarrii and @learnwithoqtima are live accounts.": "En cours : @xibarrii et @learnwithoqtima sont des comptes actifs.",
+   "Saves, shares and comments, and a feed that is recognisable as the brand at a glance.": "Enregistrements, partages et commentaires, et un feed qu’on reconnaît comme la marque au premier coup d’œil.",
+   "A selection of social media design: campaign posts, carousels and short videos, each one built on the brand's own identity.": "Une sélection de design pour les réseaux sociaux : posts de campagne, carrousels et vidéos courtes, chacun construit sur l’identité propre de la marque."
   },
   "pt": {
    "UX/UI Case Study": "Estudo de caso UX/UI",
@@ -2039,7 +2180,13 @@
    "Doodles": "Rabiscos",
    "Title layout": "Layout do título",
    "Presentation samples": "Exemplos da apresentação",
-   "Brand guidelines": "Manual da marca"
+   "Brand guidelines": "Manual da marca",
+   "Social media design": "Design para redes sociais",
+   "Concept, art direction and design of posts, carousels, stories and short videos, in several languages.": "Conceito, direção de arte e design de posts, carrosséis, stories e vídeos curtos, em vários idiomas.",
+   "Social media work for brands in mobility, finance, gaming, culture and sport.": "Trabalho para redes sociais de marcas de mobilidade, finanças, games, cultura e esporte.",
+   "Ongoing: @xibarrii and @learnwithoqtima are live accounts.": "Em andamento: @xibarrii e @learnwithoqtima são contas ativas.",
+   "Saves, shares and comments, and a feed that is recognisable as the brand at a glance.": "Salvamentos, compartilhamentos e comentários, e um feed que se reconhece como a marca num relance.",
+   "A selection of social media design: campaign posts, carousels and short videos, each one built on the brand's own identity.": "Uma seleção de design para redes sociais: posts de campanha, carrosséis e vídeos curtos, cada um construído sobre a identidade da própria marca."
   },
   "it": {
    "UX/UI Case Study": "Caso studio UX/UI",
@@ -2096,7 +2243,13 @@
    "Doodles": "Scarabocchi",
    "Title layout": "Layout del titolo",
    "Presentation samples": "Esempi della presentazione",
-   "Brand guidelines": "Linee guida del brand"
+   "Brand guidelines": "Linee guida del brand",
+   "Social media design": "Design per i social media",
+   "Concept, art direction and design of posts, carousels, stories and short videos, in several languages.": "Concept, art direction e design di post, caroselli, storie e video brevi, in più lingue.",
+   "Social media work for brands in mobility, finance, gaming, culture and sport.": "Lavori social per brand di mobilità, finanza, videogiochi, cultura e sport.",
+   "Ongoing: @xibarrii and @learnwithoqtima are live accounts.": "In corso: @xibarrii e @learnwithoqtima sono account attivi.",
+   "Saves, shares and comments, and a feed that is recognisable as the brand at a glance.": "Salvataggi, condivisioni e commenti, e un feed che si riconosce come il brand a colpo d’occhio.",
+   "A selection of social media design: campaign posts, carousels and short videos, each one built on the brand's own identity.": "Una selezione di design per i social media: post di campagna, caroselli e video brevi, ciascuno costruito sull’identità del brand."
   }
  },
  "clients": [

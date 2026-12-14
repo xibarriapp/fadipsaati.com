@@ -53,7 +53,7 @@ docs/               Decisions (this file, domain, design system, glossary)
 
 Each page carries a Content-Security-Policy `<meta>` tag (built in `scripts/build.mjs`):
 only the site itself, the two inline scripts (theme, language) by hash, and iframes from
-`embed.figma.com`, `www.figma.com` and `player.vimeo.com`. If a new embed host is needed,
+`embed.figma.com`, `www.figma.com`, `player.vimeo.com` and `www.instagram.com` (post embeds). If a new embed host is needed,
 add it to `frame-src` in `scripts/build.mjs`.
 
 ## Hosting & deploys

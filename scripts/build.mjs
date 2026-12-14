@@ -219,7 +219,7 @@ const CSP = [
   "font-src 'self'",
   "connect-src 'self'",
   // Embedded prototypes and videos inside Project pages.
-  'frame-src https://embed.figma.com https://www.figma.com https://player.vimeo.com',
+  'frame-src https://embed.figma.com https://www.figma.com https://player.vimeo.com https://www.instagram.com',
   "form-action 'self' mailto:",
   "base-uri 'self'",
   "object-src 'none'",
@@ -355,10 +355,30 @@ function blockHtml(l, b, p) {
     case 'img':
       return `<figure class="shot flow-img"><img class="nat" src="${a(b.src)}" alt="${esc(b.alt || p.title)}" loading="lazy" decoding="async" /></figure>`;
     case 'grid':
-      return `<div class="flow-grid">${b.items
+      // ratio (e.g. "4/5"): every tile cropped to the same shape, like an Instagram feed.
+      return `<div class="flow-grid${b.ratio ? ' flow-feed' : ''}"${b.ratio ? ` style="--ratio:${esc(b.ratio)}"` : ''}>${b.items
         .map(
           (g) =>
             `<figure class="shot"><img class="nat" src="${a(g.src)}" alt="${esc(g.alt || p.title)}" loading="lazy" decoding="async" /></figure>`,
+        )
+        .join('')}</div>`;
+    case 'instagram':
+      // Instagram's official post embeds (carousels swipe, reels play). Height comes from the embed (site.js).
+      return `<div class="ig-grid">${b.posts
+        .map(
+          (code, i) =>
+            `<div class="ig-post"><iframe src="https://www.instagram.com/p/${esc(code)}/embed/" title="${esc(`@${b.account} — Instagram post ${i + 1}`)}" loading="lazy" scrolling="no" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" sandbox="allow-same-origin allow-scripts allow-popups allow-popups-to-escape-sandbox"></iframe></div>`,
+        )
+        .join('')}</div>`;
+    case 'head':
+      // A brand or part heading inside a Project page; `note` is an optional handle such as @account.
+      return `<h2 class="flow-head">${esc(tr(l, b.text))}${b.note ? ` <span>${esc(b.note)}</span>` : ''}</h2>`;
+    case 'video':
+      // Vertical videos with sound and controls; the visitor presses play (site.js: one at a time).
+      return `<div class="flow-grid flow-videos">${b.items
+        .map(
+          (v) =>
+            `<figure class="shot"><video src="${a(v.src)}" poster="${a(v.poster)}" controls playsinline preload="metadata" aria-label="${esc(v.alt || p.title)}"></video></figure>`,
         )
         .join('')}</div>`;
     case 'text':
