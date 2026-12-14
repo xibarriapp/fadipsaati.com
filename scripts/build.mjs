@@ -374,11 +374,11 @@ function blockHtml(l, b, p) {
       // A brand or part heading inside a Project page; `note` is an optional handle such as @account.
       return `<h2 class="flow-head">${esc(tr(l, b.text))}${b.note ? ` <span>${esc(b.note)}</span>` : ''}</h2>`;
     case 'video':
-      // Muted, looping vertical videos; site.js plays them while they are on screen.
+      // Vertical videos with sound and controls; the visitor presses play (site.js: one at a time).
       return `<div class="flow-grid flow-videos">${b.items
         .map(
           (v) =>
-            `<figure class="shot"><video src="${a(v.src)}" poster="${a(v.poster)}" muted loop playsinline preload="none" aria-label="${esc(v.alt || p.title)}"></video></figure>`,
+            `<figure class="shot"><video src="${a(v.src)}" poster="${a(v.poster)}" controls playsinline preload="metadata" aria-label="${esc(v.alt || p.title)}"></video></figure>`,
         )
         .join('')}</div>`;
     case 'text':

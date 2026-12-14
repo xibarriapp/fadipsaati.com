@@ -220,19 +220,11 @@
       if (f) f.style.height = `${Math.ceil(h)}px`;
     });
 
-  // ----- Project page videos: play (muted, looping) only while on screen -----
+  // ----- Project page videos: starting one pauses the others -----
   const vids = $$('.flow-videos video');
-  if (vids.length && 'IntersectionObserver' in window && !reduceMotion) {
-    const vio = new IntersectionObserver(
-      (es) =>
-        es.forEach((e) => {
-          if (e.isIntersecting) e.target.play().catch(() => {});
-          else e.target.pause();
-        }),
-      { threshold: 0.35 },
-    );
-    vids.forEach((v) => vio.observe(v));
-  } else vids.forEach((v) => v.setAttribute('controls', ''));
+  vids.forEach((v) =>
+    v.addEventListener('play', () => vids.forEach((o) => o !== v && !o.paused && o.pause())),
+  );
 
   // ----- Tag filter on the Projects page -----
   const tagbar = $('.tagbar');

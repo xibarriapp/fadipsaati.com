@@ -27,7 +27,7 @@ Decisions about *what* the Portfolio contains and how it is organised. Terms: se
   Figma prototype (OQtima).
 - Block kinds: `img`, `grid` (optional `ratio`, e.g. `"4/5"`, crops every tile to one shape like an
   Instagram feed), `text`, `head` (a brand/part heading, optional `note` such as `@account`), `link`,
-  `embed`, `video` (muted looping videos, self-hosted MP4 + poster), `instagram` (official Instagram post
+  `embed`, `video` (self-hosted MP4 + poster, with sound and controls), `instagram` (official Instagram post
   embeds by shortcode: carousels and reels work as on Instagram).
 - **Social Media** (`social-media`, added 2026-12-14, not from the old site): Cafler, Cukies World and
   La Unión Femenina Manises from Fadi's Behance "Social Media Portfolio" (images + 3 Cafler videos), and
