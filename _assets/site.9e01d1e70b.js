@@ -203,6 +203,29 @@
     else stats.forEach((st) => roll(st, 0));
   }
 
+  // ----- Instagram embeds report their height; size each iframe to fit (no inner scrollbar) -----
+  const igs = $$('.ig-post iframe');
+  if (igs.length)
+    window.addEventListener('message', (e) => {
+      if (e.origin !== 'https://www.instagram.com') return;
+      let m = e.data;
+      try {
+        if (typeof m === 'string') m = JSON.parse(m);
+      } catch (err) {
+        return;
+      }
+      const h = m && m.type === 'MEASURE' && m.details && Number(m.details.height);
+      if (!h) return;
+      const f = igs.find((x) => x.contentWindow === e.source);
+      if (f) f.style.height = `${Math.ceil(h)}px`;
+    });
+
+  // ----- Project page videos: starting one pauses the others -----
+  const vids = $$('.flow-videos video');
+  vids.forEach((v) =>
+    v.addEventListener('play', () => vids.forEach((o) => o !== v && !o.paused && o.pause())),
+  );
+
   // ----- Tag filter on the Projects page -----
   const tagbar = $('.tagbar');
   if (tagbar) {
