@@ -43,11 +43,16 @@
   (Projects with count, About, Contact; hover = letter-by-letter **roll** into an accent copy plus an
   accent line drawn underneath; the current page keeps the line), right: language dropdown (globe + code, native names,
   check mark) and a round theme button (sun/moon).
-- **Home:** title "Senior Designer & Illustrator" + subtitle, left on the grid; then the **hero coverflow**
-  (2026-12-09): the `heroSlides` as large 3D cards in perspective, the current one centred and flat, the
-  neighbours angled back and slightly blurred (2.5px per step); soft brand-orange shadow under the cards. Turns every 4 s (pauses on hover/focus/hidden tab; off with reduced motion);
-  arrows (12px radius, on either side of the front image; inside its edges on phones), click a side card, ←/→ keys or swipe. Caption under it: project name +
-  kind — View project. Then the **About band** (2026-12-09): portrait in full colour; About title, intro,
+- **Home:** the **Spotlight hero** (2026-12-17, derived from Dribbble web-animation references: Nixtio,
+  Kumo, Collusion). Centred title + subtitle whose words blur into focus one by one; soft brand-orange light
+  drifting behind; an oversized outlined "Fadi Pierre Saati" wordmark behind the stage. In the centre, one
+  `heroSlides` project in a lit frame (20px radius, orange glow) that opens from a small clip on load; slides
+  change every 4.5 s with a left-to-right wipe and a slow zoom-out (pauses on hover/focus/hidden tab; off with
+  reduced motion). Four other projects (`heroFloats` in site.json) float around the frame as tilted tiles that
+  pop in, bob gently and follow the pointer at different depths. Scroll-linked depth: as the page scrolls, the
+  frame grows, the tiles drift outward and fade, the title lifts, the wordmark slides. Arrows sit inside the
+  frame's edges; ←/→ keys or swipe. Under it: caption (project name + kind — View project, blur cross-fade) and
+  progress bars (the current one fills over the slide time; click to jump). Phones show two tiles. Then the **About band** (2026-12-09): portrait in full colour; About title, intro,
   four numbers as **odometer reels** that roll up right after each number has appeared (reel widths in em,
   measured once the font is ready)
   (screen readers get the plain value); About link. Then Selected
@@ -86,7 +91,7 @@ Only active when `html.motion` is set (JS on and no reduced motion), so nothing 
 | `data-rv` | Effect | Used on |
 |---|---|---|
 | `title` | words rise from a mask one after another | page titles, section titles, CTA title |
-| `up` | fade + rise | paragraphs, tag bar, form, back buttons, footer, hero coverflow |
+| `up` | fade + rise | paragraphs, tag bar, form, back buttons, footer |
 | `wipe` | a curtain in the page colour slides off; image settles from 112% | portraits |
 | `frame` | unfolds from a thin horizontal strip | CTA box, embeds |
 | `stagger` | each child comes in as it scrolls in, delayed by its position in its row | card grids, stats, summary |
