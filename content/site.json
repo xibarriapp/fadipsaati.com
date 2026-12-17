@@ -1655,7 +1655,10 @@
    "softwareTitle": "Software",
    "resumeTitle": "Résumé",
    "city": "Barcelona, Catalonia",
-   "moreLbl": "Results"
+   "moreLbl": "Results",
+   "cvBtn": "Download CV",
+   "cvNote": "PDF, English",
+   "earlierLbl": "Earlier"
   },
   "fr": {
    "work": "Projets",
@@ -1734,7 +1737,10 @@
    "softwareTitle": "Logiciels",
    "resumeTitle": "CV",
    "city": "Barcelone, Catalogne",
-   "moreLbl": "Résultats"
+   "moreLbl": "Résultats",
+   "cvBtn": "Télécharger le CV",
+   "cvNote": "PDF, en anglais",
+   "earlierLbl": "Auparavant"
   },
   "es": {
    "work": "Proyectos",
@@ -1813,7 +1819,10 @@
    "softwareTitle": "Software",
    "resumeTitle": "Currículum",
    "city": "Barcelona, Cataluña",
-   "moreLbl": "Resultados"
+   "moreLbl": "Resultados",
+   "cvBtn": "Descargar CV",
+   "cvNote": "PDF, en inglés",
+   "earlierLbl": "Anteriormente"
   },
   "ca": {
    "work": "Projectes",
@@ -1892,7 +1901,10 @@
    "softwareTitle": "Programari",
    "resumeTitle": "Currículum",
    "city": "Barcelona, Catalunya",
-   "moreLbl": "Resultats"
+   "moreLbl": "Resultats",
+   "cvBtn": "Descarregar CV",
+   "cvNote": "PDF, en anglès",
+   "earlierLbl": "Anteriorment"
   },
   "pt": {
    "work": "Projetos",
@@ -1971,7 +1983,10 @@
    "softwareTitle": "Software",
    "resumeTitle": "Currículo",
    "city": "Barcelona, Catalunha",
-   "moreLbl": "Resultados"
+   "moreLbl": "Resultados",
+   "cvBtn": "Baixar CV",
+   "cvNote": "PDF, em inglês",
+   "earlierLbl": "Antes"
   },
   "it": {
    "work": "Progetti",
@@ -2050,7 +2065,10 @@
    "softwareTitle": "Software",
    "resumeTitle": "Curriculum",
    "city": "Barcellona, Catalogna",
-   "moreLbl": "Risultati"
+   "moreLbl": "Risultati",
+   "cvBtn": "Scarica il CV",
+   "cvNote": "PDF, in inglese",
+   "earlierLbl": "In precedenza"
   }
  },
  "about": {
@@ -2730,67 +2748,6 @@
    }
   },
   {
-   "company": "Axhorn Games",
-   "start": "2022-10",
-   "end": "2023-07",
-   "type": {
-    "en": "Part-time",
-    "es": "Media jornada",
-    "ca": "Mitja jornada",
-    "fr": "Temps partiel",
-    "pt": "Meio período",
-    "it": "Part-time"
-   },
-   "mode": {
-    "en": "Remote",
-    "es": "Remoto",
-    "ca": "En remot",
-    "fr": "À distance",
-    "pt": "Remoto",
-    "it": "Da remoto"
-   },
-   "role": {
-    "en": "Concept Artist",
-    "es": "Concept artist",
-    "ca": "Concept artist",
-    "fr": "Concept artist",
-    "pt": "Concept artist",
-    "it": "Concept artist"
-   },
-   "points": {
-    "en": [
-     "Turned scripts and design documents into coherent visual concepts.",
-     "Designed whole visual systems from scratch: civilisations, cultures, architecture and technology.",
-     "Took part in art reviews and dailies with gameplay, narrative and direction."
-    ],
-    "es": [
-     "Convertí guiones y documentos de diseño en conceptos visuales coherentes.",
-     "Diseñé sistemas visuales completos desde cero: civilizaciones, culturas, arquitectura y tecnología.",
-     "Participé en revisiones de arte y dailies con gameplay, narrativa y dirección."
-    ],
-    "ca": [
-     "Vaig convertir guions i documents de disseny en conceptes visuals coherents.",
-     "Vaig dissenyar sistemes visuals complets des de zero: civilitzacions, cultures, arquitectura i tecnologia.",
-     "Vaig participar en revisions d’art i dailies amb gameplay, narrativa i direcció."
-    ],
-    "fr": [
-     "Transformer scénarios et documents de design en concepts visuels cohérents.",
-     "Conception de systèmes visuels complets : civilisations, cultures, architecture et technologie.",
-     "Participation aux revues d’art et dailies avec le gameplay, la narration et la direction."
-    ],
-    "pt": [
-     "Transformei roteiros e documentos de design em conceitos visuais coerentes.",
-     "Criei sistemas visuais completos do zero: civilizações, culturas, arquitetura e tecnologia.",
-     "Participei de revisões de arte e dailies com gameplay, narrativa e direção."
-    ],
-    "it": [
-     "Ho trasformato sceneggiature e documenti di design in concept visivi coerenti.",
-     "Ho progettato interi sistemi visivi da zero: civiltà, culture, architettura e tecnologia.",
-     "Ho partecipato a review artistiche e daily con gameplay, narrativa e direzione."
-    ]
-   }
-  },
-  {
    "company": "Cheeer",
    "start": "2022-10",
    "end": "2023-03",
@@ -2952,116 +2909,6 @@
     "it": [
      "Identità di marca e siti bilingui (ES/FR) per 3 clienti B2C/B2B e tech, tra cui MB Protect, Trionity e MoveWash.",
      "Riprogettazione del flusso di prenotazione di MoveWash, dai wireframe al prototipo testato: +30% di prenotazioni online dopo il lancio."
-    ]
-   }
-  },
-  {
-   "company": "Landell Games",
-   "start": "2021-10",
-   "end": "2022-03",
-   "type": {
-    "en": "Internship",
-    "es": "Prácticas",
-    "ca": "Pràctiques",
-    "fr": "Stage",
-    "pt": "Estágio",
-    "it": "Tirocinio"
-   },
-   "mode": {
-    "en": "Remote",
-    "es": "Remoto",
-    "ca": "En remot",
-    "fr": "À distance",
-    "pt": "Remoto",
-    "it": "Da remoto"
-   },
-   "role": {
-    "en": "Concept Artist",
-    "es": "Concept artist",
-    "ca": "Concept artist",
-    "fr": "Concept artist",
-    "pt": "Concept artist",
-    "it": "Concept artist"
-   },
-   "points": {
-    "en": [
-     "Concept art of characters, environments, creatures, props and vehicles.",
-     "Key art and visual proposals with art direction, game design and 3D."
-    ],
-    "es": [
-     "Concept art de personajes, escenarios, criaturas, objetos y vehículos.",
-     "Key art y propuestas visuales con dirección de arte, game design y 3D."
-    ],
-    "ca": [
-     "Concept art de personatges, escenaris, criatures, objectes i vehicles.",
-     "Key art i propostes visuals amb direcció d’art, game design i 3D."
-    ],
-    "fr": [
-     "Concept art de personnages, décors, créatures, accessoires et véhicules.",
-     "Key art et propositions visuelles avec la direction artistique, le game design et la 3D."
-    ],
-    "pt": [
-     "Concept art de personagens, cenários, criaturas, objetos e veículos.",
-     "Key art e propostas visuais com direção de arte, game design e 3D."
-    ],
-    "it": [
-     "Concept art di personaggi, ambienti, creature, oggetti e veicoli.",
-     "Key art e proposte visive con art direction, game design e 3D."
-    ]
-   }
-  },
-  {
-   "company": "El Faro Academy",
-   "start": "2021-01",
-   "end": "2021-12",
-   "type": {
-    "en": "Full-time",
-    "es": "Jornada completa",
-    "ca": "Jornada completa",
-    "fr": "Temps plein",
-    "pt": "Tempo integral",
-    "it": "Tempo pieno"
-   },
-   "mode": {
-    "en": "Remote",
-    "es": "Remoto",
-    "ca": "En remot",
-    "fr": "À distance",
-    "pt": "Remoto",
-    "it": "Da remoto"
-   },
-   "role": {
-    "en": "Concept Artist",
-    "es": "Concept artist",
-    "ca": "Concept artist",
-    "fr": "Concept artist",
-    "pt": "Concept artist",
-    "it": "Concept artist"
-   },
-   "points": {
-    "en": [
-     "Designed the Lost Lanes game logo and full UI visual system with the art director and product designers.",
-     "40+ icons, menus and HUD layouts for desktop (Steam), readable on small screens and consistent across 12 game screens."
-    ],
-    "es": [
-     "Diseño del logotipo del juego Lost Lanes y de todo su sistema visual de UI con el director de arte y los diseñadores de producto.",
-     "Más de 40 iconos, menús y HUD para escritorio (Steam), legibles en pantallas pequeñas y coherentes en 12 pantallas del juego."
-    ],
-    "ca": [
-     "Disseny del logotip del joc Lost Lanes i de tot el seu sistema visual d’UI amb el director d’art i els dissenyadors de producte.",
-     "Més de 40 icones, menús i HUD per a escriptori (Steam), llegibles en pantalles petites i coherents en 12 pantalles del joc."
-    ],
-    "fr": [
-     "Logo du jeu Lost Lanes et système visuel d’UI complet, avec le directeur artistique et les product designers.",
-     "Plus de 40 icônes, menus et HUD pour PC (Steam), lisibles sur petits écrans et cohérents sur 12 écrans du jeu."
-    ],
-    "pt": [
-     "Design do logotipo do jogo Lost Lanes e de todo o sistema visual de UI com o diretor de arte e os product designers.",
-     "Mais de 40 ícones, menus e HUDs para desktop (Steam), legíveis em telas pequenas e consistentes em 12 telas do jogo."
-    ],
-    "it": [
-     "Logo del gioco Lost Lanes e intero sistema visivo della UI con l’art director e i product designer.",
-     "Oltre 40 icone, menu e HUD per desktop (Steam), leggibili su schermi piccoli e coerenti su 12 schermate di gioco."
     ]
    }
   }
@@ -3461,5 +3308,17 @@
   "Jira": "Ji",
   "HubSpot": "Hs",
   "Meta Business Suite": "Me"
+ },
+ "cv": "/cv/Fadi-Pierre-Saati-CV-2026-EN.pdf",
+ "earlier": {
+  "years": "2015–2021",
+  "text": {
+   "en": "Freelance branding for food & drink clients, a campaign for PepsiCo, the rebrand of the UF Manises football club, and agency campaigns for McDonald’s at Fortune Promo Seven.",
+   "es": "Branding freelance para clientes de restauración, una campaña para PepsiCo, el rebranding del club de fútbol UF Manises y campañas de agencia para McDonald’s en Fortune Promo Seven.",
+   "ca": "Branding freelance per a clients de restauració, una campanya per a PepsiCo, el rebranding del club de futbol UF Manises i campanyes d’agència per a McDonald’s a Fortune Promo Seven.",
+   "fr": "Branding en freelance pour des clients de la restauration, une campagne pour PepsiCo, le rebranding du club de football UF Manises et des campagnes d’agence pour McDonald’s chez Fortune Promo Seven.",
+   "pt": "Branding freelance para clientes de alimentação e bebidas, uma campanha para a PepsiCo, o rebranding do clube de futebol UF Manises e campanhas de agência para o McDonald’s na Fortune Promo Seven.",
+   "it": "Branding freelance per clienti food & beverage, una campagna per PepsiCo, il rebranding della squadra di calcio UF Manises e campagne d’agenzia per McDonald’s presso Fortune Promo Seven."
+  }
  }
 }

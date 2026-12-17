@@ -519,6 +519,12 @@ const toolIcon = (name) => {
   return `<span class="sw-ic" aria-hidden="true">${esc(D.toolAbbr[name] || name.slice(0, 2))}</span>`;
 };
 
+/** "Download CV" button, only when the PDF is in public/ (it is published only once Fadi approves). */
+const cvBtn = (l) =>
+  D.cv && existsSync(join(ROOT, 'public', D.cv))
+    ? `<a class="btn cv-btn" data-rv="up" href="${a(D.cv)}" download>${esc(D.i18n[l].cvBtn)} <span>${esc(D.i18n[l].cvNote)}</span></a>`
+    : '';
+
 /** About page: a compact résumé — experience (open a role for its results) beside education, languages,
  *  software, skills and volunteering. Inspired by one-page "About me" sheets in designers' PDF portfolios. */
 function resume(l) {
@@ -547,13 +553,14 @@ function resume(l) {
   const block = (title, inner) => `<div class="rs-block"><h3 class="skill-h">${esc(title)}</h3>${inner}</div>`;
   const rows = (items) => `<ul class="study-list">${items.map(([y, m]) => `<li class="study"><span class="study-y">${esc(y)}</span><span class="study-main">${m}</span></li>`).join('')}</ul>`;
   return `<section class="rs" aria-labelledby="rs-title">
-<h2 class="h3 sec-title" id="rs-title" data-rv="title">${words(t.resumeTitle)}</h2>
+<div class="rs-head"><h2 class="h3 sec-title" id="rs-title" data-rv="title">${words(t.resumeTitle)}</h2>${cvBtn(l)}</div>
 <div class="rs-grid">
   <div class="rs-main" data-rv="up">
     <h3 class="skill-h">${esc(t.experience)}</h3>
     <ul class="rx-list">
     ${jobs}
     </ul>
+    <p class="rx-earlier"><span>${esc(t.earlierLbl)} · ${esc(D.earlier.years)}</span>${esc(D.earlier.text[l])}</p>
   </div>
   <aside class="rs-side" data-rv="stagger">
     ${block(t.eduTitle, rows(D.education.map((e) => [e.years, `<strong>${esc(e.field[l])}</strong> <span class="study-school">${esc(e.school)}</span><em>${esc(e.kind[l])}</em>`])))}
@@ -596,6 +603,7 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
         <li><a href="mailto:${EMAIL}">${EMAIL}</a></li>
         <li><a href="${LINKEDIN}" rel="noopener">LinkedIn</a><i aria-hidden="true"> / </i><a href="${BEHANCE}" rel="noopener">Behance</a></li>
       </ul>
+      ${cvBtn(l)}
     </div>
     <div class="ab-text">
       <p class="ab-hello" data-rv="up">${esc(t.hello)} <strong>Fadi Pierre Saati</strong></p>

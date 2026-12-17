@@ -69,8 +69,12 @@ labels were merged or removed at the Author's request.) Tag names are not transl
 - About page extras in `content/site.json`: `bring` (4 strengths, title + text per language), `skills` (per
   language), `tools` (not translated), `languages` (ISO code + level native/fluent/basic; names come from
   `Intl.DisplayNames` in the page language, or an explicit `name` where Intl has none, e.g. Western Armenian),
-  `education`, `volunteering` and `human` (casteller photo + text for the Off the screen part). Experience lists all 10 LinkedIn roles; the
+  `education`, `volunteering` and `human` (casteller photo + text for the Off the screen part). Experience lists 7 roles (LinkedIn roles minus the Concept Artist positions, removed 2026-12-17); the
   bullet points and type/mode follow Fadi's 2026 CV where it has them, dates follow LinkedIn.
+- `earlier` = the CV's "Earlier experience 2015–2021" line, shown under Experience.
+- **CV download**: `cv` points to `/cv/Fadi-Pierre-Saati-CV-2026-EN.pdf`. The buttons (under the About photo and
+  beside the Résumé title) appear only when that file is in `public/`. It is **not committed** yet: the PDF holds
+  Fadi's email and phone, and publishing it waits for his explicit OK.
 
 ## Contact
 
