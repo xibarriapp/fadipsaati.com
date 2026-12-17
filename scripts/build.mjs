@@ -7,6 +7,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } fr
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { heroOptions } from './hero-options.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
@@ -738,4 +739,42 @@ function build() {
   console.log(`Built ${pages} pages in ${LOCALES.length} languages → dist/`);
 }
 
+
+// ---------- HERO OPTIONS LAB (lab/hero-more branch only — never merged) ----------
+function heroLab() {
+  const l = 'en';
+  const t = D.i18n[l];
+  const slides = pick(D.heroSlides, 5);
+  const css = hashed('src/styles/hero-options.css', 'hero-options.css');
+  const js = hashed('src/scripts/hero-options.js', 'hero-options.js');
+  const opts = heroOptions({ l, t, projects, slides, url, a, esc, R, kindLabel });
+  const home = homePage(l);
+  const heroRe = /<section class="band dark hero sp"[\s\S]*?<\/section>\n/;
+  if (!heroRe.test(home)) throw new Error('hero lab: hero section not found');
+  const nav = (i) =>
+    `<nav class="hx-switch" aria-label="Hero options">${opts
+      .map((o, k) => `<a href="${a(`/hero-options/${k + 1}/`)}"${k === i ? ' aria-current="page"' : ''}>${k + 1} · ${esc(o.name)}</a>`)
+      .join('')}</nav>`;
+  opts.forEach((o, i) => {
+    let html = o.html ? home.replace(heroRe, `${o.html}\n`) : home;
+    html = html.replace(`<script>${LANG_SCRIPT}</script>`, '');
+    html = html.replace('</head>', `<link rel="stylesheet" href="${css}" />\n<script src="${js}" defer></script>\n<meta name="robots" content="noindex" />\n</head>`);
+    html = html.replace('<main id="main">', `<main id="main">\n${nav(i)}`);
+    html = html.replace(/<title>[^<]*<\/title>/, `<title>Hero ${i + 1}: ${esc(o.name)} — Fadi Pierre Saati</title>`);
+    write(`hero-options/${i + 1}/index.html`, html);
+  });
+  const list = opts
+    .map((o, i) => `<li><a class="hx-pick" href="${a(`/hero-options/${i + 1}/`)}"><span class="hx-pick-n">0${i + 1}</span><span class="hx-pick-name">${esc(o.name)}</span><span class="hx-pick-idea">${esc(o.idea)}</span></a></li>`)
+    .join('');
+  let index = shell(l, '/', {
+    title: 'Hero animation options — Fadi Pierre Saati',
+    description: 'Animated options for the Home hero banner.',
+    body: `<section class="band dark"><div class="wrap sec page-top"><h1 class="h1">Hero animation options</h1><p class="lead-p">Six directions derived from the Dribbble web-animation shots. Each is a full copy of the Home page; the switcher at the top jumps between them.</p><ol class="hx-picks">${list}</ol></div></section>`,
+  });
+  index = index.replace('</head>', `<link rel="stylesheet" href="${css}" />\n<meta name="robots" content="noindex" />\n</head>`);
+  write('hero-options/index.html', index);
+  console.log(`Hero options lab: ${opts.length} options → dist/hero-options/`);
+}
+
 build();
+heroLab();
