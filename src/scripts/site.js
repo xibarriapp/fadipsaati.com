@@ -67,67 +67,94 @@
     }),
   );
 
-  // ----- Hero coverflow: 3D cards turning to the centre (auto-plays; pauses on hover/focus) -----
-  const cf = $('.cf');
-  if (cf) {
-    const cards = $$('.cf-card', cf);
-    const caps = $$('.cf-cap', cf);
-    const n = cards.length;
-    const ms = Number(cf.dataset.auto || 4000);
+  // ----- Hero "Spotlight": auto-playing slides (pause on hover/focus), pointer parallax, scroll depth -----
+  const sp = $('.sp');
+  if (sp) {
+    const slides = $$('.sp-slide', sp);
+    const caps = $$('.sp-cap', sp);
+    const bars = $$('.sp-bar', sp);
+    const n = slides.length;
+    const ms = Number(sp.dataset.auto || 4500);
+    sp.style.setProperty('--dur', `${ms}ms`);
     let cur = 0;
     let timer = null;
     let hold = false;
     const show = (i) => {
+      const prev = cur;
       cur = (i + n) % n;
-      cards.forEach((c, k) => {
-        let o = k - cur;
-        if (o > n / 2) o -= n;
-        if (o < -n / 2) o += n;
-        c.style.setProperty('--o', o);
-        c.style.setProperty('--a', Math.abs(o));
-        c.toggleAttribute('data-hidden', Math.abs(o) > 2);
-        c.tabIndex = o === 0 ? 0 : -1;
-        c.setAttribute('aria-hidden', String(o !== 0));
+      slides.forEach((s, k) => {
+        s.classList.toggle('was', k === prev && k !== cur);
+        s.classList.toggle('is-on', k === cur);
+        s.tabIndex = k === cur ? 0 : -1;
+        s.setAttribute('aria-hidden', String(k !== cur));
       });
       caps.forEach((x, k) => {
         x.classList.toggle('is-on', k === cur);
         x.tabIndex = k === cur ? 0 : -1;
         x.setAttribute('aria-hidden', String(k !== cur));
       });
+      bars.forEach((b, k) => {
+        b.classList.remove('is-on');
+        b.classList.toggle('done', k < cur);
+      });
+      void sp.offsetWidth; // restart the progress fill
+      bars[cur]?.classList.add('is-on');
     };
     const tick = () => {
       clearTimeout(timer);
       if (!reduceMotion && !hold && !document.hidden) timer = setTimeout(() => (show(cur + 1), tick()), ms);
     };
     const go = (i) => (show(i), tick());
-    cards.forEach((c, k) =>
-      c.addEventListener('click', (e) => {
-        if (k !== cur) {
-          e.preventDefault();
-          go(k);
-        }
-      }),
-    );
-    $$('.cf-arrow', cf).forEach((b) => b.addEventListener('click', () => go(cur + Number(b.dataset.dir))));
-    cf.addEventListener('keydown', (e) => {
+    $$('.sp-arrow', sp).forEach((b) => b.addEventListener('click', () => go(cur + Number(b.dataset.dir))));
+    bars.forEach((b, k) => b.addEventListener('click', () => go(k)));
+    const stage = $('.sp-stage', sp);
+    stage.addEventListener('keydown', (e) => {
       if (e.key === 'ArrowRight') go(cur + 1);
       if (e.key === 'ArrowLeft') go(cur - 1);
     });
-    // Swipe on touch screens.
     let x0 = null;
-    cf.addEventListener('touchstart', (e) => (x0 = e.touches[0].clientX), { passive: true });
-    cf.addEventListener('touchend', (e) => {
+    stage.addEventListener('touchstart', (e) => (x0 = e.touches[0].clientX), { passive: true });
+    stage.addEventListener('touchend', (e) => {
       if (x0 === null) return;
       const dx = e.changedTouches[0].clientX - x0;
       if (Math.abs(dx) > 40) go(cur + (dx < 0 ? 1 : -1));
       x0 = null;
     });
-    const pause = (v) => () => ((hold = v), v ? clearTimeout(timer) : tick());
-    cf.addEventListener('mouseenter', pause(true));
-    cf.addEventListener('mouseleave', pause(false));
-    cf.addEventListener('focusin', pause(true));
-    cf.addEventListener('focusout', pause(false));
+    const pause = (v) => () => {
+      hold = v;
+      sp.classList.toggle('hold', v);
+      v ? clearTimeout(timer) : tick();
+    };
+    stage.addEventListener('mouseenter', pause(true));
+    stage.addEventListener('mouseleave', pause(false));
+    sp.addEventListener('focusin', pause(true));
+    sp.addEventListener('focusout', pause(false));
     document.addEventListener('visibilitychange', tick);
+    if (!reduceMotion) {
+      // Pointer parallax (fine pointers only) and scroll-linked depth, batched per frame.
+      let raf = 0;
+      let mx = 0;
+      let my = 0;
+      const paint = () => {
+        raf = 0;
+        const r = sp.getBoundingClientRect();
+        const k = Math.max(0, Math.min(1, -r.top / (r.height * 0.75)));
+        sp.style.setProperty('--sp', k.toFixed(3));
+        sp.style.setProperty('--mx', mx.toFixed(3));
+        sp.style.setProperty('--my', my.toFixed(3));
+      };
+      const ask = () => raf || (raf = requestAnimationFrame(paint));
+      if (window.matchMedia('(pointer: fine)').matches)
+        sp.addEventListener('pointermove', (e) => {
+          const r = sp.getBoundingClientRect();
+          mx = (e.clientX - r.left) / r.width - 0.5;
+          my = (e.clientY - r.top) / r.height - 0.5;
+          ask();
+        });
+      sp.addEventListener('pointerleave', () => ((mx = 0), (my = 0), ask()));
+      addEventListener('scroll', ask, { passive: true });
+      ask();
+    }
     show(0);
     tick();
   }

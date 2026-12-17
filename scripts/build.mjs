@@ -7,6 +7,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } fr
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { heroOptions } from './hero-options.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = join(ROOT, 'dist');
@@ -320,34 +321,51 @@ function homePage(l) {
   // Hero slider: the Projects listed in content/site.json → heroSlides (in that order).
   const slides = pick(D.heroSlides, 5);
   const N = slides.length;
-  // Hero: 3D coverflow of the heroSlides (design_system.md → Home hero). Title left on the grid.
+  // Hero "Spotlight" (design_system.md → Home hero; from the Dribbble web-animation references):
+  // blur-in headline, one project in a lit frame in the centre, other projects floating around it
+  // (mouse parallax), an oversized wordmark behind, and scroll-linked depth.
   const ARROW_L =
     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>';
   const ARROW_R =
     '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>';
-  const cards = slides
-    .map((p, i) => {
-      const o = i > N / 2 ? i - N : i; // start position relative to the first card
-      return `<a class="cf-card" href="${url(l, R.project(p.slug))}" data-i="${i}" style="--o:${o};--a:${Math.abs(o)}" role="group" aria-roledescription="${esc(u.slide)}" aria-label="${i + 1} / ${N}: ${esc(p.title)}"${i === 0 ? '' : ' tabindex="-1" aria-hidden="true"'}${Math.abs(o) > 2 ? ' data-hidden' : ''}><img src="${a(p.hero || p.cover)}" alt="${esc(p.title)}" ${i === 0 ? 'fetchpriority="high"' : i === 1 || i === N - 1 ? '' : 'loading="lazy"'} decoding="async" style="object-position: ${p.hero ? p.heroFocus || '50% 50%' : p.focus}" /></a>`;
-    })
-    .join('\n    ');
+  const blurWords = (text, from = 0) =>
+    String(text)
+      .split(' ')
+      .map((w, i) => `<span class="sp-w" style="--i:${i + from}">${esc(w)}</span>`)
+      .join(' ');
+  const slideImgs = slides
+    .map(
+      (p, i) =>
+        `<a class="sp-slide${i === 0 ? ' is-on' : ''}" href="${url(l, R.project(p.slug))}" role="group" aria-roledescription="${esc(u.slide)}" aria-label="${i + 1} / ${N}: ${esc(p.title)}"${i === 0 ? '' : ' tabindex="-1" aria-hidden="true"'}><img src="${a(p.hero || p.cover)}" alt="${esc(p.title)}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" style="object-position: ${p.hero ? p.heroFocus || '50% 50%' : p.focus || '50% 50%'}" /></a>`,
+    )
+    .join('\n      ');
   const caps = slides
     .map(
       (p, i) =>
-        `<a class="cf-cap${i === 0 ? ' is-on' : ''}" href="${url(l, R.project(p.slug))}"${i === 0 ? '' : ' tabindex="-1" aria-hidden="true"'}><span class="cf-name">${esc(p.title)}</span><span class="cf-kind">${esc(kindLabel(l, p))} — ${esc(t.view)} <span aria-hidden="true">→</span></span></a>`,
+        `<a class="sp-cap${i === 0 ? ' is-on' : ''}" href="${url(l, R.project(p.slug))}"${i === 0 ? '' : ' tabindex="-1" aria-hidden="true"'}><span class="sp-name">${esc(p.title)}</span><span class="sp-kind">${esc(kindLabel(l, p))} — ${esc(t.view)} <span aria-hidden="true">→</span></span></a>`,
     )
     .join('');
-  const body = `<section class="band dark hero"><div class="wrap"><h1 class="hero-title" data-rv="title"><span class="h2 hero-l1">${words(t.heroTitle)}</span><span class="hero-l2">${words(t.heroSub)}</span></h1></div>
-<div class="cf" data-rv="up" role="region" aria-roledescription="${esc(u.carousel)}" aria-label="${esc(t.selected)}" data-auto="4000">
-  <div class="cf-stage">
-    ${cards}
-    <button class="cf-arrow cf-prev" type="button" data-dir="-1" aria-label="${esc(t.prevSlideLbl)}">${ARROW_L}</button>
-    <button class="cf-arrow cf-next" type="button" data-dir="1" aria-label="${esc(t.nextSlideLbl)}">${ARROW_R}</button>
+  const bars = slides.map((p, i) => `<button type="button" class="sp-bar${i === 0 ? ' is-on' : ''}" data-i="${i}" aria-label="${i + 1} / ${N}: ${esc(p.title)}"><i></i></button>`).join('');
+  const floats = pick(D.heroFloats || [], 4)
+    .map((p, i) => `<a class="sp-tile sp-t${i + 1}" href="${url(l, R.project(p.slug))}" tabindex="-1" aria-hidden="true" style="--k:${i}"><img src="${a(p.cover)}" alt="" loading="lazy" decoding="async" style="object-position:${p.focus || '50% 50%'}" /></a>`)
+    .join('');
+  const heroWords = String(t.heroTitle).split(' ').length;
+  const body = `<section class="band dark hero sp" data-auto="4500">
+  <div class="sp-glow" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap sp-head"><h1 class="sp-title"><span class="h2 sp-l1">${blurWords(t.heroTitle)}</span><span class="sp-l2">${blurWords(t.heroSub, heroWords)}</span></h1></div>
+  <div class="sp-stage" role="region" aria-roledescription="${esc(u.carousel)}" aria-label="${esc(t.selected)}">
+    <p class="sp-mark" aria-hidden="true">Fadi Pierre Saati</p>
+    <div class="sp-tiles">${floats}</div>
+    <div class="sp-frame">
+      ${slideImgs}
+    </div>
+    <button class="sp-arrow sp-prev" type="button" data-dir="-1" aria-label="${esc(t.prevSlideLbl)}">${ARROW_L}</button>
+    <button class="sp-arrow sp-next" type="button" data-dir="1" aria-label="${esc(t.nextSlideLbl)}">${ARROW_R}</button>
   </div>
-  <div class="wrap cf-foot">
-    <div class="cf-caps" aria-live="polite">${caps}</div>
+  <div class="wrap sp-foot">
+    <div class="sp-caps" aria-live="polite">${caps}</div>
+    <div class="sp-bars">${bars}</div>
   </div>
-</div>
 </section>
 <section class="band dark ab" aria-labelledby="home-about-title"><div class="wrap">
   <div class="ab-top">
@@ -721,4 +739,42 @@ function build() {
   console.log(`Built ${pages} pages in ${LOCALES.length} languages → dist/`);
 }
 
+
+// ---------- HERO OPTIONS LAB (lab/hero-more branch only — never merged) ----------
+function heroLab() {
+  const l = 'en';
+  const t = D.i18n[l];
+  const slides = pick(D.heroSlides, 5);
+  const css = hashed('src/styles/hero-options.css', 'hero-options.css');
+  const js = hashed('src/scripts/hero-options.js', 'hero-options.js');
+  const opts = heroOptions({ l, t, projects, slides, url, a, esc, R, kindLabel });
+  const home = homePage(l);
+  const heroRe = /<section class="band dark hero sp"[\s\S]*?<\/section>\n/;
+  if (!heroRe.test(home)) throw new Error('hero lab: hero section not found');
+  const nav = (i) =>
+    `<nav class="hx-switch" aria-label="Hero options">${opts
+      .map((o, k) => `<a href="${a(`/hero-options/${k + 1}/`)}"${k === i ? ' aria-current="page"' : ''}>${k + 1} · ${esc(o.name)}</a>`)
+      .join('')}</nav>`;
+  opts.forEach((o, i) => {
+    let html = o.html ? home.replace(heroRe, `${o.html}\n`) : home;
+    html = html.replace(`<script>${LANG_SCRIPT}</script>`, '');
+    html = html.replace('</head>', `<link rel="stylesheet" href="${css}" />\n<script src="${js}" defer></script>\n<meta name="robots" content="noindex" />\n</head>`);
+    html = html.replace('<main id="main">', `<main id="main">\n${nav(i)}`);
+    html = html.replace(/<title>[^<]*<\/title>/, `<title>Hero ${i + 1}: ${esc(o.name)} — Fadi Pierre Saati</title>`);
+    write(`hero-options/${i + 1}/index.html`, html);
+  });
+  const list = opts
+    .map((o, i) => `<li><a class="hx-pick" href="${a(`/hero-options/${i + 1}/`)}"><span class="hx-pick-n">0${i + 1}</span><span class="hx-pick-name">${esc(o.name)}</span><span class="hx-pick-idea">${esc(o.idea)}</span></a></li>`)
+    .join('');
+  let index = shell(l, '/', {
+    title: 'Hero animation options — Fadi Pierre Saati',
+    description: 'Animated options for the Home hero banner.',
+    body: `<section class="band dark"><div class="wrap sec page-top"><h1 class="h1">Hero animation options</h1><p class="lead-p">Six directions derived from the Dribbble web-animation shots. Each is a full copy of the Home page; the switcher at the top jumps between them.</p><ol class="hx-picks">${list}</ol></div></section>`,
+  });
+  index = index.replace('</head>', `<link rel="stylesheet" href="${css}" />\n<meta name="robots" content="noindex" />\n</head>`);
+  write('hero-options/index.html', index);
+  console.log(`Hero options lab: ${opts.length} options → dist/hero-options/`);
+}
+
 build();
+heroLab();
