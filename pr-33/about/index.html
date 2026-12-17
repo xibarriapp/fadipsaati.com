@@ -33,8 +33,8 @@
 <link rel="preload" href="/pr-33/fonts/metropolis-400.woff?v=2" as="font" type="font/woff" crossorigin />
 <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('motion')</script>
 <script>try{var L=["en","es","ca","fr","pt","it"],B="/pr-33",m=document.cookie.match(/(?:^|; )lang=([a-z]{2})/),c=m&&m[1],n=(navigator.languages||[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase()}).filter(function(x){return L.indexOf(x)>=0})[0],t=c&&L.indexOf(c)>=0?c:n,p=location.pathname;if(t&&t!=='en'&&p.indexOf(B)===0)location.replace(B+'/'+t+(p.slice(B.length)||'/')+location.search+location.hash)}catch(e){}</script>
-<link rel="stylesheet" href="/pr-33/_assets/site.2d17e87310.css" />
-<script src="/pr-33/_assets/site.9e01d1e70b.js" defer></script>
+<link rel="stylesheet" href="/pr-33/_assets/site.3fb90a0382.css" />
+<script src="/pr-33/_assets/site.295ba89eae.js" defer></script>
 </head>
 <body data-lang="en">
 <a class="skip" href="#main">Skip to content</a>
@@ -57,7 +57,16 @@
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a class="crumb-link" href="/pr-33/">Home</a><span class="crumb-sep" aria-hidden="true">/</span></li><li><span class="crumb-current" aria-current="page">About</span></li></ol></nav>
 <div class="head-row"><h1 class="h1" data-rv="title"><span class="w" style="--i:0"><span>About</span></span></h1><p class="small head-side" data-rv="up">Senior multidisciplinary graphic designer, UX/UI designer and concept artist.</p></div>
 <div class="ab ab-page">
-  <div class="ab-top">
+  <div class="ab-switch" role="group" aria-label="About" data-rv="up"><button type="button" class="ab-sw is-on" aria-pressed="true" data-side="pro">The professional</button><button type="button" class="ab-sw" aria-pressed="false" data-side="human">Meet the human</button></div>
+  <div class="ab-top ab-side" data-side="human" hidden>
+    <div class="ab-photo"><img src="/pr-33/img/about/casteller.webp" alt="Fadi in the Castellers de Sants shirt and sash, carrying a young casteller on his shoulders" decoding="async" loading="lazy" /></div>
+    <div class="ab-text">
+      <h2 class="h3 ab-human-h">I’m a casteller</h2>
+      <p class="ab-p">Outside the screen, you’ll find me in a casteller shirt. Since 2024 I’ve been part of the Castellers de Sants, building human towers with my colla at festivals across Barcelona, and since 2025 I also join the Muixeranga de Barcelona.</p>
+      <p class="ab-p">Castells are teamwork in its purest form: strength, balance, courage and trust in the people around you. It’s the same spirit I bring to every team I design with, and the reason I created Xibarri, an app for Catalan festivals and traditions.</p>
+    </div>
+  </div>
+  <div class="ab-top ab-side" data-side="pro">
     <div class="ab-photo" data-rv="wipe"><img src="/pr-33/img/about/portrait-01.webp" alt="Fadi Pierre Saati" decoding="async" /></div>
     <div class="ab-text">
       <p class="ab-p" data-rv="up">I am a Senior Multidisciplinary and Multilingual Graphic Designer, UX/UI designer, and concept artist with over 8 years of experience, specializing in creating innovative visual solutions, with expertise in branding, UX/UI design, and art direction.</p>
@@ -76,27 +85,31 @@
 </ol>
 </section>
 <section class="skillset" aria-label="Skills" data-rv="stagger">
-  <div class="skill-col"><h2 class="skill-h">Skills</h2><ul class="chips"><li class="chip">Branding</li><li class="chip">Visual identity</li><li class="chip">UX/UI design</li><li class="chip">User research</li><li class="chip">Design systems</li><li class="chip">Illustration</li><li class="chip">Concept art</li><li class="chip">Character design</li><li class="chip">Art direction</li><li class="chip">Social media design</li><li class="chip">Web design</li><li class="chip">Editorial design</li></ul></div>
-  <div class="skill-col"><h2 class="skill-h">Tools</h2><ul class="chips"><li class="chip">Figma</li><li class="chip">Adobe Illustrator</li><li class="chip">Adobe Photoshop</li><li class="chip">Adobe InDesign</li><li class="chip">Claude Code</li></ul></div>
-  <div class="skill-col"><h2 class="skill-h">Languages</h2><ul class="chips"><li class="chip">French <span>Native</span></li><li class="chip">English <span>Fluent</span></li><li class="chip">Spanish <span>Fluent</span></li><li class="chip">Catalan <span>Fluent</span></li><li class="chip">Arabic <span>Fluent</span></li><li class="chip">Italian <span>Basic</span></li><li class="chip">Portuguese <span>Basic</span></li><li class="chip">Turkish <span>Basic</span></li><li class="chip">Armenian <span>Basic</span></li></ul></div>
+  <div class="skill-col"><h2 class="skill-h">Skills</h2><ul class="chips"><li class="chip">Branding</li><li class="chip">Visual identity</li><li class="chip">UX/UI design</li><li class="chip">User research</li><li class="chip">Design systems</li><li class="chip">Illustration</li><li class="chip">Typography</li><li class="chip">Concept art</li><li class="chip">Character design</li><li class="chip">Art direction</li><li class="chip">Social media design</li><li class="chip">Web design</li><li class="chip">Editorial design</li></ul></div>
+  <div class="skill-col"><h2 class="skill-h">Tools</h2><ul class="chips"><li class="chip">Figma</li><li class="chip">Figma Make</li><li class="chip">Adobe Photoshop</li><li class="chip">Adobe Illustrator</li><li class="chip">Adobe InDesign</li><li class="chip">After Effects</li><li class="chip">Premiere Pro</li><li class="chip">Claude</li><li class="chip">Claude Code</li><li class="chip">Magnific AI</li><li class="chip">Notion</li><li class="chip">Jira</li><li class="chip">HubSpot</li><li class="chip">Meta Business Suite</li></ul></div>
+  <div class="skill-col"><h2 class="skill-h">Languages</h2><ul class="chips"><li class="chip">French <span>Native</span></li><li class="chip">Spanish <span>C1</span></li><li class="chip">English <span>C1</span></li><li class="chip">Arabic <span>C1</span></li><li class="chip">Catalan <span>B1</span></li><li class="chip">Portuguese <span>A1</span></li><li class="chip">Turkish <span>A1</span></li><li class="chip">Italian <span>A1</span></li><li class="chip">Western Armenian <span>A1</span></li></ul></div>
+</section>
+<section class="studies" data-rv="stagger">
+  <div class="study-col"><h2 class="skill-h">Education</h2><ul class="study-list"><li class="study"><span class="study-y">2024</span><span class="study-main"><strong>UX/UI Design</strong> Aspasia Catalunya<em>Higher vocational training</em></span></li><li class="study"><span class="study-y">2019–2020</span><span class="study-main"><strong>Concept Art</strong> LCI Barcelona<em>Master&#39;s degree</em></span></li><li class="study"><span class="study-y">2017–2019</span><span class="study-main"><strong>Fine Arts</strong> Escola Joso<em>Professional course</em></span></li><li class="study"><span class="study-y">2012–2016</span><span class="study-main"><strong>Graphic Design</strong> Notre Dame University<em>University degree</em></span></li></ul></div>
+  <div class="study-col"><h2 class="skill-h">Volunteering</h2><ul class="study-list"><li class="study"><span class="study-y">2024 – Present</span><span class="study-main"><strong>Castellers de Sants</strong></span></li><li class="study"><span class="study-y">2025 – Present</span><span class="study-main"><strong>Muixeranga de Barcelona</strong></span></li><li class="study"><span class="study-y">2024</span><span class="study-main"><strong>Sants3Ràdio</strong></span></li><li class="study"><span class="study-y">2024</span><span class="study-main"><strong>Casal Lambda</strong></span></li><li class="study"><span class="study-y">2024</span><span class="study-main"><strong>Cor Avis</strong></span></li><li class="study"><span class="study-y">2023</span><span class="study-main"><strong>Lliga de Protecció d&#39;Animals i Plantes</strong></span></li></ul></div>
 </section>
 <section class="xp" aria-labelledby="xp-title">
 <h2 class="h3 xp-title" id="xp-title" data-rv="title"><span class="w" style="--i:0"><span>Experience</span></span></h2>
 <ol class="xp-list" data-rv="stagger">
   <li class="xp-item">
-    <p class="xp-when"><span class="xp-num">01</span><time datetime="2022-04">Apr 2022</time> – Present<span>Freelance · Remote</span></p>
+    <p class="xp-when"><span class="xp-num">01</span><time datetime="2022-04">Apr 2022</time> – Present<span>Part-time · Remote</span></p>
     <div class="xp-head"><h3 class="xp-role">Concept Artist, Graphic Designer &amp; UX/UI Designer</h3><p class="xp-co">exwalt</p></div>
-    <ul class="xp-points"><li>Designed characters, environments and props aligned with the creative vision of video games.</li><li>Created moodboards and visual explorations to guide design decisions.</li><li>Researched visual references and trends to enrich the game universe.</li><li>Developed the startup’s brand and identity.</li><li>UI design and illustration for the Steam game “You’re Late”.</li></ul>
+    <ul class="xp-points"><li>Created the startup&#39;s brand identity, presentations, print assets and social media initiatives.</li><li>Moodboards and thumbnails for 3 video game pitches: characters, environments and props on tight deadlines.</li><li>UI design and illustration for the Steam game “You’re Late”.</li></ul>
   </li>
   <li class="xp-item">
     <p class="xp-when"><span class="xp-num">02</span><time datetime="2025-08">Aug 2025</time> – <time datetime="2026-10">Oct 2026</time><span>Full-time · On-site</span></p>
     <div class="xp-head"><h3 class="xp-role">Web &amp; Digital Designer</h3><p class="xp-co">OQtima</p></div>
-    <ul class="xp-points"><li>Multilingual digital assets for Google, AdRoll, Microsoft, Myfxbook, WhatsApp and Forex Factory campaigns in English, Brazilian Portuguese, Spanish and Japanese.</li><li>Print and digital brand materials for international exhibitions.</li><li>Creative projects for Japanese clients, including the brand’s mascot illustration.</li><li>Landing pages from design to code for recurring campaigns, plus new website pages.</li><li>Social media content for Instagram, LinkedIn and X, and email banners for clients and Introducing Brokers.</li></ul>
+    <ul class="xp-points"><li>40+ banners and social assets a month for OQtima&#39;s brand in the forex market.</li><li>Every campaign adapted for 4 language markets (EN/PT/ES/JA) across Myfxbook, FXStreet, Google Ads, AdRoll, Microsoft Ads, HubSpot and TikTok.</li><li>Designed and coded landing pages that reached a 22% conversion rate.</li><li>Mascot illustration for the Japanese market and materials for international exhibitions.</li></ul>
   </li>
   <li class="xp-item">
-    <p class="xp-when"><span class="xp-num">03</span><time datetime="2024-11">Nov 2024</time> – <time datetime="2025-04">Apr 2025</time><span>Full-time · On-site</span></p>
+    <p class="xp-when"><span class="xp-num">03</span><time datetime="2024-11">Nov 2024</time> – <time datetime="2025-04">Apr 2025</time><span>Full-time · Hybrid</span></p>
     <div class="xp-head"><h3 class="xp-role">Graphic Designer</h3><p class="xp-co">Cafler</p></div>
-    <ul class="xp-points"><li>Creative concepts and visual direction for internal campaigns, initiatives and events.</li><li>Brand consistency across internal communications and event materials.</li><li>Videos, newsletters, presentations and digital marketing for 3 countries in English, French and Spanish.</li></ul>
+    <ul class="xp-points"><li>20+ assets a month across social media, presentations, weekly newsletters and motion graphics for 3 markets (ES/FR/UK).</li><li>Created and edited marketing videos for the social media strategy, company events and presentations.</li></ul>
   </li>
   <li class="xp-item">
     <p class="xp-when"><span class="xp-num">04</span><time datetime="2023-11">Nov 2023</time> – <time datetime="2023-12">Dec 2023</time><span>Direct contract · Remote</span></p>
@@ -111,7 +124,7 @@
   <li class="xp-item">
     <p class="xp-when"><span class="xp-num">06</span><time datetime="2022-10">Oct 2022</time> – <time datetime="2023-03">Mar 2023</time><span>Part-time · Remote</span></p>
     <div class="xp-head"><h3 class="xp-role">Digital Graphic Designer</h3><p class="xp-co">Cheeer</p></div>
-    <ul class="xp-points"><li>Graphic pieces for social media, websites, ad campaigns and newsletters.</li><li>Social content that strengthened the brand story and engagement.</li></ul>
+    <ul class="xp-points"><li>Defined the core brand of cheeer.com, an NFT startup and metaverse for sports brands.</li><li>Led the social media visual direction, growing followers by 18%.</li></ul>
   </li>
   <li class="xp-item">
     <p class="xp-when"><span class="xp-num">07</span><time datetime="2022-07">Jul 2022</time> – <time datetime="2022-11">Nov 2022</time><span>Part-time · Remote</span></p>
@@ -119,9 +132,9 @@
     <ul class="xp-points"><li>Custom illustrations for cukies.world and the World Challenge Game NFT.</li><li>Worked with copywriters, planners and community managers on each campaign.</li></ul>
   </li>
   <li class="xp-item">
-    <p class="xp-when"><span class="xp-num">08</span><time datetime="2021-08">Aug 2021</time> – <time datetime="2022-11">Nov 2022</time><span>Freelance · Remote</span></p>
-    <div class="xp-head"><h3 class="xp-role">UX/UI Designer</h3><p class="xp-co">Unicorn Creation</p></div>
-    <ul class="xp-points"><li>Bilingual interfaces aligned with the brand identity, designed to accessibility standards.</li><li>Found friction points and improved the information architecture with data.</li><li>Worked closely with developers and product managers on implementation.</li></ul>
+    <p class="xp-when"><span class="xp-num">08</span><time datetime="2021-08">Aug 2021</time> – <time datetime="2022-11">Nov 2022</time><span>Full-time · Hybrid</span></p>
+    <div class="xp-head"><h3 class="xp-role">UX/UI Designer</h3><p class="xp-co">Unicorn Creations</p></div>
+    <ul class="xp-points"><li>Brand identities and bilingual websites (ES/FR) for 3 B2C/B2B and tech clients, including MB Protect, Trionity and MoveWash.</li><li>Redesigned MoveWash&#39;s booking flow from wireframes to tested prototype, helping online bookings grow 30% after launch.</li></ul>
   </li>
   <li class="xp-item">
     <p class="xp-when"><span class="xp-num">09</span><time datetime="2021-10">Oct 2021</time> – <time datetime="2022-03">Mar 2022</time><span>Internship · Remote</span></p>
@@ -129,9 +142,9 @@
     <ul class="xp-points"><li>Concept art of characters, environments, creatures, props and vehicles.</li><li>Key art and visual proposals with art direction, game design and 3D.</li></ul>
   </li>
   <li class="xp-item">
-    <p class="xp-when"><span class="xp-num">10</span><time datetime="2021-01">Jan 2021</time> – <time datetime="2021-12">Dec 2021</time><span>Freelance · Remote</span></p>
+    <p class="xp-when"><span class="xp-num">10</span><time datetime="2021-01">Jan 2021</time> – <time datetime="2021-12">Dec 2021</time><span>Full-time · Remote</span></p>
     <div class="xp-head"><h3 class="xp-role">Concept Artist</h3><p class="xp-co">El Faro Academy</p></div>
-    <ul class="xp-points"><li>Cinematic illustrations of key game moments for the team and for pitch decks.</li><li>In-game UI, icons, logos and signage that are part of the game world.</li></ul>
+    <ul class="xp-points"><li>Designed the Lost Lanes game logo and full UI visual system with the art director and product designers.</li><li>40+ icons, menus and HUD layouts for desktop (Steam), readable on small screens and consistent across 12 game screens.</li></ul>
   </li>
 </ol>
 </section>
