@@ -55,6 +55,15 @@
 - **About page** (2026-12-14): page title + intro line, then the same **About band** as Home (portrait left;
   both About paragraphs and the odometer numbers right), without the About link. Then **Experience**: one row per role (dates + type · mode | role + company in
   accent | bullet points with accent dashes), one column under 900px. Then the Contact box.
+- **About page** (2026-12-17; references: one-page "About me" sheets in designers' PDF portfolios on LinkedIn):
+  title "About" with an accent asterisk; the band adds a contact block under the photo (city, email, LinkedIn /
+  Behance) and an accent "Hello! I'm" greeting above the name. Then **What I do** (large typographic list, static:
+  no hover effect), then a compact **Résumé**: Experience as a tight list (accent dates, bold role,
+  company · type · mode; each role opens with a +/− to show its results) beside a sidebar with Education,
+  Software (logo tiles from `public/img/tools/<slug>.png`, files supplied by Fadi; two letters when a logo is missing), Languages (6-step level bars, CEFR), Skills (accent slashes) and Volunteering.
+  Closing **Off the screen** part: the castellers' motto "Força, equilibri, valor i seny" in large accent type
+  (Catalan in every language, translated below), the casteller photo (cropped so only Fadi is recognisable) and
+  an "I'm a casteller" text.
 - **Project card:** cover 3:4 + title + subtitle. Hover: a hairline (1px, 0.5px on retina) accent **line draws itself around the
   frame** (clockwise from the top-left, 1.6 s, rewinds on leave) and an accent **underline** on the
   title. No image zoom. (Replaced the earlier glow, 2026-12-04.)
