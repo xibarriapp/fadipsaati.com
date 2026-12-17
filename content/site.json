@@ -3234,7 +3234,6 @@
  },
  "tools": [
   "Figma",
-  "Figma Make",
   "Adobe Photoshop",
   "Adobe Illustrator",
   "Adobe InDesign",
@@ -3450,7 +3449,6 @@
  },
  "toolAbbr": {
   "Figma": "Fg",
-  "Figma Make": "FM",
   "Adobe Photoshop": "Ps",
   "Adobe Illustrator": "Ai",
   "Adobe InDesign": "Id",
