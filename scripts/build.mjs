@@ -561,6 +561,7 @@ function resume(l) {
     ${jobs}
     </ul>
     <p class="rx-earlier"><span>${esc(t.earlierLbl)} · ${esc(D.earlier.years)}</span>${esc(D.earlier.text[l])}</p>
+    <a class="rx-more" href="${LINKEDIN}" target="_blank" rel="noopener">${esc(t.moreLinkedIn)} <span aria-hidden="true">→</span></a>
   </div>
   <aside class="rs-side" data-rv="stagger">
     ${block(t.eduTitle, rows(D.education.map((e) => [e.years, `<strong>${esc(e.field[l])}</strong> <span class="study-school">${esc(e.school)}</span><em>${esc(e.kind[l])}</em>`])))}

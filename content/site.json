@@ -1658,7 +1658,8 @@
    "moreLbl": "Results",
    "cvBtn": "Download CV",
    "cvNote": "PDF, English",
-   "earlierLbl": "Earlier"
+   "earlierLbl": "Earlier",
+   "moreLinkedIn": "More on LinkedIn"
   },
   "fr": {
    "work": "Projets",
@@ -1740,7 +1741,8 @@
    "moreLbl": "Résultats",
    "cvBtn": "Télécharger le CV",
    "cvNote": "PDF, en anglais",
-   "earlierLbl": "Auparavant"
+   "earlierLbl": "Auparavant",
+   "moreLinkedIn": "Plus sur LinkedIn"
   },
   "es": {
    "work": "Proyectos",
@@ -1822,7 +1824,8 @@
    "moreLbl": "Resultados",
    "cvBtn": "Descargar CV",
    "cvNote": "PDF, en inglés",
-   "earlierLbl": "Anteriormente"
+   "earlierLbl": "Anteriormente",
+   "moreLinkedIn": "Más en LinkedIn"
   },
   "ca": {
    "work": "Projectes",
@@ -1904,7 +1907,8 @@
    "moreLbl": "Resultats",
    "cvBtn": "Descarregar CV",
    "cvNote": "PDF, en anglès",
-   "earlierLbl": "Anteriorment"
+   "earlierLbl": "Anteriorment",
+   "moreLinkedIn": "Més a LinkedIn"
   },
   "pt": {
    "work": "Projetos",
@@ -1986,7 +1990,8 @@
    "moreLbl": "Resultados",
    "cvBtn": "Baixar CV",
    "cvNote": "PDF, em inglês",
-   "earlierLbl": "Antes"
+   "earlierLbl": "Antes",
+   "moreLinkedIn": "Mais no LinkedIn"
   },
   "it": {
    "work": "Progetti",
@@ -2068,7 +2073,8 @@
    "moreLbl": "Risultati",
    "cvBtn": "Scarica il CV",
    "cvNote": "PDF, in inglese",
-   "earlierLbl": "In precedenza"
+   "earlierLbl": "In precedenza",
+   "moreLinkedIn": "Altro su LinkedIn"
   }
  },
  "about": {
