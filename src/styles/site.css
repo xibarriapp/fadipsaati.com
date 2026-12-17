@@ -450,9 +450,10 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .off{margin-top:clamp(88px,11vw,160px)}
 .off-motto{margin:0;font-size:clamp(40px,7vw,104px);font-weight:300;line-height:1;letter-spacing:-.03em;color:var(--accent)}
 .off-sub{margin:14px 0 clamp(32px,4vw,56px);color:var(--muted);font-size:15px}
-.off-row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);align-items:end}
-.off-photo{border-radius:16px;overflow:hidden;aspect-ratio:4/5;max-height:640px}
-.off-photo img{width:100%;height:100%;object-fit:cover}
+/* Same columns and gap as the Résumé grid, so the photo lines up with Experience and the text with the sidebar */
+.off-row{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:end}
+.off-photo{border-radius:16px;overflow:hidden;aspect-ratio:6/5}
+.off-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .off-h{margin:0 0 20px}
 @media (max-width:1000px){.do-item,.off-row{grid-template-columns:1fr}}
 .study-list{list-style:none;margin:0;padding:0}
