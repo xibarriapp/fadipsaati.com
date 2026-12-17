@@ -395,6 +395,38 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .ab-p + .ab-p{margin-top:1em}
 /* About page: the same band as Home About, under the page title */
 .ab-page{padding:0}
+/* About page: one-page "About me" sheet feel (2026-12-17, ref. designers' PDF portfolios on LinkedIn) */
+.ast{color:var(--accent);font-weight:300}
+.ab-left{display:flex;flex-direction:column;gap:18px}
+.ab-contact{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--muted)}
+.ab-contact a{color:var(--fg);text-decoration:none}
+.ab-contact a:hover{color:var(--accent)}
+.ab-contact i{font-style:normal;color:var(--accent)}
+.ab-hello{margin:0 0 18px;font-size:clamp(22px,2.2vw,30px);line-height:1.2;color:var(--accent)}
+.ab-hello strong{display:block;font-weight:400;color:var(--fg);font-size:clamp(30px,3.4vw,48px);letter-spacing:-.02em}
+.rs{margin-top:clamp(72px,9vw,128px)}
+.rs-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,80px);align-items:start}
+.rx-list{list-style:none;margin:0;padding:0;border-bottom:1px solid var(--line)}
+.rx{border-top:1px solid var(--line)}
+.rx summary{display:grid;grid-template-columns:150px minmax(0,1fr) 20px;column-gap:20px;row-gap:2px;align-items:baseline;padding:16px 0;cursor:pointer;list-style:none}
+.rx summary::-webkit-details-marker{display:none}
+.rx-when{grid-row:1 / span 2;font-size:13px;color:var(--accent)}
+.rx-role{font-size:17px;font-weight:500;line-height:1.3}
+.rx-co{grid-column:2;font-size:14px;color:var(--muted)}
+.rx-plus{grid-column:3;grid-row:1;position:relative;width:14px;height:14px;align-self:center}
+.rx-plus::before,.rx-plus::after{content:'';position:absolute;left:0;top:6px;width:14px;height:1.5px;background:var(--fg);transition:transform .3s}
+.rx-plus::after{transform:rotate(90deg)}
+.rx[open] .rx-plus::after{transform:rotate(0)}
+.rx summary:hover .rx-role{color:var(--accent)}
+.rx .xp-points{padding:0 0 18px 170px}
+.rs-side{display:flex;flex-direction:column;gap:clamp(28px,3vw,40px)}
+.sw-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:14px 10px}
+.sw{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.sw-ic{display:grid;place-items:center;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;font-size:15px;font-weight:600;color:var(--accent)}
+.sw-n{font-size:11px;line-height:1.25;color:var(--muted)}
+@media (max-width:1000px){.rs-grid{grid-template-columns:1fr}}
+@media (max-width:600px){.rx summary{grid-template-columns:minmax(0,1fr) 20px}.rx-when{grid-row:auto;grid-column:1}.rx-role,.rx-co{grid-column:1}.rx-plus{grid-row:1 / span 3;grid-column:2}.rx .xp-points{padding-left:0}}
+
 /* About page: What I do, Toolbox, Education/Volunteering, Off the screen (2026-12-17) */
 .sec-title{margin:0 0 clamp(24px,3vw,40px)}
 .do{margin-top:clamp(72px,9vw,128px)}
@@ -404,8 +436,6 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .do-h{margin:0;font-size:clamp(28px,4vw,56px);font-weight:300;line-height:1.05;letter-spacing:-.02em;transition:color .3s}
 .do-p{margin:0;font-size:15px;line-height:1.55;color:var(--muted)}
 @media (hover:hover){.do-item:hover{padding-left:16px}.do-item:hover .do-h{color:var(--accent)}}
-.tb{margin-top:clamp(72px,9vw,128px)}
-.tb-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
 .skill-h{margin:0 0 16px;font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .tb-text{margin:0;font-size:clamp(17px,1.4vw,20px);line-height:1.6}
 .tb-text i{font-style:normal;color:var(--accent)}
@@ -424,15 +454,13 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .off-photo{border-radius:16px;overflow:hidden;aspect-ratio:4/5;max-height:640px}
 .off-photo img{width:100%;height:100%;object-fit:cover}
 .off-h{margin:0 0 20px}
-@media (max-width:1000px){.tb-grid{grid-template-columns:1fr}.do-item,.off-row{grid-template-columns:1fr}}
-.studies{margin-top:clamp(56px,7vw,96px);display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(24px,4vw,56px)}
+@media (max-width:1000px){.do-item,.off-row{grid-template-columns:1fr}}
 .study-list{list-style:none;margin:0;padding:0}
 .study{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.45}
 .study:last-child{border-bottom:1px solid var(--line)}
 .study-y{color:var(--muted);font-size:14px}
 .study-main strong{font-weight:500;margin-right:6px}
 .study-main em{display:block;font-style:normal;color:var(--muted);font-size:14px}
-@media (max-width:1000px){.studies{grid-template-columns:1fr}}
 
 /* About page: Experience list (2026-12-14) */
 .xp{margin-top:clamp(72px,9vw,128px)}

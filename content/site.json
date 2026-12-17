@@ -1650,7 +1650,12 @@
    "eduTitle": "Education",
    "volTitle": "Volunteering",
    "toolboxTitle": "Toolbox",
-   "mottoSub": "Strength, balance, courage and good sense: the castellers’ motto."
+   "mottoSub": "Strength, balance, courage and good sense: the castellers’ motto.",
+   "hello": "Hello! I’m",
+   "softwareTitle": "Software",
+   "resumeTitle": "Résumé",
+   "city": "Barcelona, Catalonia",
+   "moreLbl": "Results"
   },
   "fr": {
    "work": "Projets",
@@ -1724,7 +1729,12 @@
    "eduTitle": "Formation",
    "volTitle": "Bénévolat",
    "toolboxTitle": "Boîte à outils",
-   "mottoSub": "Force, équilibre, courage et bon sens : la devise des castellers."
+   "mottoSub": "Force, équilibre, courage et bon sens : la devise des castellers.",
+   "hello": "Bonjour ! Je suis",
+   "softwareTitle": "Logiciels",
+   "resumeTitle": "CV",
+   "city": "Barcelone, Catalogne",
+   "moreLbl": "Résultats"
   },
   "es": {
    "work": "Proyectos",
@@ -1798,7 +1808,12 @@
    "eduTitle": "Formación",
    "volTitle": "Voluntariado",
    "toolboxTitle": "Caja de herramientas",
-   "mottoSub": "Fuerza, equilibrio, valor y sensatez: el lema de los castellers."
+   "mottoSub": "Fuerza, equilibrio, valor y sensatez: el lema de los castellers.",
+   "hello": "¡Hola! Soy",
+   "softwareTitle": "Software",
+   "resumeTitle": "Currículum",
+   "city": "Barcelona, Cataluña",
+   "moreLbl": "Resultados"
   },
   "ca": {
    "work": "Projectes",
@@ -1872,7 +1887,12 @@
    "eduTitle": "Formació",
    "volTitle": "Voluntariat",
    "toolboxTitle": "Caixa d’eines",
-   "mottoSub": "El lema dels castellers."
+   "mottoSub": "El lema dels castellers.",
+   "hello": "Hola! Soc",
+   "softwareTitle": "Programari",
+   "resumeTitle": "Currículum",
+   "city": "Barcelona, Catalunya",
+   "moreLbl": "Resultats"
   },
   "pt": {
    "work": "Projetos",
@@ -1946,7 +1966,12 @@
    "eduTitle": "Formação",
    "volTitle": "Voluntariado",
    "toolboxTitle": "Caixa de ferramentas",
-   "mottoSub": "Força, equilíbrio, coragem e bom senso: o lema dos castellers."
+   "mottoSub": "Força, equilíbrio, coragem e bom senso: o lema dos castellers.",
+   "hello": "Olá! Sou o",
+   "softwareTitle": "Software",
+   "resumeTitle": "Currículo",
+   "city": "Barcelona, Catalunha",
+   "moreLbl": "Resultados"
   },
   "it": {
    "work": "Progetti",
@@ -2020,7 +2045,12 @@
    "eduTitle": "Formazione",
    "volTitle": "Volontariato",
    "toolboxTitle": "Cassetta degli attrezzi",
-   "mottoSub": "Forza, equilibrio, coraggio e buon senso: il motto dei castellers."
+   "mottoSub": "Forza, equilibrio, coraggio e buon senso: il motto dei castellers.",
+   "hello": "Ciao! Sono",
+   "softwareTitle": "Software",
+   "resumeTitle": "Curriculum",
+   "city": "Barcellona, Catalogna",
+   "moreLbl": "Risultati"
   }
  },
  "about": {
@@ -3417,5 +3447,21 @@
     "I castells sono lavoro di squadra allo stato puro: forza, equilibrio, coraggio e fiducia in chi ti sta accanto. È lo stesso spirito che porto in ogni team con cui progetto, e il motivo per cui ho creato Xibarri, un’app per le feste e le tradizioni catalane."
    ]
   }
+ },
+ "toolAbbr": {
+  "Figma": "Fg",
+  "Figma Make": "FM",
+  "Adobe Photoshop": "Ps",
+  "Adobe Illustrator": "Ai",
+  "Adobe InDesign": "Id",
+  "After Effects": "Ae",
+  "Premiere Pro": "Pr",
+  "Claude": "Cl",
+  "Claude Code": "CC",
+  "Magnific AI": "Mg",
+  "Notion": "No",
+  "Jira": "Ji",
+  "HubSpot": "Hs",
+  "Meta Business Suite": "Me"
  }
 }
