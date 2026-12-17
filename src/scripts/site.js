@@ -226,25 +226,6 @@
     v.addEventListener('play', () => vids.forEach((o) => o !== v && !o.paused && o.pause())),
   );
 
-  // ----- About page: "The professional" / "Meet the human" switch -----
-  const sws = $$('.ab-sw');
-  if (sws.length) {
-    const sides = $$('.ab-side');
-    sws.forEach((b) =>
-      b.addEventListener('click', () => {
-        sws.forEach((o) => {
-          const on = o === b;
-          o.classList.toggle('is-on', on);
-          o.setAttribute('aria-pressed', String(on));
-        });
-        sides.forEach((sd) => {
-          sd.hidden = sd.dataset.side !== b.dataset.side;
-          if (!sd.hidden && !reduceMotion) sd.animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 450, easing: 'cubic-bezier(.2,.7,.2,1)' });
-        });
-      }),
-    );
-  }
-
   // ----- Tag filter on the Projects page -----
   const tagbar = $('.tagbar');
   if (tagbar) {

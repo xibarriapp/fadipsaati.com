@@ -508,8 +508,8 @@ function experience(l) {
   const items = [...D.experience]
     .sort((x, y) => key(y).localeCompare(key(x)))
     .map(
-      (x, i) => `<li class="xp-item">
-    <p class="xp-when"><span class="xp-num">${String(i + 1).padStart(2, '0')}</span><time datetime="${x.start}">${esc(when(x.start))}</time> – ${x.end ? `<time datetime="${x.end}">${esc(when(x.end))}</time>` : esc(t.present)}<span>${esc(x.type[l])} · ${esc(x.mode[l])}</span></p>
+      (x) => `<li class="xp-item">
+    <p class="xp-when"><time datetime="${x.start}">${esc(when(x.start))}</time> – ${x.end ? `<time datetime="${x.end}">${esc(when(x.end))}</time>` : esc(t.present)}<span>${esc(x.type[l])} · ${esc(x.mode[l])}</span></p>
     <div class="xp-head"><h3 class="xp-role">${esc(x.role[l])}</h3><p class="xp-co">${esc(x.company)}</p></div>
     <ul class="xp-points">${x.points[l].map((pt) => `<li>${esc(pt)}</li>`).join('')}</ul>
   </li>`,
@@ -523,52 +523,69 @@ function experience(l) {
 </section>`;
 }
 
-/** About page: four numbered strengths (content/site.json "bring"). */
+/** About page: what Fadi does, as a large typographic list (content/site.json "bring"). */
 function bring(l) {
   const t = D.i18n[l];
-  return `<section class="bring" aria-labelledby="bring-title">
-<h2 class="h3 sec-title" id="bring-title" data-rv="title">${words(t.bringTitle)}</h2>
-<ol class="bring-list" data-rv="stagger">
-  ${D.bring
-    .map(
-      (b, i) => `<li class="bring-item"><span class="bring-num">${String(i + 1).padStart(3, '0')}</span><h3 class="bring-h">${esc(b.title[l])}</h3><p class="bring-p">${esc(b.text[l])}</p></li>`,
-    )
-    .join('\n  ')}
-</ol>
+  return `<section class="do" aria-labelledby="do-title">
+<h2 class="h3 sec-title" id="do-title" data-rv="title">${words(t.bringTitle)}</h2>
+<ul class="do-list" data-rv="stagger">
+  ${D.bring.map((b) => `<li class="do-item"><h3 class="do-h">${esc(b.title[l])}</h3><p class="do-p">${esc(b.text[l])}</p></li>`).join('\n  ')}
+</ul>
+</section>`;
+}
+
+/** About page: skills and tools as slash-separated text; languages with a level bar (A1 → C2, native full). */
+function toolbox(l) {
+  const t = D.i18n[l];
+  const names = new Intl.DisplayNames([HTML_LANG[l]], { type: 'language' });
+  const cap = (s) => s.charAt(0).toLocaleUpperCase(HTML_LANG[l]) + s.slice(1);
+  const langName = (g) => (g.name ? g.name[l] : cap(names.of(g.code)));
+  const STEP = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6, native: 6 };
+  const slashed = (xs) => `<p class="tb-text">${xs.map(esc).join('<i aria-hidden="true"> / </i><span class="sr">, </span>')}</p>`;
+  const langs = D.languages
+    .map((g) => {
+      const n = STEP[g.level] || 1;
+      const label = g.level === 'native' ? t.lvNative : g.level;
+      return `<li class="lg"><span class="lg-name">${esc(langName(g))}</span><span class="lg-bar" aria-hidden="true">${'<b></b>'.repeat(n)}${'<s></s>'.repeat(6 - n)}</span><span class="lg-lv">${esc(label)}</span></li>`;
+    })
+    .join('');
+  return `<section class="tb" aria-labelledby="tb-title">
+<h2 class="h3 sec-title" id="tb-title" data-rv="title">${words(t.toolboxTitle)}</h2>
+<div class="tb-grid" data-rv="stagger">
+  <div><h3 class="skill-h">${esc(t.skillsTitle)}</h3>${slashed(D.skills[l])}</div>
+  <div><h3 class="skill-h">${esc(t.toolsTitle)}</h3>${slashed(D.tools)}</div>
+  <div><h3 class="skill-h">${esc(t.langsTitle)}</h3><ul class="lg-list">${langs}</ul></div>
+</div>
 </section>`;
 }
 
 /** About page: education and volunteering, from Fadi's CV. */
 function studies(l) {
   const t = D.i18n[l];
+  const row = (y, main) => `<li class="study"><span class="study-y">${esc(y)}</span><span class="study-main">${main}</span></li>`;
   return `<section class="studies" data-rv="stagger">
-  <div class="study-col"><h2 class="skill-h">${esc(t.eduTitle)}</h2><ul class="study-list">${D.education
-    .map(
-      (e) => `<li class="study"><span class="study-y">${esc(e.years)}</span><span class="study-main"><strong>${esc(e.field[l])}</strong> ${esc(e.school)}<em>${esc(e.kind[l])}</em></span></li>`,
-    )
+  <div><h2 class="skill-h">${esc(t.eduTitle)}</h2><ul class="study-list">${D.education
+    .map((e) => row(e.years, `<strong>${esc(e.field[l])}</strong> ${esc(e.school)}<em>${esc(e.kind[l])}</em>`))
     .join('')}</ul></div>
-  <div class="study-col"><h2 class="skill-h">${esc(t.volTitle)}</h2><ul class="study-list">${D.volunteering
-    .map(
-      (v) => `<li class="study"><span class="study-y">${esc(v.years.endsWith('–') ? `${v.years} ${t.present}` : v.years)}</span><span class="study-main"><strong>${esc(v.name)}</strong></span></li>`,
-    )
+  <div><h2 class="skill-h">${esc(t.volTitle)}</h2><ul class="study-list">${D.volunteering
+    .map((v) => row(v.years.endsWith('–') ? `${v.years} ${t.present}` : v.years, `<strong>${esc(v.name)}</strong>`))
     .join('')}</ul></div>
 </section>`;
 }
 
-/** About page: skills, tools and languages as tags. Language names come from Intl, in the page's language. */
-function skillset(l) {
-  const t = D.i18n[l];
-  const names = new Intl.DisplayNames([HTML_LANG[l]], { type: 'language' });
-  const cap = (s) => s.charAt(0).toLocaleUpperCase(HTML_LANG[l]) + s.slice(1);
-  const level = (g) => (g.level === 'native' ? t.lvNative : g.level);
-  const langName = (g) => (g.name ? g.name[l] : cap(names.of(g.code)));
-  const chips = (xs) => `<ul class="chips">${xs.map((x) => `<li class="chip">${x}</li>`).join('')}</ul>`;
-  return `<section class="skillset" aria-label="${esc(t.skillsTitle)}" data-rv="stagger">
-  <div class="skill-col"><h2 class="skill-h">${esc(t.skillsTitle)}</h2>${chips(D.skills[l].map(esc))}</div>
-  <div class="skill-col"><h2 class="skill-h">${esc(t.toolsTitle)}</h2>${chips(D.tools.map(esc))}</div>
-  <div class="skill-col"><h2 class="skill-h">${esc(t.langsTitle)}</h2>${chips(
-    D.languages.map((g) => `${esc(langName(g))} <span>${esc(level(g))}</span>`),
-  )}</div>
+/** About page: the casteller side, closing the page. The motto stays in Catalan in every language. */
+function offscreen(l) {
+  const h = D.human;
+  return `<section class="off" aria-labelledby="off-title">
+  <p class="off-motto" data-rv="title" aria-hidden="true">${words('Força, equilibri, valor i seny')}</p>
+  <p class="off-sub" data-rv="up">${esc(D.i18n[l].mottoSub)}</p>
+  <div class="off-row">
+    <div class="off-photo" data-rv="wipe"><img src="${a(h.photo)}" alt="${esc(h.alt[l])}" loading="lazy" decoding="async" /></div>
+    <div class="off-text" data-rv="up">
+      <h2 class="h3 off-h" id="off-title">${esc(h.title[l])}</h2>
+      ${h.text[l].map((x) => `<p class="ab-p">${esc(x)}</p>`).join('\n      ')}
+    </div>
+  </div>
 </section>`;
 }
 
@@ -578,15 +595,7 @@ function aboutPage(l) {
 ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
 <div class="head-row"><h1 class="h1" data-rv="title">${words(t.about)}</h1><p class="small head-side" data-rv="up">${esc(t.intro)}</p></div>
 <div class="ab ab-page">
-  <div class="ab-switch" role="group" aria-label="${esc(t.about)}" data-rv="up"><button type="button" class="ab-sw is-on" aria-pressed="true" data-side="pro">${esc(t.swPro)}</button><button type="button" class="ab-sw" aria-pressed="false" data-side="human">${esc(t.swHuman)}</button></div>
-  <div class="ab-top ab-side" data-side="human" hidden>
-    <div class="ab-photo"><img src="${a(D.human.photo)}" alt="${esc(D.human.alt[l])}" decoding="async" loading="lazy" /></div>
-    <div class="ab-text">
-      <h2 class="h3 ab-human-h">${esc(D.human.title[l])}</h2>
-      ${D.human.text[l].map((x) => `<p class="ab-p">${esc(x)}</p>`).join('\n      ')}
-    </div>
-  </div>
-  <div class="ab-top ab-side" data-side="pro">
+  <div class="ab-top">
     <div class="ab-photo" data-rv="wipe"><img src="${a(D.portrait)}" alt="Fadi Pierre Saati" decoding="async" /></div>
     <div class="ab-text">
       ${D.about[l].map((x) => `<p class="ab-p" data-rv="up">${esc(x)}</p>`).join('\n      ')}
@@ -595,9 +604,10 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
   </div>
 </div>
 ${bring(l)}
-${skillset(l)}
-${studies(l)}
 ${experience(l)}
+${toolbox(l)}
+${studies(l)}
+${offscreen(l)}
 </div></section>`;
   return shell(l, R.about, { title: `${t.about} — Fadi Pierre Saati`, description: t.seo.aboutDesc, body, image: '/og/about.jpg' });
 }

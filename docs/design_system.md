@@ -55,13 +55,13 @@
 - **About page** (2026-12-14): page title + intro line, then the same **About band** as Home (portrait left;
   both About paragraphs and the odometer numbers right), without the About link. Then **Experience**: one row per role (dates + type · mode | role + company in
   accent | bullet points with accent dashes), one column under 900px. Then the Contact box.
-- **About page, more sections** (2026-12-17, inspired by marcelobacca.com/about/professional): after the band,
-  **What I bring** (4 numbered cards 001–004, 4→2→1 columns), then **Skills / Tools / Languages** as pill
-  tags in 3 columns (languages show their level in muted text), then **Experience** numbered 01–10,
-  current roles first, then newest end date first.
-  Then **Education / Volunteering** (from the 2026 CV) in two lists. Above the band, a **"The professional /
-  Meet the human"** switch (pill toggle, accent when on) swaps the band for the human side: the casteller photo
-  (cropped so only Fadi is recognisable) and an "I'm a casteller" text. Languages show CEFR levels from the CV.
+- **About page sections** (2026-12-17, own take; not a copy of the reference site): after the band,
+  **What I do** — a large typographic list (4 disciplines, 28–56px light titles, description on the right; on hover the
+  row shifts right and the title turns accent); **Experience**; **Toolbox** — skills and tools as text separated by
+  accent slashes, languages as rows with a 6-step level bar (A1→C2, native full) and the CEFR level; **Education /
+  Volunteering** lists from the CV; and a closing **Off the screen** part: the castellers' motto "Força, equilibri,
+  valor i seny" in large accent type (Catalan in every language, translated below), the casteller photo (cropped so
+  only Fadi is recognisable) and an "I'm a casteller" text.
 - **Project card:** cover 3:4 + title + subtitle. Hover: a hairline (1px, 0.5px on retina) accent **line draws itself around the
   frame** (clockwise from the top-left, 1.6 s, rewinds on leave) and an accent **underline** on the
   title. No image zoom. (Replaced the earlier glow, 2026-12-04.)

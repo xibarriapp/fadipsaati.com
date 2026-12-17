@@ -1642,17 +1642,15 @@
     "aboutDesc": "Fadi Pierre Saati: senior multidisciplinary and multilingual graphic designer, UX/UI designer and concept artist in Barcelona, with 8+ years of experience.",
     "contactDesc": "Contact Fadi Pierre Saati, designer in Barcelona, for branding, UX/UI design, illustration or social media projects."
    },
-   "bringTitle": "What I bring",
+   "bringTitle": "What I do",
    "skillsTitle": "Skills",
    "toolsTitle": "Tools",
    "langsTitle": "Languages",
    "lvNative": "Native",
-   "lvFluent": "Fluent",
-   "lvBasic": "Basic",
    "eduTitle": "Education",
    "volTitle": "Volunteering",
-   "swPro": "The professional",
-   "swHuman": "Meet the human"
+   "toolboxTitle": "Toolbox",
+   "mottoSub": "Strength, balance, courage and good sense: the castellers’ motto."
   },
   "fr": {
    "work": "Projets",
@@ -1718,17 +1716,15 @@
     "aboutDesc": "Fadi Pierre Saati : graphiste senior pluridisciplinaire et multilingue, designer UX/UI et concept artist à Barcelone, avec plus de 8 ans d’expérience.",
     "contactDesc": "Contactez Fadi Pierre Saati, designer à Barcelone, pour vos projets de branding, design UX/UI, illustration ou réseaux sociaux."
    },
-   "bringTitle": "Ce que j’apporte",
+   "bringTitle": "Ce que je fais",
    "skillsTitle": "Compétences",
    "toolsTitle": "Outils",
    "langsTitle": "Langues",
    "lvNative": "Langue maternelle",
-   "lvFluent": "Courant",
-   "lvBasic": "Notions",
    "eduTitle": "Formation",
    "volTitle": "Bénévolat",
-   "swPro": "Le professionnel",
-   "swHuman": "L’humain"
+   "toolboxTitle": "Boîte à outils",
+   "mottoSub": "Force, équilibre, courage et bon sens : la devise des castellers."
   },
   "es": {
    "work": "Proyectos",
@@ -1794,17 +1790,15 @@
     "aboutDesc": "Fadi Pierre Saati: diseñador gráfico sénior multidisciplinar y multilingüe, diseñador UX/UI y concept artist en Barcelona, con más de 8 años de experiencia.",
     "contactDesc": "Contacta con Fadi Pierre Saati, diseñador en Barcelona, para proyectos de branding, diseño UX/UI, ilustración o redes sociales."
    },
-   "bringTitle": "Lo que aporto",
+   "bringTitle": "Lo que hago",
    "skillsTitle": "Habilidades",
    "toolsTitle": "Herramientas",
    "langsTitle": "Idiomas",
    "lvNative": "Nativo",
-   "lvFluent": "Fluido",
-   "lvBasic": "Básico",
    "eduTitle": "Formación",
    "volTitle": "Voluntariado",
-   "swPro": "El profesional",
-   "swHuman": "La persona"
+   "toolboxTitle": "Caja de herramientas",
+   "mottoSub": "Fuerza, equilibrio, valor y sensatez: el lema de los castellers."
   },
   "ca": {
    "work": "Projectes",
@@ -1870,17 +1864,15 @@
     "aboutDesc": "Fadi Pierre Saati: dissenyador gràfic sènior multidisciplinari i multilingüe, dissenyador UX/UI i concept artist a Barcelona, amb més de 8 anys d’experiència.",
     "contactDesc": "Contacta amb Fadi Pierre Saati, dissenyador a Barcelona, per a projectes de branding, disseny UX/UI, il·lustració o xarxes socials."
    },
-   "bringTitle": "El que aporto",
+   "bringTitle": "El que faig",
    "skillsTitle": "Habilitats",
    "toolsTitle": "Eines",
    "langsTitle": "Idiomes",
    "lvNative": "Nadiu",
-   "lvFluent": "Fluid",
-   "lvBasic": "Bàsic",
    "eduTitle": "Formació",
    "volTitle": "Voluntariat",
-   "swPro": "El professional",
-   "swHuman": "La persona"
+   "toolboxTitle": "Caixa d’eines",
+   "mottoSub": "El lema dels castellers."
   },
   "pt": {
    "work": "Projetos",
@@ -1946,17 +1938,15 @@
     "aboutDesc": "Fadi Pierre Saati: designer gráfico sênior multidisciplinar e multilíngue, designer UX/UI e concept artist em Barcelona, com mais de 8 anos de experiência.",
     "contactDesc": "Fale com Fadi Pierre Saati, designer em Barcelona, sobre projetos de branding, design UX/UI, ilustração ou redes sociais."
    },
-   "bringTitle": "O que eu trago",
+   "bringTitle": "O que eu faço",
    "skillsTitle": "Habilidades",
    "toolsTitle": "Ferramentas",
    "langsTitle": "Idiomas",
    "lvNative": "Nativo",
-   "lvFluent": "Fluente",
-   "lvBasic": "Básico",
    "eduTitle": "Formação",
    "volTitle": "Voluntariado",
-   "swPro": "O profissional",
-   "swHuman": "A pessoa"
+   "toolboxTitle": "Caixa de ferramentas",
+   "mottoSub": "Força, equilíbrio, coragem e bom senso: o lema dos castellers."
   },
   "it": {
    "work": "Progetti",
@@ -2022,17 +2012,15 @@
     "aboutDesc": "Fadi Pierre Saati: graphic designer senior multidisciplinare e multilingue, UX/UI designer e concept artist a Barcellona, con oltre 8 anni di esperienza.",
     "contactDesc": "Contatta Fadi Pierre Saati, designer a Barcellona, per progetti di branding, UX/UI design, illustrazione o social media."
    },
-   "bringTitle": "Cosa porto",
+   "bringTitle": "Cosa faccio",
    "skillsTitle": "Competenze",
    "toolsTitle": "Strumenti",
    "langsTitle": "Lingue",
    "lvNative": "Madrelingua",
-   "lvFluent": "Fluente",
-   "lvBasic": "Base",
    "eduTitle": "Formazione",
    "volTitle": "Volontariato",
-   "swPro": "Il professionista",
-   "swHuman": "La persona"
+   "toolboxTitle": "Cassetta degli attrezzi",
+   "mottoSub": "Forza, equilibrio, coraggio e buon senso: il motto dei castellers."
   }
  },
  "about": {
