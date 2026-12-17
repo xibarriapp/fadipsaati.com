@@ -503,10 +503,13 @@ function experience(l) {
     const [y, m] = ym.split('-').map(Number);
     return fmt.format(new Date(Date.UTC(y, m - 1, 15)));
   };
-  const items = D.experience
+  // Current roles first, then by end date, newest first.
+  const key = (x) => `${x.end || '9999-99'}|${x.start}`;
+  const items = [...D.experience]
+    .sort((x, y) => key(y).localeCompare(key(x)))
     .map(
-      (x) => `<li class="xp-item">
-    <p class="xp-when"><time datetime="${x.start}">${esc(when(x.start))}</time> – ${x.end ? `<time datetime="${x.end}">${esc(when(x.end))}</time>` : esc(t.present)}<span>${esc(x.type[l])} · ${esc(x.mode[l])}</span></p>
+      (x, i) => `<li class="xp-item">
+    <p class="xp-when"><span class="xp-num">${String(i + 1).padStart(2, '0')}</span><time datetime="${x.start}">${esc(when(x.start))}</time> – ${x.end ? `<time datetime="${x.end}">${esc(when(x.end))}</time>` : esc(t.present)}<span>${esc(x.type[l])} · ${esc(x.mode[l])}</span></p>
     <div class="xp-head"><h3 class="xp-role">${esc(x.role[l])}</h3><p class="xp-co">${esc(x.company)}</p></div>
     <ul class="xp-points">${x.points[l].map((pt) => `<li>${esc(pt)}</li>`).join('')}</ul>
   </li>`,
@@ -517,6 +520,37 @@ function experience(l) {
 <ol class="xp-list" data-rv="stagger">
   ${items}
 </ol>
+</section>`;
+}
+
+/** About page: four numbered strengths (content/site.json "bring"). */
+function bring(l) {
+  const t = D.i18n[l];
+  return `<section class="bring" aria-labelledby="bring-title">
+<h2 class="h3 sec-title" id="bring-title" data-rv="title">${words(t.bringTitle)}</h2>
+<ol class="bring-list" data-rv="stagger">
+  ${D.bring
+    .map(
+      (b, i) => `<li class="bring-item"><span class="bring-num">${String(i + 1).padStart(3, '0')}</span><h3 class="bring-h">${esc(b.title[l])}</h3><p class="bring-p">${esc(b.text[l])}</p></li>`,
+    )
+    .join('\n  ')}
+</ol>
+</section>`;
+}
+
+/** About page: skills, tools and languages as tags. Language names come from Intl, in the page's language. */
+function skillset(l) {
+  const t = D.i18n[l];
+  const names = new Intl.DisplayNames([HTML_LANG[l]], { type: 'language' });
+  const cap = (s) => s.charAt(0).toLocaleUpperCase(HTML_LANG[l]) + s.slice(1);
+  const level = { native: t.lvNative, fluent: t.lvFluent, basic: t.lvBasic };
+  const chips = (xs) => `<ul class="chips">${xs.map((x) => `<li class="chip">${x}</li>`).join('')}</ul>`;
+  return `<section class="skillset" aria-label="${esc(t.skillsTitle)}" data-rv="stagger">
+  <div class="skill-col"><h2 class="skill-h">${esc(t.skillsTitle)}</h2>${chips(D.skills[l].map(esc))}</div>
+  <div class="skill-col"><h2 class="skill-h">${esc(t.toolsTitle)}</h2>${chips(D.tools.map(esc))}</div>
+  <div class="skill-col"><h2 class="skill-h">${esc(t.langsTitle)}</h2>${chips(
+    D.languages.map((g) => `${esc(cap(names.of(g.code)))} <span>${esc(level[g.level])}</span>`),
+  )}</div>
 </section>`;
 }
 
@@ -534,6 +568,8 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
     </div>
   </div>
 </div>
+${bring(l)}
+${skillset(l)}
 ${experience(l)}
 </div></section>`;
   return shell(l, R.about, { title: `${t.about} — Fadi Pierre Saati`, description: t.seo.aboutDesc, body, image: '/og/about.jpg' });

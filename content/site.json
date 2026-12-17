@@ -1641,7 +1641,14 @@
     "workDesc": "Branding, UX/UI, illustration, social media and art direction projects by Fadi Pierre Saati, designer in Barcelona.",
     "aboutDesc": "Fadi Pierre Saati: senior multidisciplinary and multilingual graphic designer, UX/UI designer and concept artist in Barcelona, with 8+ years of experience.",
     "contactDesc": "Contact Fadi Pierre Saati, designer in Barcelona, for branding, UX/UI design, illustration or social media projects."
-   }
+   },
+   "bringTitle": "What I bring",
+   "skillsTitle": "Skills",
+   "toolsTitle": "Tools",
+   "langsTitle": "Languages",
+   "lvNative": "Native",
+   "lvFluent": "Fluent",
+   "lvBasic": "Basic"
   },
   "fr": {
    "work": "Projets",
@@ -1706,7 +1713,14 @@
     "workDesc": "Projets de branding, UX/UI, illustration, réseaux sociaux et direction artistique de Fadi Pierre Saati, designer à Barcelone.",
     "aboutDesc": "Fadi Pierre Saati : graphiste senior pluridisciplinaire et multilingue, designer UX/UI et concept artist à Barcelone, avec plus de 8 ans d’expérience.",
     "contactDesc": "Contactez Fadi Pierre Saati, designer à Barcelone, pour vos projets de branding, design UX/UI, illustration ou réseaux sociaux."
-   }
+   },
+   "bringTitle": "Ce que j’apporte",
+   "skillsTitle": "Compétences",
+   "toolsTitle": "Outils",
+   "langsTitle": "Langues",
+   "lvNative": "Langue maternelle",
+   "lvFluent": "Courant",
+   "lvBasic": "Notions"
   },
   "es": {
    "work": "Proyectos",
@@ -1771,7 +1785,14 @@
     "workDesc": "Proyectos de branding, UX/UI, ilustración, redes sociales y dirección de arte de Fadi Pierre Saati, diseñador en Barcelona.",
     "aboutDesc": "Fadi Pierre Saati: diseñador gráfico sénior multidisciplinar y multilingüe, diseñador UX/UI y concept artist en Barcelona, con más de 8 años de experiencia.",
     "contactDesc": "Contacta con Fadi Pierre Saati, diseñador en Barcelona, para proyectos de branding, diseño UX/UI, ilustración o redes sociales."
-   }
+   },
+   "bringTitle": "Lo que aporto",
+   "skillsTitle": "Habilidades",
+   "toolsTitle": "Herramientas",
+   "langsTitle": "Idiomas",
+   "lvNative": "Nativo",
+   "lvFluent": "Fluido",
+   "lvBasic": "Básico"
   },
   "ca": {
    "work": "Projectes",
@@ -1836,7 +1857,14 @@
     "workDesc": "Projectes de branding, UX/UI, il·lustració, xarxes socials i direcció d’art de Fadi Pierre Saati, dissenyador a Barcelona.",
     "aboutDesc": "Fadi Pierre Saati: dissenyador gràfic sènior multidisciplinari i multilingüe, dissenyador UX/UI i concept artist a Barcelona, amb més de 8 anys d’experiència.",
     "contactDesc": "Contacta amb Fadi Pierre Saati, dissenyador a Barcelona, per a projectes de branding, disseny UX/UI, il·lustració o xarxes socials."
-   }
+   },
+   "bringTitle": "El que aporto",
+   "skillsTitle": "Habilitats",
+   "toolsTitle": "Eines",
+   "langsTitle": "Idiomes",
+   "lvNative": "Nadiu",
+   "lvFluent": "Fluid",
+   "lvBasic": "Bàsic"
   },
   "pt": {
    "work": "Projetos",
@@ -1901,7 +1929,14 @@
     "workDesc": "Projetos de branding, UX/UI, ilustração, redes sociais e direção de arte de Fadi Pierre Saati, designer em Barcelona.",
     "aboutDesc": "Fadi Pierre Saati: designer gráfico sênior multidisciplinar e multilíngue, designer UX/UI e concept artist em Barcelona, com mais de 8 anos de experiência.",
     "contactDesc": "Fale com Fadi Pierre Saati, designer em Barcelona, sobre projetos de branding, design UX/UI, ilustração ou redes sociais."
-   }
+   },
+   "bringTitle": "O que eu trago",
+   "skillsTitle": "Habilidades",
+   "toolsTitle": "Ferramentas",
+   "langsTitle": "Idiomas",
+   "lvNative": "Nativo",
+   "lvFluent": "Fluente",
+   "lvBasic": "Básico"
   },
   "it": {
    "work": "Progetti",
@@ -1966,7 +2001,14 @@
     "workDesc": "Progetti di branding, UX/UI, illustrazione, social media e art direction di Fadi Pierre Saati, designer a Barcellona.",
     "aboutDesc": "Fadi Pierre Saati: graphic designer senior multidisciplinare e multilingue, UX/UI designer e concept artist a Barcellona, con oltre 8 anni di esperienza.",
     "contactDesc": "Contatta Fadi Pierre Saati, designer a Barcellona, per progetti di branding, UX/UI design, illustrazione o social media."
-   }
+   },
+   "bringTitle": "Cosa porto",
+   "skillsTitle": "Competenze",
+   "toolsTitle": "Strumenti",
+   "langsTitle": "Lingue",
+   "lvNative": "Madrelingua",
+   "lvFluent": "Fluente",
+   "lvBasic": "Base"
   }
  },
  "about": {
@@ -2668,6 +2710,553 @@
      "Illustrazione di tennisti famosi per la copertina di TopSpin 2K25."
     ]
    }
+  },
+  {
+   "company": "Axhorn Games",
+   "start": "2022-10",
+   "end": "2023-07",
+   "type": {
+    "en": "Part-time",
+    "es": "Media jornada",
+    "ca": "Mitja jornada",
+    "fr": "Temps partiel",
+    "pt": "Meio período",
+    "it": "Part-time"
+   },
+   "mode": {
+    "en": "Remote",
+    "es": "Remoto",
+    "ca": "En remot",
+    "fr": "À distance",
+    "pt": "Remoto",
+    "it": "Da remoto"
+   },
+   "role": {
+    "en": "Concept Artist",
+    "es": "Concept artist",
+    "ca": "Concept artist",
+    "fr": "Concept artist",
+    "pt": "Concept artist",
+    "it": "Concept artist"
+   },
+   "points": {
+    "en": [
+     "Turned scripts and design documents into coherent visual concepts.",
+     "Designed whole visual systems from scratch: civilisations, cultures, architecture and technology.",
+     "Took part in art reviews and dailies with gameplay, narrative and direction."
+    ],
+    "es": [
+     "Convertí guiones y documentos de diseño en conceptos visuales coherentes.",
+     "Diseñé sistemas visuales completos desde cero: civilizaciones, culturas, arquitectura y tecnología.",
+     "Participé en revisiones de arte y dailies con gameplay, narrativa y dirección."
+    ],
+    "ca": [
+     "Vaig convertir guions i documents de disseny en conceptes visuals coherents.",
+     "Vaig dissenyar sistemes visuals complets des de zero: civilitzacions, cultures, arquitectura i tecnologia.",
+     "Vaig participar en revisions d’art i dailies amb gameplay, narrativa i direcció."
+    ],
+    "fr": [
+     "Transformer scénarios et documents de design en concepts visuels cohérents.",
+     "Conception de systèmes visuels complets : civilisations, cultures, architecture et technologie.",
+     "Participation aux revues d’art et dailies avec le gameplay, la narration et la direction."
+    ],
+    "pt": [
+     "Transformei roteiros e documentos de design em conceitos visuais coerentes.",
+     "Criei sistemas visuais completos do zero: civilizações, culturas, arquitetura e tecnologia.",
+     "Participei de revisões de arte e dailies com gameplay, narrativa e direção."
+    ],
+    "it": [
+     "Ho trasformato sceneggiature e documenti di design in concept visivi coerenti.",
+     "Ho progettato interi sistemi visivi da zero: civiltà, culture, architettura e tecnologia.",
+     "Ho partecipato a review artistiche e daily con gameplay, narrativa e direzione."
+    ]
+   }
+  },
+  {
+   "company": "Cheeer",
+   "start": "2022-10",
+   "end": "2023-03",
+   "type": {
+    "en": "Part-time",
+    "es": "Media jornada",
+    "ca": "Mitja jornada",
+    "fr": "Temps partiel",
+    "pt": "Meio período",
+    "it": "Part-time"
+   },
+   "mode": {
+    "en": "Remote",
+    "es": "Remoto",
+    "ca": "En remot",
+    "fr": "À distance",
+    "pt": "Remoto",
+    "it": "Da remoto"
+   },
+   "role": {
+    "en": "Digital Graphic Designer",
+    "es": "Diseñador gráfico digital",
+    "ca": "Dissenyador gràfic digital",
+    "fr": "Graphiste digital",
+    "pt": "Designer gráfico digital",
+    "it": "Graphic designer digitale"
+   },
+   "points": {
+    "en": [
+     "Graphic pieces for social media, websites, ad campaigns and newsletters.",
+     "Social content that strengthened the brand story and engagement."
+    ],
+    "es": [
+     "Piezas gráficas para redes sociales, webs, campañas publicitarias y newsletters.",
+     "Contenido para redes que reforzó el relato de marca y el engagement."
+    ],
+    "ca": [
+     "Peces gràfiques per a xarxes socials, webs, campanyes publicitàries i newsletters.",
+     "Contingut per a xarxes que va reforçar el relat de marca i l’engagement."
+    ],
+    "fr": [
+     "Créations graphiques pour les réseaux sociaux, sites web, campagnes et newsletters.",
+     "Contenus sociaux qui ont renforcé le récit de marque et l’engagement."
+    ],
+    "pt": [
+     "Peças gráficas para redes sociais, sites, campanhas publicitárias e newsletters.",
+     "Conteúdo para redes que reforçou a narrativa da marca e o engajamento."
+    ],
+    "it": [
+     "Grafiche per social media, siti web, campagne pubblicitarie e newsletter.",
+     "Contenuti social che hanno rafforzato il racconto del brand e l’engagement."
+    ]
+   }
+  },
+  {
+   "company": "0x Marketing",
+   "start": "2022-07",
+   "end": "2022-11",
+   "type": {
+    "en": "Part-time",
+    "es": "Media jornada",
+    "ca": "Mitja jornada",
+    "fr": "Temps partiel",
+    "pt": "Meio período",
+    "it": "Part-time"
+   },
+   "mode": {
+    "en": "Remote",
+    "es": "Remoto",
+    "ca": "En remot",
+    "fr": "À distance",
+    "pt": "Remoto",
+    "it": "Da remoto"
+   },
+   "role": {
+    "en": "Graphic Designer & Illustrator",
+    "es": "Diseñador gráfico e ilustrador",
+    "ca": "Dissenyador gràfic i il·lustrador",
+    "fr": "Graphiste et illustrateur",
+    "pt": "Designer gráfico e ilustrador",
+    "it": "Graphic designer e illustratore"
+   },
+   "points": {
+    "en": [
+     "Custom illustrations for cukies.world and the World Challenge Game NFT.",
+     "Worked with copywriters, planners and community managers on each campaign."
+    ],
+    "es": [
+     "Ilustraciones a medida para cukies.world y World Challenge Game NFT.",
+     "Trabajo con copywriters, planners y community managers en cada campaña."
+    ],
+    "ca": [
+     "Il·lustracions a mida per a cukies.world i World Challenge Game NFT.",
+     "Feina amb copywriters, planners i community managers a cada campanya."
+    ],
+    "fr": [
+     "Illustrations sur mesure pour cukies.world et World Challenge Game NFT.",
+     "Travail avec copywriters, planners et community managers sur chaque campagne."
+    ],
+    "pt": [
+     "Ilustrações sob medida para cukies.world e World Challenge Game NFT.",
+     "Trabalho com copywriters, planners e community managers em cada campanha."
+    ],
+    "it": [
+     "Illustrazioni su misura per cukies.world e World Challenge Game NFT.",
+     "Lavoro con copywriter, planner e community manager su ogni campagna."
+    ]
+   }
+  },
+  {
+   "company": "Unicorn Creation",
+   "start": "2021-08",
+   "end": "2022-11",
+   "type": {
+    "en": "Freelance",
+    "es": "Freelance",
+    "ca": "Freelance",
+    "fr": "Freelance",
+    "pt": "Freelance",
+    "it": "Freelance"
+   },
+   "mode": {
+    "en": "Remote",
+    "es": "Remoto",
+    "ca": "En remot",
+    "fr": "À distance",
+    "pt": "Remoto",
+    "it": "Da remoto"
+   },
+   "role": {
+    "en": "UX/UI Designer",
+    "es": "Diseñador UX/UI",
+    "ca": "Dissenyador UX/UI",
+    "fr": "Designer UX/UI",
+    "pt": "Designer UX/UI",
+    "it": "UX/UI designer"
+   },
+   "points": {
+    "en": [
+     "Bilingual interfaces aligned with the brand identity, designed to accessibility standards.",
+     "Found friction points and improved the information architecture with data.",
+     "Worked closely with developers and product managers on implementation."
+    ],
+    "es": [
+     "Interfaces bilingües alineadas con la identidad de marca y con criterios de accesibilidad.",
+     "Detecté puntos de fricción y mejoré la arquitectura de la información con datos.",
+     "Colaboración estrecha con desarrollo y producto en la implementación."
+    ],
+    "ca": [
+     "Interfícies bilingües alineades amb la identitat de marca i amb criteris d’accessibilitat.",
+     "Vaig detectar punts de fricció i millorar l’arquitectura de la informació amb dades.",
+     "Col·laboració estreta amb desenvolupament i producte en la implementació."
+    ],
+    "fr": [
+     "Interfaces bilingues fidèles à l’identité de marque et conformes aux normes d’accessibilité.",
+     "Repérage des points de friction et amélioration de l’architecture de l’information grâce aux données.",
+     "Collaboration étroite avec les développeurs et le produit pour la mise en œuvre."
+    ],
+    "pt": [
+     "Interfaces bilíngues alinhadas à identidade da marca e a padrões de acessibilidade.",
+     "Identifiquei pontos de atrito e melhorei a arquitetura da informação com dados.",
+     "Trabalho próximo com desenvolvimento e produto na implementação."
+    ],
+    "it": [
+     "Interfacce bilingui coerenti con l’identità del brand e conformi agli standard di accessibilità.",
+     "Ho individuato i punti di attrito e migliorato l’architettura dell’informazione con i dati.",
+     "Stretta collaborazione con sviluppatori e product manager nell’implementazione."
+    ]
+   }
+  },
+  {
+   "company": "Landell Games",
+   "start": "2021-10",
+   "end": "2022-03",
+   "type": {
+    "en": "Internship",
+    "es": "Prácticas",
+    "ca": "Pràctiques",
+    "fr": "Stage",
+    "pt": "Estágio",
+    "it": "Tirocinio"
+   },
+   "mode": {
+    "en": "Remote",
+    "es": "Remoto",
+    "ca": "En remot",
+    "fr": "À distance",
+    "pt": "Remoto",
+    "it": "Da remoto"
+   },
+   "role": {
+    "en": "Concept Artist",
+    "es": "Concept artist",
+    "ca": "Concept artist",
+    "fr": "Concept artist",
+    "pt": "Concept artist",
+    "it": "Concept artist"
+   },
+   "points": {
+    "en": [
+     "Concept art of characters, environments, creatures, props and vehicles.",
+     "Key art and visual proposals with art direction, game design and 3D."
+    ],
+    "es": [
+     "Concept art de personajes, escenarios, criaturas, objetos y vehículos.",
+     "Key art y propuestas visuales con dirección de arte, game design y 3D."
+    ],
+    "ca": [
+     "Concept art de personatges, escenaris, criatures, objectes i vehicles.",
+     "Key art i propostes visuals amb direcció d’art, game design i 3D."
+    ],
+    "fr": [
+     "Concept art de personnages, décors, créatures, accessoires et véhicules.",
+     "Key art et propositions visuelles avec la direction artistique, le game design et la 3D."
+    ],
+    "pt": [
+     "Concept art de personagens, cenários, criaturas, objetos e veículos.",
+     "Key art e propostas visuais com direção de arte, game design e 3D."
+    ],
+    "it": [
+     "Concept art di personaggi, ambienti, creature, oggetti e veicoli.",
+     "Key art e proposte visive con art direction, game design e 3D."
+    ]
+   }
+  },
+  {
+   "company": "El Faro Academy",
+   "start": "2021-01",
+   "end": "2021-12",
+   "type": {
+    "en": "Freelance",
+    "es": "Freelance",
+    "ca": "Freelance",
+    "fr": "Freelance",
+    "pt": "Freelance",
+    "it": "Freelance"
+   },
+   "mode": {
+    "en": "Remote",
+    "es": "Remoto",
+    "ca": "En remot",
+    "fr": "À distance",
+    "pt": "Remoto",
+    "it": "Da remoto"
+   },
+   "role": {
+    "en": "Concept Artist",
+    "es": "Concept artist",
+    "ca": "Concept artist",
+    "fr": "Concept artist",
+    "pt": "Concept artist",
+    "it": "Concept artist"
+   },
+   "points": {
+    "en": [
+     "Cinematic illustrations of key game moments for the team and for pitch decks.",
+     "In-game UI, icons, logos and signage that are part of the game world."
+    ],
+    "es": [
+     "Ilustraciones cinematográficas de momentos clave del juego para el equipo y los pitch decks.",
+     "UI del juego, iconos, logotipos y señalética que forman parte del mundo del juego."
+    ],
+    "ca": [
+     "Il·lustracions cinematogràfiques de moments clau del joc per a l’equip i els pitch decks.",
+     "UI del joc, icones, logotips i senyalística que formen part del món del joc."
+    ],
+    "fr": [
+     "Illustrations cinématiques des moments clés du jeu pour l’équipe et les pitch decks.",
+     "UI du jeu, icônes, logos et signalétique intégrés à l’univers du jeu."
+    ],
+    "pt": [
+     "Ilustrações cinematográficas de momentos-chave do jogo para a equipe e os pitch decks.",
+     "UI do jogo, ícones, logotipos e sinalização que fazem parte do mundo do jogo."
+    ],
+    "it": [
+     "Illustrazioni cinematiche dei momenti chiave del gioco per il team e i pitch deck.",
+     "UI di gioco, icone, loghi e segnaletica che fanno parte del mondo di gioco."
+    ]
+   }
+  }
+ ],
+ "bring": [
+  {
+   "title": {
+    "en": "Brand identity",
+    "es": "Identidad de marca",
+    "ca": "Identitat de marca",
+    "fr": "Identité de marque",
+    "pt": "Identidade de marca",
+    "it": "Identità di marca"
+   },
+   "text": {
+    "en": "Logos, visual systems and guidelines that make a brand recognisable in seconds, from startups to football clubs.",
+    "es": "Logotipos, sistemas visuales y manuales que hacen que una marca se reconozca en segundos, de startups a clubes de fútbol.",
+    "ca": "Logotips, sistemes visuals i manuals que fan que una marca es reconegui en segons, de startups a clubs de futbol.",
+    "fr": "Logos, systèmes visuels et chartes qui rendent une marque reconnaissable en quelques secondes, des startups aux clubs de football.",
+    "pt": "Logotipos, sistemas visuais e manuais que tornam uma marca reconhecível em segundos, de startups a clubes de futebol.",
+    "it": "Loghi, sistemi visivi e linee guida che rendono un brand riconoscibile in pochi secondi, dalle startup ai club di calcio."
+   }
+  },
+  {
+   "title": {
+    "en": "UX/UI design",
+    "es": "Diseño UX/UI",
+    "ca": "Disseny UX/UI",
+    "fr": "Design UX/UI",
+    "pt": "Design UX/UI",
+    "it": "UX/UI design"
+   },
+   "text": {
+    "en": "From research and user flows to high-fidelity screens and design systems, for apps and websites.",
+    "es": "De la investigación y los flujos de usuario a pantallas de alta fidelidad y sistemas de diseño, para apps y webs.",
+    "ca": "De la recerca i els fluxos d’usuari a pantalles d’alta fidelitat i sistemes de disseny, per a apps i webs.",
+    "fr": "De la recherche et des parcours utilisateur aux écrans haute fidélité et design systems, pour apps et sites web.",
+    "pt": "Da pesquisa e dos fluxos de usuário a telas de alta fidelidade e design systems, para apps e sites.",
+    "it": "Dalla ricerca e dai flussi utente alle schermate ad alta fedeltà e ai design system, per app e siti web."
+   }
+  },
+  {
+   "title": {
+    "en": "Illustration & concept art",
+    "es": "Ilustración y concept art",
+    "ca": "Il·lustració i concept art",
+    "fr": "Illustration et concept art",
+    "pt": "Ilustração e concept art",
+    "it": "Illustrazione e concept art"
+   },
+   "text": {
+    "en": "Characters, worlds and key art for games and campaigns, like the athletes on the TopSpin 2K25 cover.",
+    "es": "Personajes, mundos y key art para videojuegos y campañas, como los tenistas de la portada de TopSpin 2K25.",
+    "ca": "Personatges, mons i key art per a videojocs i campanyes, com els tennistes de la portada de TopSpin 2K25.",
+    "fr": "Personnages, univers et key art pour jeux vidéo et campagnes, comme les joueurs de la jaquette de TopSpin 2K25.",
+    "pt": "Personagens, mundos e key art para games e campanhas, como os tenistas da capa de TopSpin 2K25.",
+    "it": "Personaggi, mondi e key art per videogiochi e campagne, come i tennisti della copertina di TopSpin 2K25."
+   }
+  },
+  {
+   "title": {
+    "en": "Social media & campaigns",
+    "es": "Redes sociales y campañas",
+    "ca": "Xarxes socials i campanyes",
+    "fr": "Réseaux sociaux et campagnes",
+    "pt": "Redes sociais e campanhas",
+    "it": "Social media e campagne"
+   },
+   "text": {
+    "en": "Posts, carousels, videos, banners and print for brands in several languages and markets.",
+    "es": "Posts, carruseles, vídeos, banners e impresos para marcas en varios idiomas y mercados.",
+    "ca": "Posts, carrusels, vídeos, bàners i impresos per a marques en diversos idiomes i mercats.",
+    "fr": "Posts, carrousels, vidéos, bannières et print pour des marques dans plusieurs langues et marchés.",
+    "pt": "Posts, carrosséis, vídeos, banners e impressos para marcas em vários idiomas e mercados.",
+    "it": "Post, caroselli, video, banner e stampa per brand in più lingue e mercati."
+   }
+  }
+ ],
+ "skills": {
+  "en": [
+   "Branding",
+   "Visual identity",
+   "UX/UI design",
+   "User research",
+   "Design systems",
+   "Illustration",
+   "Concept art",
+   "Character design",
+   "Art direction",
+   "Social media design",
+   "Web design",
+   "Editorial design"
+  ],
+  "es": [
+   "Branding",
+   "Identidad visual",
+   "Diseño UX/UI",
+   "Investigación de usuarios",
+   "Sistemas de diseño",
+   "Ilustración",
+   "Concept art",
+   "Diseño de personajes",
+   "Dirección de arte",
+   "Diseño para redes sociales",
+   "Diseño web",
+   "Diseño editorial"
+  ],
+  "ca": [
+   "Branding",
+   "Identitat visual",
+   "Disseny UX/UI",
+   "Recerca d’usuaris",
+   "Sistemes de disseny",
+   "Il·lustració",
+   "Concept art",
+   "Disseny de personatges",
+   "Direcció d’art",
+   "Disseny per a xarxes socials",
+   "Disseny web",
+   "Disseny editorial"
+  ],
+  "fr": [
+   "Branding",
+   "Identité visuelle",
+   "Design UX/UI",
+   "Recherche utilisateur",
+   "Design systems",
+   "Illustration",
+   "Concept art",
+   "Character design",
+   "Direction artistique",
+   "Design pour les réseaux sociaux",
+   "Web design",
+   "Design éditorial"
+  ],
+  "pt": [
+   "Branding",
+   "Identidade visual",
+   "Design UX/UI",
+   "Pesquisa com usuários",
+   "Design systems",
+   "Ilustração",
+   "Concept art",
+   "Design de personagens",
+   "Direção de arte",
+   "Design para redes sociais",
+   "Web design",
+   "Design editorial"
+  ],
+  "it": [
+   "Branding",
+   "Identità visiva",
+   "UX/UI design",
+   "Ricerca utente",
+   "Design system",
+   "Illustrazione",
+   "Concept art",
+   "Character design",
+   "Art direction",
+   "Social media design",
+   "Web design",
+   "Design editoriale"
+  ]
+ },
+ "tools": [
+  "Figma",
+  "Adobe Illustrator",
+  "Adobe Photoshop",
+  "Adobe InDesign",
+  "Claude Code"
+ ],
+ "languages": [
+  {
+   "code": "fr",
+   "level": "native"
+  },
+  {
+   "code": "en",
+   "level": "fluent"
+  },
+  {
+   "code": "es",
+   "level": "fluent"
+  },
+  {
+   "code": "ca",
+   "level": "fluent"
+  },
+  {
+   "code": "ar",
+   "level": "fluent"
+  },
+  {
+   "code": "it",
+   "level": "basic"
+  },
+  {
+   "code": "pt",
+   "level": "basic"
+  },
+  {
+   "code": "tr",
+   "level": "basic"
+  },
+  {
+   "code": "hy",
+   "level": "basic"
   }
  ]
 }

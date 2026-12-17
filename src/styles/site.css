@@ -395,6 +395,23 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .ab-p + .ab-p{margin-top:1em}
 /* About page: the same band as Home About, under the page title */
 .ab-page{padding:0}
+/* About page: What I bring, skills/tools/languages (2026-12-17) */
+.bring{margin-top:clamp(72px,9vw,128px)}
+.sec-title{margin:0 0 clamp(24px,3vw,40px)}
+.bring-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,28px)}
+.bring-item{border-top:1px solid var(--line);padding-top:20px}
+.bring-num{display:block;font-size:13px;letter-spacing:.08em;color:var(--accent)}
+.bring-h{margin:18px 0 10px;font-size:clamp(20px,1.8vw,26px);font-weight:400;line-height:1.2;letter-spacing:-.01em}
+.bring-p{margin:0;font-size:15px;line-height:1.55;color:var(--muted)}
+.skillset{margin-top:clamp(56px,7vw,96px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.skill-h{margin:0 0 16px;font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px;line-height:1.2}
+.chip span{color:var(--muted);font-size:12px;margin-left:4px}
+@media (max-width:1000px){.bring-list{grid-template-columns:repeat(2,minmax(0,1fr))}.skillset{grid-template-columns:1fr}}
+@media (max-width:600px){.bring-list{grid-template-columns:1fr}}
+.xp-when .xp-num{display:block;margin-bottom:6px;font-size:13px;letter-spacing:.08em;color:var(--accent)}
+
 /* About page: Experience list (2026-12-14) */
 .xp{margin-top:clamp(72px,9vw,128px)}
 .xp-title{margin:0 0 clamp(24px,3vw,40px)}

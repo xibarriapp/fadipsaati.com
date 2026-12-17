@@ -66,6 +66,10 @@ labels were merged or removed at the Author's request.) Tag names are not transl
   in `content/site.json` → `experience` (company, start/end `YYYY-MM`, end `null` = current role shown as “Present”, type, mode, role and bullet points per
   language). Dates are formatted per language by the build. Update it by hand when LinkedIn changes.
 
+- About page extras in `content/site.json`: `bring` (4 strengths, title + text per language), `skills` (per
+  language), `tools` (not translated), `languages` (ISO code + level native/fluent/basic; names come from
+  `Intl.DisplayNames` in the page language). Experience now lists all 10 LinkedIn roles.
+
 ## Contact
 
 - Same as the old site: a **contact form** (Name, Email, Message) plus email, phone and LinkedIn.
