@@ -509,6 +509,16 @@ function bring(l) {
 
 
 
+/** Software tile: the tool's logo if public/img/tools/<slug>.svg|png exists (files supplied by Fadi), else its two letters. */
+const toolIcon = (name) => {
+  const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  for (const ext of ['svg', 'png', 'webp']) {
+    const p = `/img/tools/${slug}.${ext}`;
+    if (existsSync(join(ROOT, 'public', p))) return `<span class="sw-ic sw-logo" aria-hidden="true"><img src="${a(p)}" alt="" loading="lazy" /></span>`;
+  }
+  return `<span class="sw-ic" aria-hidden="true">${esc(D.toolAbbr[name] || name.slice(0, 2))}</span>`;
+};
+
 /** About page: a compact résumé — experience (open a role for its results) beside education, languages,
  *  software, skills and volunteering. Inspired by one-page "About me" sheets in designers' PDF portfolios. */
 function resume(l) {
@@ -547,7 +557,7 @@ function resume(l) {
   </div>
   <aside class="rs-side" data-rv="stagger">
     ${block(t.eduTitle, rows(D.education.map((e) => [e.years, `<strong>${esc(e.field[l])}</strong> ${esc(e.school)}<em>${esc(e.kind[l])}</em>`])))}
-    ${block(t.softwareTitle, `<ul class="sw-list">${D.tools.map((x) => `<li class="sw"><span class="sw-ic" aria-hidden="true">${esc(D.toolAbbr[x] || x.slice(0, 2))}</span><span class="sw-n">${esc(x)}</span></li>`).join('')}</ul>`)}
+    ${block(t.softwareTitle, `<ul class="sw-list">${D.tools.map((x) => `<li class="sw">${toolIcon(x)}<span class="sw-n">${esc(x)}</span></li>`).join('')}</ul>`)}
     ${block(t.langsTitle, `<ul class="lg-list">${langs}</ul>`)}
     ${block(t.skillsTitle, `<p class="tb-text">${D.skills[l].map(esc).join('<i aria-hidden="true"> / </i><span class="sr">, </span>')}</p>`)}
     ${block(t.volTitle, rows(D.volunteering.map((v) => [v.years.endsWith('–') ? `${v.years} ${t.present}` : v.years, `<strong>${esc(v.name)}</strong>`])))}
