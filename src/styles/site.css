@@ -440,11 +440,10 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .sec-title{margin:0 0 clamp(24px,3vw,40px)}
 .do{margin-top:clamp(72px,9vw,128px)}
 .do-list{list-style:none;margin:0;padding:0}
-.do-item{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px clamp(24px,4vw,56px);align-items:baseline;padding:clamp(18px,2.2vw,28px) 0;border-top:1px solid var(--line);transition:padding-left .4s cubic-bezier(.2,.7,.2,1)}
+.do-item{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px clamp(24px,4vw,56px);align-items:baseline;padding:clamp(18px,2.2vw,28px) 0;border-top:1px solid var(--line)}
 .do-item:last-child{border-bottom:1px solid var(--line)}
-.do-h{margin:0;font-size:clamp(28px,4vw,56px);font-weight:300;line-height:1.05;letter-spacing:-.02em;transition:color .3s}
+.do-h{margin:0;font-size:clamp(28px,4vw,56px);font-weight:300;line-height:1.05;letter-spacing:-.02em}
 .do-p{margin:0;font-size:15px;line-height:1.55;color:var(--muted)}
-@media (hover:hover){.do-item:hover{padding-left:16px}.do-item:hover .do-h{color:var(--accent)}}
 .skill-h{margin:0 0 16px;font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .tb-text{margin:0;font-size:clamp(17px,1.4vw,20px);line-height:1.6}
 .tb-text i{font-style:normal;color:var(--accent)}
