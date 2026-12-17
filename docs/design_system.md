@@ -59,6 +59,9 @@
   **What I bring** (4 numbered cards 001–004, 4→2→1 columns), then **Skills / Tools / Languages** as pill
   tags in 3 columns (languages show their level in muted text), then **Experience** numbered 01–10,
   current roles first, then newest end date first.
+  Then **Education / Volunteering** (from the 2026 CV) in two lists. Above the band, a **"The professional /
+  Meet the human"** switch (pill toggle, accent when on) swaps the band for the human side: the casteller photo
+  (cropped so only Fadi is recognisable) and an "I'm a casteller" text. Languages show CEFR levels from the CV.
 - **Project card:** cover 3:4 + title + subtitle. Hover: a hairline (1px, 0.5px on retina) accent **line draws itself around the
   frame** (clockwise from the top-left, 1.6 s, rewinds on leave) and an accent **underline** on the
   title. No image zoom. (Replaced the earlier glow, 2026-12-04.)

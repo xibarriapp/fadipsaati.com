@@ -68,7 +68,9 @@ labels were merged or removed at the Author's request.) Tag names are not transl
 
 - About page extras in `content/site.json`: `bring` (4 strengths, title + text per language), `skills` (per
   language), `tools` (not translated), `languages` (ISO code + level native/fluent/basic; names come from
-  `Intl.DisplayNames` in the page language). Experience now lists all 10 LinkedIn roles.
+  `Intl.DisplayNames` in the page language, or an explicit `name` where Intl has none, e.g. Western Armenian),
+  `education`, `volunteering` and `human` (casteller photo + text). Experience lists all 10 LinkedIn roles; the
+  bullet points and type/mode follow Fadi's 2026 CV where it has them, dates follow LinkedIn.
 
 ## Contact
 

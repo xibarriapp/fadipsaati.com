@@ -538,18 +538,36 @@ function bring(l) {
 </section>`;
 }
 
+/** About page: education and volunteering, from Fadi's CV. */
+function studies(l) {
+  const t = D.i18n[l];
+  return `<section class="studies" data-rv="stagger">
+  <div class="study-col"><h2 class="skill-h">${esc(t.eduTitle)}</h2><ul class="study-list">${D.education
+    .map(
+      (e) => `<li class="study"><span class="study-y">${esc(e.years)}</span><span class="study-main"><strong>${esc(e.field[l])}</strong> ${esc(e.school)}<em>${esc(e.kind[l])}</em></span></li>`,
+    )
+    .join('')}</ul></div>
+  <div class="study-col"><h2 class="skill-h">${esc(t.volTitle)}</h2><ul class="study-list">${D.volunteering
+    .map(
+      (v) => `<li class="study"><span class="study-y">${esc(v.years.endsWith('–') ? `${v.years} ${t.present}` : v.years)}</span><span class="study-main"><strong>${esc(v.name)}</strong></span></li>`,
+    )
+    .join('')}</ul></div>
+</section>`;
+}
+
 /** About page: skills, tools and languages as tags. Language names come from Intl, in the page's language. */
 function skillset(l) {
   const t = D.i18n[l];
   const names = new Intl.DisplayNames([HTML_LANG[l]], { type: 'language' });
   const cap = (s) => s.charAt(0).toLocaleUpperCase(HTML_LANG[l]) + s.slice(1);
-  const level = { native: t.lvNative, fluent: t.lvFluent, basic: t.lvBasic };
+  const level = (g) => (g.level === 'native' ? t.lvNative : g.level);
+  const langName = (g) => (g.name ? g.name[l] : cap(names.of(g.code)));
   const chips = (xs) => `<ul class="chips">${xs.map((x) => `<li class="chip">${x}</li>`).join('')}</ul>`;
   return `<section class="skillset" aria-label="${esc(t.skillsTitle)}" data-rv="stagger">
   <div class="skill-col"><h2 class="skill-h">${esc(t.skillsTitle)}</h2>${chips(D.skills[l].map(esc))}</div>
   <div class="skill-col"><h2 class="skill-h">${esc(t.toolsTitle)}</h2>${chips(D.tools.map(esc))}</div>
   <div class="skill-col"><h2 class="skill-h">${esc(t.langsTitle)}</h2>${chips(
-    D.languages.map((g) => `${esc(cap(names.of(g.code)))} <span>${esc(level[g.level])}</span>`),
+    D.languages.map((g) => `${esc(langName(g))} <span>${esc(level(g))}</span>`),
   )}</div>
 </section>`;
 }
@@ -560,7 +578,15 @@ function aboutPage(l) {
 ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
 <div class="head-row"><h1 class="h1" data-rv="title">${words(t.about)}</h1><p class="small head-side" data-rv="up">${esc(t.intro)}</p></div>
 <div class="ab ab-page">
-  <div class="ab-top">
+  <div class="ab-switch" role="group" aria-label="${esc(t.about)}" data-rv="up"><button type="button" class="ab-sw is-on" aria-pressed="true" data-side="pro">${esc(t.swPro)}</button><button type="button" class="ab-sw" aria-pressed="false" data-side="human">${esc(t.swHuman)}</button></div>
+  <div class="ab-top ab-side" data-side="human" hidden>
+    <div class="ab-photo"><img src="${a(D.human.photo)}" alt="${esc(D.human.alt[l])}" decoding="async" loading="lazy" /></div>
+    <div class="ab-text">
+      <h2 class="h3 ab-human-h">${esc(D.human.title[l])}</h2>
+      ${D.human.text[l].map((x) => `<p class="ab-p">${esc(x)}</p>`).join('\n      ')}
+    </div>
+  </div>
+  <div class="ab-top ab-side" data-side="pro">
     <div class="ab-photo" data-rv="wipe"><img src="${a(D.portrait)}" alt="Fadi Pierre Saati" decoding="async" /></div>
     <div class="ab-text">
       ${D.about[l].map((x) => `<p class="ab-p" data-rv="up">${esc(x)}</p>`).join('\n      ')}
@@ -570,6 +596,7 @@ ${crumbs(l, [{ label: t.home, href: url(l, R.home) }, { label: t.about }])}
 </div>
 ${bring(l)}
 ${skillset(l)}
+${studies(l)}
 ${experience(l)}
 </div></section>`;
   return shell(l, R.about, { title: `${t.about} — Fadi Pierre Saati`, description: t.seo.aboutDesc, body, image: '/og/about.jpg' });

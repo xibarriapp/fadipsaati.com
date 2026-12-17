@@ -1648,7 +1648,11 @@
    "langsTitle": "Languages",
    "lvNative": "Native",
    "lvFluent": "Fluent",
-   "lvBasic": "Basic"
+   "lvBasic": "Basic",
+   "eduTitle": "Education",
+   "volTitle": "Volunteering",
+   "swPro": "The professional",
+   "swHuman": "Meet the human"
   },
   "fr": {
    "work": "Projets",
@@ -1720,7 +1724,11 @@
    "langsTitle": "Langues",
    "lvNative": "Langue maternelle",
    "lvFluent": "Courant",
-   "lvBasic": "Notions"
+   "lvBasic": "Notions",
+   "eduTitle": "Formation",
+   "volTitle": "Bénévolat",
+   "swPro": "Le professionnel",
+   "swHuman": "L’humain"
   },
   "es": {
    "work": "Proyectos",
@@ -1792,7 +1800,11 @@
    "langsTitle": "Idiomas",
    "lvNative": "Nativo",
    "lvFluent": "Fluido",
-   "lvBasic": "Básico"
+   "lvBasic": "Básico",
+   "eduTitle": "Formación",
+   "volTitle": "Voluntariado",
+   "swPro": "El profesional",
+   "swHuman": "La persona"
   },
   "ca": {
    "work": "Projectes",
@@ -1864,7 +1876,11 @@
    "langsTitle": "Idiomes",
    "lvNative": "Nadiu",
    "lvFluent": "Fluid",
-   "lvBasic": "Bàsic"
+   "lvBasic": "Bàsic",
+   "eduTitle": "Formació",
+   "volTitle": "Voluntariat",
+   "swPro": "El professional",
+   "swHuman": "La persona"
   },
   "pt": {
    "work": "Projetos",
@@ -1936,7 +1952,11 @@
    "langsTitle": "Idiomas",
    "lvNative": "Nativo",
    "lvFluent": "Fluente",
-   "lvBasic": "Básico"
+   "lvBasic": "Básico",
+   "eduTitle": "Formação",
+   "volTitle": "Voluntariado",
+   "swPro": "O profissional",
+   "swHuman": "A pessoa"
   },
   "it": {
    "work": "Progetti",
@@ -2008,7 +2028,11 @@
    "langsTitle": "Lingue",
    "lvNative": "Madrelingua",
    "lvFluent": "Fluente",
-   "lvBasic": "Base"
+   "lvBasic": "Base",
+   "eduTitle": "Formazione",
+   "volTitle": "Volontariato",
+   "swPro": "Il professionista",
+   "swHuman": "La persona"
   }
  },
  "about": {
@@ -2460,12 +2484,12 @@
    "start": "2022-04",
    "end": null,
    "type": {
-    "en": "Freelance",
-    "es": "Freelance",
-    "ca": "Freelance",
-    "fr": "Freelance",
-    "pt": "Freelance",
-    "it": "Freelance"
+    "en": "Part-time",
+    "es": "Media jornada",
+    "ca": "Mitja jornada",
+    "fr": "Temps partiel",
+    "pt": "Meio período",
+    "it": "Part-time"
    },
    "mode": {
     "en": "Remote",
@@ -2485,45 +2509,33 @@
    },
    "points": {
     "en": [
-     "Designed characters, environments and props aligned with the creative vision of video games.",
-     "Created moodboards and visual explorations to guide design decisions.",
-     "Researched visual references and trends to enrich the game universe.",
-     "Developed the startup’s brand and identity.",
+     "Created the startup's brand identity, presentations, print assets and social media initiatives.",
+     "Moodboards and thumbnails for 3 video game pitches: characters, environments and props on tight deadlines.",
      "UI design and illustration for the Steam game “You’re Late”."
     ],
     "es": [
-     "Diseño de personajes, escenarios y objetos alineados con la visión creativa de videojuegos.",
-     "Moodboards y exploraciones visuales para guiar las decisiones de diseño.",
-     "Investigación de referencias y tendencias visuales para enriquecer el universo del juego.",
-     "Desarrollo de la marca e identidad de la startup.",
+     "Creación de la identidad de marca de la startup, presentaciones, impresos e iniciativas para redes sociales.",
+     "Moodboards y thumbnails para 3 pitches de videojuegos: personajes, escenarios y objetos con plazos ajustados.",
      "Diseño de interfaz e ilustración para el juego de Steam «You’re Late»."
     ],
     "ca": [
-     "Disseny de personatges, escenaris i objectes alineats amb la visió creativa de videojocs.",
-     "Moodboards i exploracions visuals per guiar les decisions de disseny.",
-     "Recerca de referències i tendències visuals per enriquir l’univers del joc.",
-     "Desenvolupament de la marca i la identitat de la startup.",
+     "Creació de la identitat de marca de la startup, presentacions, impresos i iniciatives per a xarxes socials.",
+     "Moodboards i thumbnails per a 3 pitches de videojocs: personatges, escenaris i objectes amb terminis ajustats.",
      "Disseny d’interfície i il·lustració per al joc de Steam «You’re Late»."
     ],
     "fr": [
-     "Conception de personnages, d’environnements et d’accessoires fidèles à la vision créative de jeux vidéo.",
-     "Moodboards et explorations visuelles pour guider les choix de design.",
-     "Recherche de références et de tendances visuelles pour enrichir l’univers du jeu.",
-     "Création de la marque et de l’identité de la startup.",
+     "Création de l’identité de marque de la startup, présentations, print et initiatives pour les réseaux sociaux.",
+     "Moodboards et thumbnails pour 3 pitchs de jeux vidéo : personnages, décors et accessoires dans des délais serrés.",
      "Design d’interface et illustration pour le jeu Steam « You’re Late »."
     ],
     "pt": [
-     "Design de personagens, cenários e objetos alinhados à visão criativa de videogames.",
-     "Moodboards e explorações visuais para orientar as decisões de design.",
-     "Pesquisa de referências e tendências visuais para enriquecer o universo do jogo.",
-     "Desenvolvimento da marca e identidade da startup.",
+     "Criação da identidade de marca da startup, apresentações, impressos e iniciativas para redes sociais.",
+     "Moodboards e thumbnails para 3 pitches de games: personagens, cenários e objetos com prazos apertados.",
      "Design de interface e ilustração para o jogo da Steam “You’re Late”."
     ],
     "it": [
-     "Design di personaggi, ambienti e oggetti in linea con la visione creativa di videogiochi.",
-     "Moodboard ed esplorazioni visive per guidare le scelte di design.",
-     "Ricerca di riferimenti e tendenze visive per arricchire l’universo di gioco.",
-     "Sviluppo del brand e dell’identità della startup.",
+     "Creazione dell’identità di marca della startup, presentazioni, materiali stampati e iniziative social.",
+     "Moodboard e thumbnail per 3 pitch di videogiochi: personaggi, ambienti e oggetti con scadenze strette.",
      "UI design e illustrazione per il gioco Steam “You’re Late”."
     ]
    }
@@ -2558,46 +2570,40 @@
    },
    "points": {
     "en": [
-     "Multilingual digital assets for Google, AdRoll, Microsoft, Myfxbook, WhatsApp and Forex Factory campaigns in English, Brazilian Portuguese, Spanish and Japanese.",
-     "Print and digital brand materials for international exhibitions.",
-     "Creative projects for Japanese clients, including the brand’s mascot illustration.",
-     "Landing pages from design to code for recurring campaigns, plus new website pages.",
-     "Social media content for Instagram, LinkedIn and X, and email banners for clients and Introducing Brokers."
+     "40+ banners and social assets a month for OQtima's brand in the forex market.",
+     "Every campaign adapted for 4 language markets (EN/PT/ES/JA) across Myfxbook, FXStreet, Google Ads, AdRoll, Microsoft Ads, HubSpot and TikTok.",
+     "Designed and coded landing pages that reached a 22% conversion rate.",
+     "Mascot illustration for the Japanese market and materials for international exhibitions."
     ],
     "es": [
-     "Piezas digitales multilingües para campañas en Google, AdRoll, Microsoft, Myfxbook, WhatsApp y Forex Factory, en inglés, portugués de Brasil, español y japonés.",
-     "Material de marca impreso y digital para ferias internacionales.",
-     "Proyectos creativos para clientes japoneses, incluida la ilustración de la mascota de la marca.",
-     "Landing pages del diseño al código para campañas recurrentes, y nuevas páginas web.",
-     "Contenido para Instagram, LinkedIn y X, y banners de email para clientes e Introducing Brokers."
+     "Más de 40 banners y piezas sociales al mes para la marca de OQtima en el mercado forex.",
+     "Cada campaña adaptada a 4 mercados lingüísticos (EN/PT/ES/JA) en Myfxbook, FXStreet, Google Ads, AdRoll, Microsoft Ads, HubSpot y TikTok.",
+     "Diseño y desarrollo de landing pages con una tasa de conversión del 22%.",
+     "Ilustración de la mascota para el mercado japonés y material para ferias internacionales."
     ],
     "ca": [
-     "Peces digitals multilingües per a campanyes a Google, AdRoll, Microsoft, Myfxbook, WhatsApp i Forex Factory, en anglès, portuguès del Brasil, castellà i japonès.",
-     "Material de marca imprès i digital per a fires internacionals.",
-     "Projectes creatius per a clients japonesos, inclosa la il·lustració de la mascota de la marca.",
-     "Landing pages del disseny al codi per a campanyes recurrents, i noves pàgines web.",
-     "Contingut per a Instagram, LinkedIn i X, i bàners d’email per a clients i Introducing Brokers."
+     "Més de 40 bàners i peces socials al mes per a la marca d’OQtima al mercat forex.",
+     "Cada campanya adaptada a 4 mercats lingüístics (EN/PT/ES/JA) a Myfxbook, FXStreet, Google Ads, AdRoll, Microsoft Ads, HubSpot i TikTok.",
+     "Disseny i desenvolupament de landing pages amb una taxa de conversió del 22%.",
+     "Il·lustració de la mascota per al mercat japonès i material per a fires internacionals."
     ],
     "fr": [
-     "Supports digitaux multilingues pour des campagnes Google, AdRoll, Microsoft, Myfxbook, WhatsApp et Forex Factory, en anglais, portugais du Brésil, espagnol et japonais.",
-     "Supports de marque imprimés et digitaux pour des salons internationaux.",
-     "Projets créatifs pour des clients japonais, dont l’illustration de la mascotte de la marque.",
-     "Landing pages du design au code pour des campagnes récurrentes, et nouvelles pages web.",
-     "Contenus pour Instagram, LinkedIn et X, et bannières e-mail pour les clients et les Introducing Brokers."
+     "Plus de 40 bannières et visuels sociaux par mois pour la marque OQtima sur le marché du forex.",
+     "Chaque campagne adaptée à 4 marchés linguistiques (EN/PT/ES/JA) sur Myfxbook, FXStreet, Google Ads, AdRoll, Microsoft Ads, HubSpot et TikTok.",
+     "Landing pages conçues et codées avec un taux de conversion de 22 %.",
+     "Illustration de la mascotte pour le marché japonais et supports pour des salons internationaux."
     ],
     "pt": [
-     "Peças digitais multilíngues para campanhas no Google, AdRoll, Microsoft, Myfxbook, WhatsApp e Forex Factory, em inglês, português do Brasil, espanhol e japonês.",
-     "Materiais de marca impressos e digitais para feiras internacionais.",
-     "Projetos criativos para clientes japoneses, incluindo a ilustração do mascote da marca.",
-     "Landing pages do design ao código para campanhas recorrentes, além de novas páginas do site.",
-     "Conteúdo para Instagram, LinkedIn e X, e banners de e-mail para clientes e Introducing Brokers."
+     "Mais de 40 banners e peças sociais por mês para a marca OQtima no mercado forex.",
+     "Cada campanha adaptada para 4 mercados de idioma (EN/PT/ES/JA) no Myfxbook, FXStreet, Google Ads, AdRoll, Microsoft Ads, HubSpot e TikTok.",
+     "Landing pages desenhadas e codificadas com taxa de conversão de 22%.",
+     "Ilustração do mascote para o mercado japonês e materiais para feiras internacionais."
     ],
     "it": [
-     "Materiali digitali multilingue per campagne su Google, AdRoll, Microsoft, Myfxbook, WhatsApp e Forex Factory, in inglese, portoghese brasiliano, spagnolo e giapponese.",
-     "Materiali di brand stampati e digitali per fiere internazionali.",
-     "Progetti creativi per clienti giapponesi, inclusa l’illustrazione della mascotte del brand.",
-     "Landing page dal design al codice per campagne ricorrenti, e nuove pagine del sito.",
-     "Contenuti per Instagram, LinkedIn e X, e banner email per clienti e Introducing Broker."
+     "Oltre 40 banner e contenuti social al mese per il brand OQtima nel mercato forex.",
+     "Ogni campagna adattata a 4 mercati linguistici (EN/PT/ES/JA) su Myfxbook, FXStreet, Google Ads, AdRoll, Microsoft Ads, HubSpot e TikTok.",
+     "Landing page progettate e sviluppate con un tasso di conversione del 22%.",
+     "Illustrazione della mascotte per il mercato giapponese e materiali per fiere internazionali."
     ]
    }
   },
@@ -2614,12 +2620,12 @@
     "it": "Tempo pieno"
    },
    "mode": {
-    "en": "On-site",
-    "es": "Presencial",
-    "ca": "Presencial",
-    "fr": "Sur site",
-    "pt": "Presencial",
-    "it": "In sede"
+    "en": "Hybrid",
+    "es": "Híbrido",
+    "ca": "Híbrid",
+    "fr": "Hybride",
+    "pt": "Híbrido",
+    "it": "Ibrido"
    },
    "role": {
     "en": "Graphic Designer",
@@ -2631,34 +2637,28 @@
    },
    "points": {
     "en": [
-     "Creative concepts and visual direction for internal campaigns, initiatives and events.",
-     "Brand consistency across internal communications and event materials.",
-     "Videos, newsletters, presentations and digital marketing for 3 countries in English, French and Spanish."
+     "20+ assets a month across social media, presentations, weekly newsletters and motion graphics for 3 markets (ES/FR/UK).",
+     "Created and edited marketing videos for the social media strategy, company events and presentations."
     ],
     "es": [
-     "Conceptos creativos y dirección visual para campañas internas, iniciativas y eventos.",
-     "Coherencia de marca en la comunicación interna y el material de eventos.",
-     "Vídeos, newsletters, presentaciones y marketing digital para 3 países, en inglés, francés y español."
+     "Más de 20 piezas al mes entre redes sociales, presentaciones, newsletters semanales y motion graphics para 3 mercados (ES/FR/UK).",
+     "Creación y edición de vídeos de marketing para la estrategia en redes, eventos de empresa y presentaciones."
     ],
     "ca": [
-     "Conceptes creatius i direcció visual per a campanyes internes, iniciatives i esdeveniments.",
-     "Coherència de marca en la comunicació interna i el material d’esdeveniments.",
-     "Vídeos, newsletters, presentacions i màrqueting digital per a 3 països, en anglès, francès i castellà."
+     "Més de 20 peces al mes entre xarxes socials, presentacions, newsletters setmanals i motion graphics per a 3 mercats (ES/FR/UK).",
+     "Creació i edició de vídeos de màrqueting per a l’estratègia a xarxes, esdeveniments d’empresa i presentacions."
     ],
     "fr": [
-     "Concepts créatifs et direction visuelle pour des campagnes internes, des initiatives et des événements.",
-     "Cohérence de la marque dans la communication interne et les supports d’événements.",
-     "Vidéos, newsletters, présentations et marketing digital pour 3 pays, en anglais, français et espagnol."
+     "Plus de 20 visuels par mois entre réseaux sociaux, présentations, newsletters hebdomadaires et motion design pour 3 marchés (ES/FR/UK).",
+     "Création et montage de vidéos marketing pour la stratégie sociale, les événements et les présentations."
     ],
     "pt": [
-     "Conceitos criativos e direção visual para campanhas internas, iniciativas e eventos.",
-     "Consistência da marca na comunicação interna e nos materiais de eventos.",
-     "Vídeos, newsletters, apresentações e marketing digital para 3 países, em inglês, francês e espanhol."
+     "Mais de 20 peças por mês entre redes sociais, apresentações, newsletters semanais e motion graphics para 3 mercados (ES/FR/UK).",
+     "Criação e edição de vídeos de marketing para a estratégia de redes, eventos da empresa e apresentações."
     ],
     "it": [
-     "Concept creativi e direzione visiva per campagne interne, iniziative ed eventi.",
-     "Coerenza del brand nella comunicazione interna e nei materiali per eventi.",
-     "Video, newsletter, presentazioni e marketing digitale per 3 paesi, in inglese, francese e spagnolo."
+     "Oltre 20 contenuti al mese tra social, presentazioni, newsletter settimanali e motion graphics per 3 mercati (ES/FR/UK).",
+     "Creazione e montaggio di video marketing per la strategia social, gli eventi aziendali e le presentazioni."
     ]
    }
   },
@@ -2802,28 +2802,28 @@
    },
    "points": {
     "en": [
-     "Graphic pieces for social media, websites, ad campaigns and newsletters.",
-     "Social content that strengthened the brand story and engagement."
+     "Defined the core brand of cheeer.com, an NFT startup and metaverse for sports brands.",
+     "Led the social media visual direction, growing followers by 18%."
     ],
     "es": [
-     "Piezas gráficas para redes sociales, webs, campañas publicitarias y newsletters.",
-     "Contenido para redes que reforzó el relato de marca y el engagement."
+     "Definición de la marca de cheeer.com, startup NFT y metaverso para marcas deportivas.",
+     "Dirección visual de redes sociales, con un crecimiento del 18% en seguidores."
     ],
     "ca": [
-     "Peces gràfiques per a xarxes socials, webs, campanyes publicitàries i newsletters.",
-     "Contingut per a xarxes que va reforçar el relat de marca i l’engagement."
+     "Definició de la marca de cheeer.com, startup NFT i metavers per a marques esportives.",
+     "Direcció visual de xarxes socials, amb un creixement del 18% en seguidors."
     ],
     "fr": [
-     "Créations graphiques pour les réseaux sociaux, sites web, campagnes et newsletters.",
-     "Contenus sociaux qui ont renforcé le récit de marque et l’engagement."
+     "Définition de la marque de cheeer.com, startup NFT et métavers pour les marques sportives.",
+     "Direction visuelle des réseaux sociaux, avec +18 % d’abonnés."
     ],
     "pt": [
-     "Peças gráficas para redes sociais, sites, campanhas publicitárias e newsletters.",
-     "Conteúdo para redes que reforçou a narrativa da marca e o engajamento."
+     "Definição da marca da cheeer.com, startup de NFT e metaverso para marcas esportivas.",
+     "Direção visual das redes sociais, com crescimento de 18% em seguidores."
     ],
     "it": [
-     "Grafiche per social media, siti web, campagne pubblicitarie e newsletter.",
-     "Contenuti social che hanno rafforzato il racconto del brand e l’engagement."
+     "Definizione del brand di cheeer.com, startup NFT e metaverso per brand sportivi.",
+     "Direzione visiva dei social, con una crescita dei follower del 18%."
     ]
    }
   },
@@ -2883,24 +2883,24 @@
    }
   },
   {
-   "company": "Unicorn Creation",
+   "company": "Unicorn Creations",
    "start": "2021-08",
    "end": "2022-11",
    "type": {
-    "en": "Freelance",
-    "es": "Freelance",
-    "ca": "Freelance",
-    "fr": "Freelance",
-    "pt": "Freelance",
-    "it": "Freelance"
+    "en": "Full-time",
+    "es": "Jornada completa",
+    "ca": "Jornada completa",
+    "fr": "Temps plein",
+    "pt": "Tempo integral",
+    "it": "Tempo pieno"
    },
    "mode": {
-    "en": "Remote",
-    "es": "Remoto",
-    "ca": "En remot",
-    "fr": "À distance",
-    "pt": "Remoto",
-    "it": "Da remoto"
+    "en": "Hybrid",
+    "es": "Híbrido",
+    "ca": "Híbrid",
+    "fr": "Hybride",
+    "pt": "Híbrido",
+    "it": "Ibrido"
    },
    "role": {
     "en": "UX/UI Designer",
@@ -2912,34 +2912,28 @@
    },
    "points": {
     "en": [
-     "Bilingual interfaces aligned with the brand identity, designed to accessibility standards.",
-     "Found friction points and improved the information architecture with data.",
-     "Worked closely with developers and product managers on implementation."
+     "Brand identities and bilingual websites (ES/FR) for 3 B2C/B2B and tech clients, including MB Protect, Trionity and MoveWash.",
+     "Redesigned MoveWash's booking flow from wireframes to tested prototype, helping online bookings grow 30% after launch."
     ],
     "es": [
-     "Interfaces bilingües alineadas con la identidad de marca y con criterios de accesibilidad.",
-     "Detecté puntos de fricción y mejoré la arquitectura de la información con datos.",
-     "Colaboración estrecha con desarrollo y producto en la implementación."
+     "Identidades de marca y webs bilingües (ES/FR) para 3 clientes B2C/B2B y tecnológicos, como MB Protect, Trionity y MoveWash.",
+     "Rediseño del flujo de reservas de MoveWash, de wireframes a prototipo testado: las reservas online crecieron un 30% tras el lanzamiento."
     ],
     "ca": [
-     "Interfícies bilingües alineades amb la identitat de marca i amb criteris d’accessibilitat.",
-     "Vaig detectar punts de fricció i millorar l’arquitectura de la informació amb dades.",
-     "Col·laboració estreta amb desenvolupament i producte en la implementació."
+     "Identitats de marca i webs bilingües (ES/FR) per a 3 clients B2C/B2B i tecnològics, com MB Protect, Trionity i MoveWash.",
+     "Redisseny del flux de reserves de MoveWash, de wireframes a prototip testat: les reserves en línia van créixer un 30% després del llançament."
     ],
     "fr": [
-     "Interfaces bilingues fidèles à l’identité de marque et conformes aux normes d’accessibilité.",
-     "Repérage des points de friction et amélioration de l’architecture de l’information grâce aux données.",
-     "Collaboration étroite avec les développeurs et le produit pour la mise en œuvre."
+     "Identités de marque et sites bilingues (ES/FR) pour 3 clients B2C/B2B et tech, dont MB Protect, Trionity et MoveWash.",
+     "Refonte du parcours de réservation de MoveWash, des wireframes au prototype testé : +30 % de réservations en ligne après le lancement."
     ],
     "pt": [
-     "Interfaces bilíngues alinhadas à identidade da marca e a padrões de acessibilidade.",
-     "Identifiquei pontos de atrito e melhorei a arquitetura da informação com dados.",
-     "Trabalho próximo com desenvolvimento e produto na implementação."
+     "Identidades de marca e sites bilíngues (ES/FR) para 3 clientes B2C/B2B e de tecnologia, como MB Protect, Trionity e MoveWash.",
+     "Redesenho do fluxo de reservas da MoveWash, de wireframes a protótipo testado: reservas online cresceram 30% após o lançamento."
     ],
     "it": [
-     "Interfacce bilingui coerenti con l’identità del brand e conformi agli standard di accessibilità.",
-     "Ho individuato i punti di attrito e migliorato l’architettura dell’informazione con i dati.",
-     "Stretta collaborazione con sviluppatori e product manager nell’implementazione."
+     "Identità di marca e siti bilingui (ES/FR) per 3 clienti B2C/B2B e tech, tra cui MB Protect, Trionity e MoveWash.",
+     "Riprogettazione del flusso di prenotazione di MoveWash, dai wireframe al prototipo testato: +30% di prenotazioni online dopo il lancio."
     ]
    }
   },
@@ -3003,12 +2997,12 @@
    "start": "2021-01",
    "end": "2021-12",
    "type": {
-    "en": "Freelance",
-    "es": "Freelance",
-    "ca": "Freelance",
-    "fr": "Freelance",
-    "pt": "Freelance",
-    "it": "Freelance"
+    "en": "Full-time",
+    "es": "Jornada completa",
+    "ca": "Jornada completa",
+    "fr": "Temps plein",
+    "pt": "Tempo integral",
+    "it": "Tempo pieno"
    },
    "mode": {
     "en": "Remote",
@@ -3028,28 +3022,28 @@
    },
    "points": {
     "en": [
-     "Cinematic illustrations of key game moments for the team and for pitch decks.",
-     "In-game UI, icons, logos and signage that are part of the game world."
+     "Designed the Lost Lanes game logo and full UI visual system with the art director and product designers.",
+     "40+ icons, menus and HUD layouts for desktop (Steam), readable on small screens and consistent across 12 game screens."
     ],
     "es": [
-     "Ilustraciones cinematográficas de momentos clave del juego para el equipo y los pitch decks.",
-     "UI del juego, iconos, logotipos y señalética que forman parte del mundo del juego."
+     "Diseño del logotipo del juego Lost Lanes y de todo su sistema visual de UI con el director de arte y los diseñadores de producto.",
+     "Más de 40 iconos, menús y HUD para escritorio (Steam), legibles en pantallas pequeñas y coherentes en 12 pantallas del juego."
     ],
     "ca": [
-     "Il·lustracions cinematogràfiques de moments clau del joc per a l’equip i els pitch decks.",
-     "UI del joc, icones, logotips i senyalística que formen part del món del joc."
+     "Disseny del logotip del joc Lost Lanes i de tot el seu sistema visual d’UI amb el director d’art i els dissenyadors de producte.",
+     "Més de 40 icones, menús i HUD per a escriptori (Steam), llegibles en pantalles petites i coherents en 12 pantalles del joc."
     ],
     "fr": [
-     "Illustrations cinématiques des moments clés du jeu pour l’équipe et les pitch decks.",
-     "UI du jeu, icônes, logos et signalétique intégrés à l’univers du jeu."
+     "Logo du jeu Lost Lanes et système visuel d’UI complet, avec le directeur artistique et les product designers.",
+     "Plus de 40 icônes, menus et HUD pour PC (Steam), lisibles sur petits écrans et cohérents sur 12 écrans du jeu."
     ],
     "pt": [
-     "Ilustrações cinematográficas de momentos-chave do jogo para a equipe e os pitch decks.",
-     "UI do jogo, ícones, logotipos e sinalização que fazem parte do mundo do jogo."
+     "Design do logotipo do jogo Lost Lanes e de todo o sistema visual de UI com o diretor de arte e os product designers.",
+     "Mais de 40 ícones, menus e HUDs para desktop (Steam), legíveis em telas pequenas e consistentes em 12 telas do jogo."
     ],
     "it": [
-     "Illustrazioni cinematiche dei momenti chiave del gioco per il team e i pitch deck.",
-     "UI di gioco, icone, loghi e segnaletica che fanno parte del mondo di gioco."
+     "Logo del gioco Lost Lanes e intero sistema visivo della UI con l’art director e i product designer.",
+     "Oltre 40 icone, menu e HUD per desktop (Steam), leggibili su schermi piccoli e coerenti su 12 schermate di gioco."
     ]
    }
   }
@@ -3136,6 +3130,7 @@
    "User research",
    "Design systems",
    "Illustration",
+   "Typography",
    "Concept art",
    "Character design",
    "Art direction",
@@ -3150,6 +3145,7 @@
    "Investigación de usuarios",
    "Sistemas de diseño",
    "Ilustración",
+   "Tipografía",
    "Concept art",
    "Diseño de personajes",
    "Dirección de arte",
@@ -3164,6 +3160,7 @@
    "Recerca d’usuaris",
    "Sistemes de disseny",
    "Il·lustració",
+   "Tipografia",
    "Concept art",
    "Disseny de personatges",
    "Direcció d’art",
@@ -3178,6 +3175,7 @@
    "Recherche utilisateur",
    "Design systems",
    "Illustration",
+   "Typographie",
    "Concept art",
    "Character design",
    "Direction artistique",
@@ -3192,6 +3190,7 @@
    "Pesquisa com usuários",
    "Design systems",
    "Ilustração",
+   "Tipografia",
    "Concept art",
    "Design de personagens",
    "Direção de arte",
@@ -3206,6 +3205,7 @@
    "Ricerca utente",
    "Design system",
    "Illustrazione",
+   "Tipografia",
    "Concept art",
    "Character design",
    "Art direction",
@@ -3216,47 +3216,218 @@
  },
  "tools": [
   "Figma",
-  "Adobe Illustrator",
+  "Figma Make",
   "Adobe Photoshop",
+  "Adobe Illustrator",
   "Adobe InDesign",
-  "Claude Code"
+  "After Effects",
+  "Premiere Pro",
+  "Claude",
+  "Claude Code",
+  "Magnific AI",
+  "Notion",
+  "Jira",
+  "HubSpot",
+  "Meta Business Suite"
  ],
  "languages": [
   {
    "code": "fr",
-   "level": "native"
-  },
-  {
-   "code": "en",
-   "level": "fluent"
+   "level": "native",
+   "cefr": "C2"
   },
   {
    "code": "es",
-   "level": "fluent"
+   "level": "C1"
   },
   {
-   "code": "ca",
-   "level": "fluent"
+   "code": "en",
+   "level": "C1"
   },
   {
    "code": "ar",
-   "level": "fluent"
+   "level": "C1"
   },
   {
-   "code": "it",
-   "level": "basic"
+   "code": "ca",
+   "level": "B1"
   },
   {
    "code": "pt",
-   "level": "basic"
+   "level": "A1"
   },
   {
    "code": "tr",
-   "level": "basic"
+   "level": "A1"
   },
   {
-   "code": "hy",
-   "level": "basic"
+   "code": "it",
+   "level": "A1"
+  },
+  {
+   "code": "hyw",
+   "level": "A1",
+   "name": {
+    "en": "Western Armenian",
+    "es": "Armenio occidental",
+    "ca": "Armeni occidental",
+    "fr": "Arménien occidental",
+    "pt": "Armênio ocidental",
+    "it": "Armeno occidentale"
+   }
   }
- ]
+ ],
+ "education": [
+  {
+   "field": {
+    "en": "UX/UI Design",
+    "es": "Diseño UX/UI",
+    "ca": "Disseny UX/UI",
+    "fr": "Design UX/UI",
+    "pt": "Design UX/UI",
+    "it": "UX/UI design"
+   },
+   "school": "Aspasia Catalunya",
+   "kind": {
+    "en": "Higher vocational training",
+    "es": "Ciclo formativo de grado superior",
+    "ca": "Cicle formatiu de grau superior",
+    "fr": "Formation professionnelle supérieure",
+    "pt": "Curso técnico superior",
+    "it": "Formazione professionale superiore"
+   },
+   "years": "2024"
+  },
+  {
+   "field": {
+    "en": "Concept Art",
+    "es": "Concept art",
+    "ca": "Concept art",
+    "fr": "Concept art",
+    "pt": "Concept art",
+    "it": "Concept art"
+   },
+   "school": "LCI Barcelona",
+   "kind": {
+    "en": "Master's degree",
+    "es": "Máster",
+    "ca": "Màster",
+    "fr": "Master",
+    "pt": "Mestrado",
+    "it": "Master"
+   },
+   "years": "2019–2020"
+  },
+  {
+   "field": {
+    "en": "Fine Arts",
+    "es": "Bellas artes",
+    "ca": "Belles arts",
+    "fr": "Beaux-arts",
+    "pt": "Belas artes",
+    "it": "Belle arti"
+   },
+   "school": "Escola Joso",
+   "kind": {
+    "en": "Professional course",
+    "es": "Curso profesional",
+    "ca": "Curs professional",
+    "fr": "Cours professionnel",
+    "pt": "Curso profissional",
+    "it": "Corso professionale"
+   },
+   "years": "2017–2019"
+  },
+  {
+   "field": {
+    "en": "Graphic Design",
+    "es": "Diseño gráfico",
+    "ca": "Disseny gràfic",
+    "fr": "Design graphique",
+    "pt": "Design gráfico",
+    "it": "Graphic design"
+   },
+   "school": "Notre Dame University",
+   "kind": {
+    "en": "University degree",
+    "es": "Grado universitario",
+    "ca": "Grau universitari",
+    "fr": "Licence universitaire",
+    "pt": "Graduação",
+    "it": "Laurea"
+   },
+   "years": "2012–2016"
+  }
+ ],
+ "volunteering": [
+  {
+   "name": "Castellers de Sants",
+   "years": "2024 –"
+  },
+  {
+   "name": "Muixeranga de Barcelona",
+   "years": "2025 –"
+  },
+  {
+   "name": "Sants3Ràdio",
+   "years": "2024"
+  },
+  {
+   "name": "Casal Lambda",
+   "years": "2024"
+  },
+  {
+   "name": "Cor Avis",
+   "years": "2024"
+  },
+  {
+   "name": "Lliga de Protecció d'Animals i Plantes",
+   "years": "2023"
+  }
+ ],
+ "human": {
+  "photo": "/img/about/casteller.webp",
+  "alt": {
+   "en": "Fadi in the Castellers de Sants shirt and sash, carrying a young casteller on his shoulders",
+   "es": "Fadi con la camisa y la faja de los Castellers de Sants, con un pequeño casteller a hombros",
+   "ca": "Fadi amb la camisa i la faixa dels Castellers de Sants, amb un petit casteller a les espatlles",
+   "fr": "Fadi avec la chemise et la ceinture des Castellers de Sants, un jeune casteller sur les épaules",
+   "pt": "Fadi com a camisa e a faixa dos Castellers de Sants, com um pequeno casteller nos ombros",
+   "it": "Fadi con la camicia e la fascia dei Castellers de Sants, con un piccolo casteller sulle spalle"
+  },
+  "title": {
+   "en": "I’m a casteller",
+   "es": "Soy casteller",
+   "ca": "Soc casteller",
+   "fr": "Je suis casteller",
+   "pt": "Sou casteller",
+   "it": "Sono casteller"
+  },
+  "text": {
+   "en": [
+    "Outside the screen, you’ll find me in a casteller shirt. Since 2024 I’ve been part of the Castellers de Sants, building human towers with my colla at festivals across Barcelona, and since 2025 I also join the Muixeranga de Barcelona.",
+    "Castells are teamwork in its purest form: strength, balance, courage and trust in the people around you. It’s the same spirit I bring to every team I design with, and the reason I created Xibarri, an app for Catalan festivals and traditions."
+   ],
+   "es": [
+    "Fuera de la pantalla, me encontrarás con la camisa de casteller. Desde 2024 formo parte de los Castellers de Sants, levantando castillos humanos con mi colla en fiestas de toda Barcelona, y desde 2025 también de la Muixeranga de Barcelona.",
+    "Los castells son trabajo en equipo en estado puro: fuerza, equilibrio, valor y confianza en quienes te rodean. Es el mismo espíritu que llevo a cada equipo con el que diseño, y la razón por la que creé Xibarri, una app de fiestas y tradiciones catalanas."
+   ],
+   "ca": [
+    "Fora de la pantalla, em trobaràs amb la camisa de casteller. Des del 2024 formo part dels Castellers de Sants, aixecant castells amb la meva colla a festes de tot Barcelona, i des del 2025 també de la Muixeranga de Barcelona.",
+    "Els castells són treball en equip en estat pur: força, equilibri, valor i seny, i confiança en qui tens al costat. És el mateix esperit que porto a cada equip amb qui dissenyo, i la raó per la qual vaig crear Xibarri, una app de festes i tradicions catalanes."
+   ],
+   "fr": [
+    "En dehors de l’écran, vous me trouverez en chemise de casteller. Depuis 2024, je fais partie des Castellers de Sants et monte des tours humaines avec ma colla lors des fêtes de Barcelone ; depuis 2025, je rejoins aussi la Muixeranga de Barcelona.",
+    "Les castells, c’est le travail d’équipe à l’état pur : force, équilibre, courage et confiance en ceux qui vous entourent. C’est le même esprit que j’apporte à chaque équipe avec qui je conçois, et la raison pour laquelle j’ai créé Xibarri, une app des fêtes et traditions catalanes."
+   ],
+   "pt": [
+    "Fora da tela, você vai me encontrar de camisa de casteller. Desde 2024 faço parte dos Castellers de Sants, erguendo torres humanas com a minha colla em festas por toda Barcelona, e desde 2025 também da Muixeranga de Barcelona.",
+    "Os castells são trabalho em equipe em estado puro: força, equilíbrio, coragem e confiança em quem está ao seu lado. É o mesmo espírito que levo a cada equipe com quem desenho, e o motivo pelo qual criei o Xibarri, um app de festas e tradições catalãs."
+   ],
+   "it": [
+    "Fuori dallo schermo mi trovate con la camicia da casteller. Dal 2024 faccio parte dei Castellers de Sants e costruisco torri umane con la mia colla nelle feste di Barcellona; dal 2025 anche con la Muixeranga de Barcelona.",
+    "I castells sono lavoro di squadra allo stato puro: forza, equilibrio, coraggio e fiducia in chi ti sta accanto. È lo stesso spirito che porto in ogni team con cui progetto, e il motivo per cui ho creato Xibarri, un’app per le feste e le tradizioni catalane."
+   ]
+  }
+ }
 }
