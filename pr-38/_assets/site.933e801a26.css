@@ -476,7 +476,7 @@ a.crumb-link{display:inline-flex;align-items:center;color:var(--arrow);text-deco
 .study:last-child{border-bottom:1px solid var(--line)}
 .study-y{color:var(--muted);font-size:14px}
 .study-main strong{font-weight:500;margin-right:6px}
-.study-school{color:var(--accent)}
+.study-school{display:block;color:var(--accent)}
 .study-main em{display:block;font-style:normal;color:var(--muted);font-size:14px}
 
 /* About page: Experience list (2026-12-14) */
