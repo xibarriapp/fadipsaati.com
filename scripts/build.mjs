@@ -562,12 +562,14 @@ function resume(l) {
     </ul>
     <p class="rx-earlier"><span>${esc(t.earlierLbl)} · ${esc(D.earlier.years)}</span>${esc(D.earlier.text[l])}</p>
     <a class="rx-more" href="${LINKEDIN}" target="_blank" rel="noopener">${esc(t.moreLinkedIn)} <span aria-hidden="true">→</span></a>
+    <div class="rs-pair">
+      ${block(t.eduTitle, rows(D.education.map((e) => [e.years, `<strong>${esc(e.field[l])}</strong> <span class="study-school">${esc(e.school)}</span><em>${esc(e.kind[l])}</em>`])))}
+      ${block(t.skillsTitle, `<p class="tb-text">${D.skills[l].map(esc).join('<i aria-hidden="true"> / </i><span class="sr">, </span>')}</p>`)}
+    </div>
   </div>
   <aside class="rs-side" data-rv="stagger">
-    ${block(t.eduTitle, rows(D.education.map((e) => [e.years, `<strong>${esc(e.field[l])}</strong> <span class="study-school">${esc(e.school)}</span><em>${esc(e.kind[l])}</em>`])))}
     ${block(t.softwareTitle, `<ul class="sw-list">${D.tools.map((x) => `<li class="sw">${toolIcon(x)}<span class="sw-n">${esc(x)}</span></li>`).join('')}</ul>`)}
     ${block(t.langsTitle, `<ul class="lg-list">${langs}</ul>`)}
-    ${block(t.skillsTitle, `<p class="tb-text">${D.skills[l].map(esc).join('<i aria-hidden="true"> / </i><span class="sr">, </span>')}</p>`)}
     ${block(t.volTitle, rows(D.volunteering.map((v) => [v.years.endsWith('–') ? `${v.years} ${t.present}` : v.years, `<strong>${esc(v.name)}</strong>`])))}
   </aside>
 </div>

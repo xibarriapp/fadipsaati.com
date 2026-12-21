@@ -59,8 +59,9 @@
   title "About" with an accent asterisk; the band adds a contact block under the photo (city, email, LinkedIn /
   Behance) and an accent "Hello! I'm" greeting above the name. Then **What I do** (large typographic list, static:
   no hover effect), then a compact **Résumé**: Experience as a tight list (accent dates, bold role,
-  company · type · mode; each role opens with a +/− to show its results) beside a sidebar with Education,
-  Software (logo tiles from `public/img/tools/<slug>.png`, files supplied by Fadi; two letters when a logo is missing), Languages (6-step level bars, CEFR), Skills (accent slashes) and Volunteering.
+  company · type · mode; each role opens with a +/− to show its results) then, under it, Education and Skills
+  (accent slashes) side by side; beside it a sidebar with Software (logo tiles from `public/img/tools/<slug>.png`, files supplied by Fadi;
+  two letters when a logo is missing), Languages (6-step level bars, CEFR) and Volunteering. Split so both columns end at about the same height.
   Closing **Off the screen** part: the castellers' motto "Força, equilibri, valor i seny" in large accent type
   (Catalan in every language, translated below), the casteller photo (cropped so only Fadi is recognisable) and
   an "I'm a casteller" text.
